@@ -1,0 +1,15 @@
+{
+  "completed": 30,
+  "condition": "A",
+  "degraded": 0,
+  "elapsed_s": 297.503,
+  "empty_context": 0,
+  "failed": 0,
+  "questions": 30,
+  "run_id": "flask-A-test-001",
+  "run_stages": [],
+  "unresolved_citation_ids": 0,
+  "web_capture_failed": 0,
+  "web_triggered": 2,
+  "written_at": "2026-11-23T11:51:04.245057+00:00"
+}

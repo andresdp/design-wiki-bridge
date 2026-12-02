@@ -1,0 +1,5 @@
+# Files
+
+- [CLI Application Discovery and Command Workflow](cli-application-discovery.md) - Traces the `flask` console entrypoint through dotenv and debug initialization, import-path preparation, Flask application or factory discovery, application-context command execution, blueprint command registration, and the development server. Separates development-only `flask run` behavior from production deployment.
+- [Error Handling, Logging, and Teardown Workflow](error-and-teardown.md) - Explains how Flask distinguishes HTTP exceptions from ordinary user failures, selects blueprint and application error handlers, applies propagation and debug/testing configuration, logs and converts unhandled failures, and cleans up request and application contexts.
+- [End-to-End Request and Response Workflow](request-lifecycle.md) - Traces how Flask turns a WSGI environ into a response, including context and session setup, routing, preprocessing, dispatch, finalization, persistence, signals, and teardown. Separates routing failures, handled and unhandled exceptions, and failures while finalizing or iterating a response.

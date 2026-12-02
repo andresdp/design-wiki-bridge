@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d899b529939e752d501bd0d7ec722e0eb8712d8e22ff94368e388321476d65e7",
+  "claims": [
+    {
+      "id": "claim_dcc281a367004f269873656c9351abdd",
+      "statement": "A Flask application owns configuration, extensions, the URL map, endpoint-to-view mappings, instance resources, and registered blueprints, while a Blueprint is a reusable set of deferred operations rather than an independently runnable application.",
+      "evidence": [
+        {
+          "resource": "repo://docs/blueprints.rst#L8-L40",
+          "version": "repo-lines-v1:sha256:2a7e6a66cc56c227e1cb334941b4e460ab04a098ce4d748c1dbe2a0fc371b660:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5YWEzMDk5ZDlkYjkxNWQ4YWIzYTNiZTE1YmNmZTU1OGY5MWY2OWM1MmU4NzIzYmE2YWU2MDQwNzRhNmNkNzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0NmRlZTJjMzQ2NTdhNzA1NmU4ZjgyYTM1MjViZmUwYTJjMmU2ZWFlZDc4OTg2Mzk0YTY5Nzg0M2JkMDQ0YzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2YThmOGQxYWExNTU4ZDRhNWFiMzQ3YTk5NjE4NTE0N2JmOGVhMDNhYmRiNGFiMmU2Mzg2ZjE5NzNjYjdmZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5MjAzODMyNmYwODU5MmQ2OTM1NDYyZmM1MzcwOTYxNDE5YzE4MTA0YTYzMmQxOTJjMTMyMTdkZGI3YWY3OGQifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L286-L405",
+          "version": "repo-lines-v1:sha256:c0b5c887dc8fa2f86e72f8d9d212c3a232ef7523e4dd25ceac2e1be482f36004:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI2YjQ0M2YxZmUzNTU1Y2ZhMTBlMzAyODI1ZDM4YTExNjY4ZDBmNDU0OGRmMjNmYTc3ZDJkNWVjM2IyZGI2ODllIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwNzMxOTU4NTRjMDNhNjAyOTgzZTM1MDY4ZjMwMjJlYzY3ODFkZmQzYjQ3MzQyNmZkZjQxY2ViY2RiMjZjYzNhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJhNTAwYWQ1MDY1NjI0NDVhN2YyYmZlZTVjY2VmYjg0ZWZkZTgyOTczMjg2ZGU1MzU3MGFjYjlmZThhMDk4ZmYxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1NzE0MDEyMmQxNTFjZGI2YTg1NzFhYTg4Mzk5NGZhNzkzOTQ3OGEyMGU0NjI0YjRiMDMyZDFiOTI3YmM3ZjZhIn0"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L211-L239",
+          "version": "repo-lines-v1:sha256:428e82fe12475172841971d6f4d17199a80cbef85d23ac704d1ac42715426277:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyZGFiZWRhYjlkODk5YzNiNDIwM2Y0ZjZjYWJjNWQzMzhhNDA4ZTU4MzYyMDcxZGY1YjVlNjAyYTI4NzE0ZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5ZWU0NjA4MjdkZDU3NWIxNmFhYmQ2YTEzNzViMzhkZGFiZmRiZjMzMTc1YTQxYzFhN2Y4NzdhMDE0ZjZjZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1MjQyZmQ4ZWY0YTkwZTY2NzQ4YjRiMjVkNzNkMjNlY2NiMGNjMzg0N2Y1MzEyZGU0ZDhkZWQ1YWUyNzZmNTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6bd145e7a4824415b9f082d6c0e7458f",
+      "statement": "Flask and Blueprint share scaffold resource semantics: import name and root_path determine resource location, while static_folder, static_url_path, and template_folder configure static and template resources; an explicitly supplied Flask instance_path must be absolute.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sansio/app.py#L286-L320",
+          "version": "repo-lines-v1:sha256:839a59f766c6dd01e3ba63b36c3d20afa0938d1da59c4cf10c555782be7c0b97:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiNDQzZjFmZTM1NTVjZmExMGUzMDI4MjVkMzhhMTE2NjhkMGY0NTQ4ZGYyM2ZhNzdkMmQ1ZWMzYjJkYjY4OWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1MDBhZDUwNjU2MjQ0NWE3ZjJiZmVlNWNjZWZiODRlZmRlODI5NzMyODZkZTUzNTcwYWNiOWZlOGEwOThmZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIxYzczZjVkYjFhYTdiMTMwMjQ4MTA1NjllY2IwNDAzZDA0OGM4ZWRhYmJmMDgzYWI5NTZjMzQyNTg5YjZlNDIifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L1-L38",
+          "version": "repo-lines-v1:sha256:4e20141713165f12786333a1ab9f38439bd465b9959991d4f370984284a5521d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzODRiZmRiMmRmMzgwYjY1NTdjYzdhNzFkMTY4OTE0MTViY2NhYTg3Njk5NDA2ZTIzNmY3NTJjNjQxNTM4OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlMzVhNzU0OWQzZGE3NTBhZjY2YTk4YTk3MGJhMDg3YjIxNzJlN2E1OGM0OTdhOWVmZTQxNzA2NmMxMjRiMDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZmNzhkZjQxZTAzYmUxY2VhN2NiZDdkZDhlMDdhOWFkNjE1NjJjMGQ4ZGFmOGIyMWVkMjEwZGUwZjg1MDg0ZTgifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/scaffold.py#L42-L100",
+          "version": "repo-lines-v1:sha256:86560f39dfb2507046912dc2bae8317c9e4c7fde23eea43623375c48a35d5ca8:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjMjBlYWM4OTI3NzAzMGEwMGY3MTZkOTM5NTRlYzE4MWYwODFmZjhmMzA5YTlmMmFiY2NiZWFlOTlkM2RiYWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1Nzc0NTA4YWE5N2ZiNjI2MzcxYTI3ZmEwNjU3ZjEzMGQ4MzViYzU0Y2RmODVjYzdlOGRjMDNhNWVjZjA4NzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmYTkyOWM5Yjk0OTIzZjcxZGEzZGMxMjY2M2MzMGM0ZGM2NTUxNzAyNDYxNzQ5NDgxODQwZjk4YWMwNjMyM2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRlN2ZhY2Q4MjhhNDU0YWNmM2FjYzVhZmVhNWRlZGNkMGViNDRiODAwYTY1YWJmMGEzMDRmZjI0ZDVmN2Y3MzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f804cbc95a7d4257ac2f08640d8b5566",
+      "statement": "The application constructor creates an application static route when a static folder is configured, whereas a blueprint static route is added during blueprint registration.",
+      "evidence": [
+        {
+          "resource": "repo://docs/blueprints.rst#L146-L174",
+          "version": "repo-lines-v1:sha256:f27175efcab8ae181059823a809c495beb7ff6aa214dbd4843cef74fa254bb1b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzYmVkMTIxMzE4ODJkNDQ1NjhjZGUzNjY3MjdhMTJlYjJkMmIxMTNhOGU2Mzg4YmI3NjhmOTkyMGJlYjFkYjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5ZjdmMjI1YzBkNzI2MWIzNjM2MmViMzMwYmZiNTUzNDk1NTMzOGU4NDkwNjRhNzA3NzJiODlhZDAwODQ2NjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2NmE1ODE4NDUzODYyMjEyZTZmNWZmZjk1ZDE4ZmQ3MTVjYzA1ZDMwYWYyYzc5MTcyZDc3YTc5MGEzYzE4ZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIzZjMyNzIyYTMxYzI1NzY1MmE3ZjYzYWUzOTJjZjU0YTJjMzc1MzU0Y2NiODFhNGE2MzY3MThiMzBmYjcxYzcifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L258-L279",
+          "version": "repo-lines-v1:sha256:d365bcd002e1e471b37926d874fa48996cf77c7b90c35b2def29458ffac7bdbf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5YTJkMGY1NWQwOWY3ZWE5ODU2Y2Q5YjhhOTE1ZDc5M2ViYWU5ZjEzMTA3OWJmMzIyYWRlY2NkOTc0ZGRlMmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ1ZTEwMzgxYjAzMTM2MTBjNTZmY2FiYTFmZGRhNzY4MGE3ZTM3MWIyMTYzZGExNzA5MzRlNWY0MmJmZTdhNWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxMDZmMzkwMzIxYzc4NWRmNjVkYTFmZTIxODMzZjJlNTA0MzQzZTBlNmI3NmNmYWIwOWVhZjMzYjFlNjY2NmMifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L304-L324",
+          "version": "repo-lines-v1:sha256:ef052653cea5fe7418602c263fefb9f201b669d0b1e9138adb076109d91e2efd:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMDc3ZTU3YWY4NmE1NjdhOWUxZjQxNWE4ZmZjZTEwN2M2OTIxZGYxMjUxYTQ2MTUxNjdmOGE1Y2ExMTY2ZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzZmUzYWY1MzQzMjg4YWM4YWY3MTIxNDViN2NjMmI1NzIwZDkxOTFmMGNhMzExNWUyZDIzY2YzMWZkNWU0MDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjYmYyMzcwNmNhNGQ3NTk5MDQ3YjJlMTY5ZDVlZmU4YjFiMmIwZTg0YWVmOWI1MzI1YzVkMzFjOGU1OWE0ODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1ZTRjOGM0MTQxN2RhMjgwYWIzYzZkYjMyZTFiZDAzZmVhNmI3NjNmZWE5MWE0MzczOTA4Mzc3YTFjNjI1ODEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_33ddcf73ce23412f926763258d9ba589",
+      "statement": "Flask's dispatching Jinja loader searches the application template loader before blueprint loaders in blueprint registration order, so blueprint templates participate only after registration and application templates have precedence.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/templating.py#L47-L78",
+          "version": "repo-lines-v1:sha256:dec1bfc68e5dab652b1a2c70c7cbb6b3d546bcc5ad7206da4305ce5b24170e59:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViNzgwN2I4ZTA3NTZjMWJiOTdiZjNkMzQ2ZjY0NWYxOWE5ZGMyN2RkYjk2YzE2YTljZWM4YTZjYWM2ZmQ0ZjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhZjFiMWU3ZGY5MmMxYmNkYThmODdkYTI2NzMxYTEzZTRhNTExNGExZWI5ZDQwMDU3MWY2NWRjMTFlOGVkMzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyNjc4MmI2Yjg5MzgyZTczYTI3NmFhYTNjZjUwMWY0OGMwMTA5YzU4NmU5MmYzNzU1ZDhhMmM0NGY5YWI4MGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI0OWQ3NzQxODg2ZWE0ZGZhZDczMDY5Y2E4MWI2Yjg3ZGY3ZDhiZGUyZDIwNjgxM2NlZWNjZDUwZjhiNTE3M2UifQ"
+        },
+        {
+          "resource": "repo://src/flask/templating.py#L96-L115",
+          "version": "repo-lines-v1:sha256:ceaaaed7177c78430801e03c696ea76d6ce7fcdc2959d75008f36a2650295628:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjZWM4N2MyNWI0ZThiNTg3YzZmMDFlMTliMTM4NWU5ZDhhOGEyMTY4NDc2ZmQ4ZGNjY2MyYjA0ZjA0NGRjYWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzZTgxNWIzZDc0ZGVmNjExODYyNjRkNzkzYzAzMzVjMDE2ZDg5NDQ5ZmM2OTI1MGI3NTNiNGFmYjlhM2EwOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3Yjk2YTA5N2MwYjlmODg2ZGUwZjE4MTI5NjM3ZmU5YWIyNzZkNTg4MDU2ZGY1ZDljMzg5ZjkxMmE2NmRkZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNkM2ZjMzQ1NTU1Zjc2MjAxZjY2YWMzOWQzYjk2NDg0OWVjYTkxNDFiNDYyMDBlN2IyMjk4ZmY1YTk4MGE5NzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_77c31616c0044dab9f56e65604067064",
+      "statement": "Setup methods are guarded by setupmethod and the application's first request sets _got_first_request; subsequent setup mutations raise an assertion because changes cannot be applied consistently across workers, while blueprints similarly reject setup mutation after first registration.",
+      "evidence": [
+        {
+          "resource": "repo://docs/lifecycle.rst#L30-L51",
+          "version": "repo-lines-v1:sha256:350cce2acf414de5c4d29017eea25ce95090d85fc6d0a77d0e23b0c6dab5c9c9:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlNWY3ODZkYzY0ZTRjYmUwZDQ1MzA0YmEyNDQzODZmNDRlNDFmOGFjNmZjZjczYjc1NjI3ZWQzMTYzMThkZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiZDI1N2MyMTNhMTdlOTZjNzA2MjExN2E5MGUwNmM4YTNjMDJmNTBkMzE2N2NmMjZhNmRkMDNhNWZjZDI3NzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyNGIyNGEzODllODM3Zjc4Nzg2OWEwY2MxZDMxOWVmYzY3ZmJjNzBiYzIxYjIzYTAzMzQzNWYzZjEzNmM4NGQifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L858-L874",
+          "version": "repo-lines-v1:sha256:d3fe5b3277145c5e1dff71f56a2cc49f3f591555ba05e304b67f5ac2284a9cdd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlZWYxMTFhZWNjMTU0NGJjOGRkODQwMzJhOTExOGUyZDQ4NTdkMjZkYTZiN2U3NTY4YjkwMGFkNmM0OTkyNTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmODFlOGZlMmZlM2UxNDQwY2Y1MzUyYzEyN2RhNWU0ZmM3YTA3YWM5YjViNjMzYzg3MTU5OGQzNmM0NWUyMTMifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L429-L455",
+          "version": "repo-lines-v1:sha256:3b32d5ea9d7c765e37c5a9b1bc16573815793fb8f0d9d2433d3b17da0008219b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0ZjAwMWNjMDg3NGI4ZDVlNWI0NGMxMTZkMjE4MTBiNDk4Y2I2NzFkYTNhNDdjMDk1ODUzY2ZhZjY1ODU1ODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiNzE2MWUxNmZlYjFiMjc1MWNkOWE0MDQ4OGQyYTI3NDA4YTM1ZTBhOGNmZTg1MTdhZmU2MzY5YTVkNGI4NDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgxYjhlOWZkZDEzZmMyZDY4MzNkY2MxM2I5Zjk1NjY2MmFkZDIxNTQ0MzMwOWIxYTMzZmFiNmZlNGE5MWU4NjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFiMTgxZTE3ZjBkOThkYTMwYmJlMzI3YWFhYzc1OWU4MzhhOGM3MjY2ZWY5ZWY0MWViM2MxZTA2ZmQ3NzVkN2UifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L211-L225",
+          "version": "repo-lines-v1:sha256:8f11098873ceab278fc9d385258a69059caf0ef5ec0f82225204cb967d6cfd5a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyZGFiZWRhYjlkODk5YzNiNDIwM2Y0ZjZjYWJjNWQzMzhhNDA4ZTU4MzYyMDcxZGY1YjVlNjAyYTI4NzE0ZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3MDNjMTVjYzMyZmRlZmU1ZjIyZWE3MzQ5YjQ3MjFmMDQ5YTU3MmRiNmNiMWFjNzM0YWVkZjZiMjVkM2NjNWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5ZWU0NjA4MjdkZDU3NWIxNmFhYmQ2YTEzNzViMzhkZGFiZmRiZjMzMTc1YTQxYzFhN2Y4NzdhMDE0ZjZjZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5NjBhNGY5MTUwMjcxMzIyY2JiZjBmNTVkZDcxMTQ3MWRhZTFlZTAwZjY0OTQ3MjNjZDU1MzZmNWI4ODZlNzMifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/scaffold.py#L42-L49",
+          "version": "repo-lines-v1:sha256:7fb2af61ec9c0ca243c59207aee4cd8edc47732a2e07b6210397000a6c565739:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWMyMGVhYzg5Mjc3MDMwYTAwZjcxNmQ5Mzk1NGVjMTgxZjA4MWZmOGYzMDlhOWYyYWJjY2JlYWU5OWQzZGJhZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWVhMzZhMjZlYjZiZWQ0N2Y1NWU3ODZmZDY4MzUzMDEzZTVhMTlmOGJhMTVjYzI2NzFhNzRkYmVmMDViZGNlYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmZhOTI5YzliOTQ5MjNmNzFkYTNkYzEyNjYzYzMwYzRkYzY1NTE3MDI0NjE3NDk0ODE4NDBmOThhYzA2MzIzYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzkxYmZkMjA0YmU5MzdmZDI2MDliNzUyOTZhNmU5MmNlMDM2NTIzM2M4YmViYjdiNTJlZWE1NDYyYjcyYzAwMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4a9f9995753a499ca6fe917296cbb2b5",
+      "statement": "Adding a URL rule creates a Rule in app.url_map and maps its endpoint to the view in app.view_functions; an endpoint collision with a different view raises an assertion.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sansio/app.py#L614-L657",
+          "version": "repo-lines-v1:sha256:9602e75c485e60d756349f3bdaf9e0ca2d214b604865a33701b9e99997661c9d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxZDViNDUxNzUzNzIzZTMzOWE3MTc2NjA3YzU2ZDFiYmUxODc3MGU5NjJhZDZkMmI5YWMxZjU3NDEwYTA0ZjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzNDE3YTQ5MjNjZjU3ZWMxMGNlM2FkNzA4M2EyOGNlZGYzMjMwNGExYTE2YWYyZTVhNGRhMWEzMTZkY2JjYmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM5YjU2YmRhNDdmYTIxMmEwZTI1NGQ5MDU1YThjYzYwYTE5NGRmMGZlZGNkODM2YjNjZmZlNWU4ZTYwYWU5NjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFmN2NlYjYxY2RiMDljYTJhNTE2YWYwNzAzNDQxMTYxMTExMDZlMmZmZDVhMTJmMGIxMGMzMGYzNWNjZWZmNWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4013fd75728045e78146eb41faaa2bbf",
+      "statement": "Blueprint setup state applies registration options by prepending url_prefix, attaching subdomain and URL defaults, and prefixing endpoints with the registered blueprint name before adding the rule to the application.",
+      "evidence": [
+        {
+          "resource": "repo://docs/blueprints.rst#L58-L105",
+          "version": "repo-lines-v1:sha256:6bba8d8de4e375d5700c83cb208a406324076c11ea7634d1d6315acf16024745:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1MzViMzA5M2EyNmNhODBhNTg4NDI1YjY2NzU4ZmEwMWU0ZmFmNzBjOTRhYzI5OTBjMWJmYzVkNWIzYzMyNGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4MTBmMmU4OGYwMmY1OWI0ZmExNjMwMDhiYjVlNGZkMTI2NmZhZjliMjEyMzliNjMxYTA5YWJlY2VkNDdlM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYwNzQ0MGIwOTEwYmJiOWM0ZjFiNzg0MTgyNGYzZDZiZDQ5MGMyZmM3NmI4NGU4MGZmY2VlMmIzNmU1YzkwYzMifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L73-L110",
+          "version": "repo-lines-v1:sha256:b05ce7c69152813c589a80c39dda9cd9586292a8c6c4a40fc1cff5c9bfa5dfaa:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzMjg1YTY3YTAwOTM3OTAxYTQyZjViY2Q3YjY5ZWI2NzQyMDg1OWU3NDBhMWZlN2UzY2Y1M2YzYTViYmU0OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3NmM4ZmIyZGY1ODkxMzE5ZWY0M2UyY2UyZDExY2VjYTcxODFmZTcwNDczYjljZmM3ZGM0ZWJkNjYzY2VmZGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIzZmY4ZGFkY2ViZjI5NDdhMjk0NDc1YzRkMDA2YTc5MWU1N2NhMThkMmY2ZDYxMWRmZGRiNTg5ZDc5ZGMwZTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5ZmUzM2IxNDAzYWM0MGM5ODhkODQzYWY1ZmRlODlhOGU3NGNmYzkxMzE4NDIwOTdlM2M4ZWM0MmZlOWE3MTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_906b4a3a6cb542f68a1d9ed25ead5ee0",
+      "statement": "Blueprint registration computes a unique dotted name, records the blueprint in app.blueprints, creates setup state, executes deferred callbacks, installs static and CLI contributions, and recursively registers nested blueprints with combined routing options.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sansio/app.py#L569-L596",
+          "version": "repo-lines-v1:sha256:249e2a31e8ee305f13e8b8b6b6210b134b2d26db91496fc293bbf25a23c06f28:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyY2ViNmJiZGYzNWE3OGJlNTdlZDkwMGZhYzQ1M2M0ZjYxMDU3YjEzNjhkNzg2MDg0MWUwMWFkOGI2NzdjN2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI3YzZhZmYxZDkzZTU3MGE0MjY1Yjc2MjExNDUyZWE4YTIyNTAzMWU2MGU5YmQzZDBmZThjZDhjYjc5NmIwNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5NGUxOTc4Y2U5MzI1MDc3Yjc0NjZlNGRlN2U4NmY0N2ViZjE1MjVkNWI3YjhhMDRiMGZkOTNkM2VjYTM5MjIifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L256-L359",
+          "version": "repo-lines-v1:sha256:3fccacd4841e06cc7bc5ed8264e165d2708a7fc70aac60ffd07bc2709f8bda9a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJhNmMwNDE4YjRiNjI4YmE3MmM3ZDFmYjlhNDA2NWNhZWU2ZDRmMjc2N2E3NzQxOTdlMTAwMzkwYTMyNzhhZWQ3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJmNzRhYmI5NzJkNTJiNmM1YmY2MjhiZmY1ODljZmRiYTNkZjZlMWFiZTExYjNjMTE4MTMzMjVhM2I0ODRhZDIzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmNzcxYjhkZWU5MzMzZGNlMTI5ZGFiM2I2OWZmZjAwNDAyZGRmNDNlMGJiNTNhN2NjODE1YjRiMmY2ZGMwZTMwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyNTJkMjAzMjM4MzVkYzFiNzM3ZmYxOGU5ODJiOTc5NGVkMGVmOTZkOWZiYmQwY2NjMzdkMjU0MmNjYjRlNTkzIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_63b696ec7a7a465784c729eb33861763",
+      "statement": "Blueprint route and callback declarations record deferred intent and do not mutate an application's URL map until Flask.register_blueprint invokes Blueprint.register; record_once callbacks run only on the blueprint's first application registration.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L223-L252",
+          "version": "repo-lines-v1:sha256:31d3ce10dac95a3e0837792e15d3f5307927d3b81f23fabe04e26e083d29b34e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyY2ViNmJiZGYzNWE3OGJlNTdlZDkwMGZhYzQ1M2M0ZjYxMDU3YjEzNjhkNzg2MDg0MWUwMWFkOGI2NzdjN2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2YmQ2ODA3YWU0YWVhNmEzNDg2NTk1Yjc0NGU3MDIyMTVjNGU4NjAxZTAyZjFlMDA4YWUwMWVlN2IzZDQyNjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3NzFiOGRlZTkzMzNkY2UxMjlkYWIzYjY5ZmZmMDA0MDJkZGY0M2UwYmI1M2E3Y2M4MTViNGIyZjZkYzBlMzAifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L256-L315",
+          "version": "repo-lines-v1:sha256:f2c941ab65c410692d6a8f5d5b60ff28c56d653d7c4e26da7a92f0246ee7714e:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2YzA0MThiNGI2MjhiYTcyYzdkMWZiOWE0MDY1Y2FlZTZkNGYyNzY3YTc3NDE5N2UxMDAzOTBhMzI3OGFlZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY3NzFiOGRlZTkzMzNkY2UxMjlkYWIzYjY5ZmZmMDA0MDJkZGY0M2UwYmI1M2E3Y2M4MTViNGIyZjZkYzBlMzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5ZGMwN2U1MDZmOGUzM2I5ZmI0MzFjZTJhY2I0MzE3NzM2MjQ5ZWU0M2ExN2M1MjZjMDFlMzY3N2ZmYzAxY2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5c842e63bfe34b00803881603603a85d",
+      "statement": "Flask creates request and application URL adapters by binding the URL map to either request environment or configured server/application values; request contexts use the request adapter to match and store the rule and view arguments, while url_for builds against the active request or application adapter.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1055-L1112",
+          "version": "repo-lines-v1:sha256:46d077c5b33c43e521c377e2d95224b13991ddd4fa6696cd5ba19c319fe76469:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3YTBlZmE4MTg1NTg3NzA2OTM0ZTlmMjY5M2Y2YzI1NDUxMTQ3MmQ0MGI1ZjNmYzk4YjQyYjRhMzU5YzZiMGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmNWM3MjVjOGJlMmMyY2JkMmU3MDgyOWYzMjQzNDA1NTYwZTQ0YzUwMTUyMjQ4M2Q0ZTJlNjdiYzVhNjVmMGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiNjc0OGUzMTM2ZWNlZjhlN2M3ODA1YTJhYzNhZGY0MjljMGFiMmIyNTRlZjlhMmUzYjA5YTlmZDMyM2I3NjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczNjgzNGI0NTU5N2QyZjRjNTcwMDZiMzBjYjU0NDBiOTJiOGIzZDYwYjVkNmQ0NGM3ODNlOTQwNWJhZGYyZTMifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L425-L475",
+          "version": "repo-lines-v1:sha256:2630259f4a10967368f575e2ece8f73cf43aa299e265e7d6177105b552cff603:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNzBhNjA3NjgzOWRjYWNlMTZjYjI5MGRhMzE5YjQyMjUwNTM3NWMyMGFiNjAxNzJhMTQ5Mzk3NDRlYzRjOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEzMWNlMDljMDZkNjIwNWMxMGZkMDdlZjNmNGIyMTIxYzcxMjI2MWMzNjgxZDY3NGVhYzhhMmM2ODRiM2U2MTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhNmY0OGRkZDc2Yzk3ZTk4Zjk0MDdlMWYyNjY3YWM2MzViYTQ2MWMyNjNlYjZiMjEwN2MzNDRlOTA5N2Y2MmEifQ"
+        },
+        {
+          "resource": "repo://src/flask/ctx.py#L247-L250",
+          "version": "repo-lines-v1:sha256:831cffb6a40725d0adad321ee712d207c77b0a2da721d612c69280db4698a876:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2RhMzk5MjRiN2QzY2U0OTgzYzhiMWMxMjdiNjhjMGVkMzhkM2E3OGY2ZWVjZmY0Y2RiMGU3ODYzZWNhNzM1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2YzMDBmMzBlNzVlY2FmMWIxZDhiYWZhMTkyODUwYmM2MzMzNDJjYzYyMTM4NjA1MDk1NmIxZjY3MzhiMjBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTczYTVlYmU3YTdmYzJhY2IzZmRmODllOGRjZDczODU1ODlkYjcwOTNhZGFjZGQzMmI5MjgyMDc2NzUxNDMyOSJ9"
+        },
+        {
+          "resource": "repo://src/flask/ctx.py#L316-L365",
+          "version": "repo-lines-v1:sha256:fc451868529a54759a6a14c0df26d618d12077df34de9403b809beb43bc17ee0:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxY2NkM2ZlMGE0NmNjYjFiYjA2ZmRlYmMxY2JlNWIwMmFmYmQ1ZDNjZjEzZDc3YzYyYTM1ZmE5NDcwNzI5YzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhODQwY2VhOTNhYzg1YmRkM2YzNTBmYzcxMDc5ZDYzMDNiYjc3MjFlZTY4NGQzOTg0ZDE3MWFhNDZmMjc4ZDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYzZWZlMTgyYTZjZGU4MzM2ZTA3OGQ1OTgwMzEzOGIyYzI1ZGM5Mzg2ODUwN2FjYTNhODhiYjdhOTU0ZGIzNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmNzEwOGQ5NDNjNTMzNzg2Y2UyNTVkNzkyNGQwY2Y5NmI5ZWM2N2FlMGYyZjVlYzE1NDU5M2ZmYmM5OTM3YWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4d1c2059fecd499c8470bea041d36870",
+      "statement": "After URL matching, request dispatch selects the view from app.view_functions using the matched rule endpoint and passes the matched view arguments to it.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L894-L903",
+          "version": "repo-lines-v1:sha256:4778ad0c53905e31901a6267be69869b0fe216747d8508d38d4ace30f30597c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkOWNlNTBjMDVkMTdmYTkxNjlkODQzNTc4NDU1ZjRmZjkxYjk5NzIxYzc4MTc3MDViZTQwYzBhMWE5MmMwOWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ1N2JlM2YwMWFlNWU2NjlhYTMyN2ZhMDZkYmRhNzk4OWVhYzg2ODM4NTY4Mjg0N2M3YjUyYTViNWI5OWVmZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2Mjk1NzViMTBmOGZlMjNkOTE5ZjA4YmNkMGNjOWQ2OWI1N2ZjN2FmNDUzZjkyMTc2YWVjMGI1MjQwMTg3OWMifQ"
+        },
+        {
+          "resource": "repo://src/flask/ctx.py#L356-L365",
+          "version": "repo-lines-v1:sha256:c29f8623c1516a3541b582ba0079738fcddcc6e43b6be510bc00b20263d9ab6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhODQwY2VhOTNhYzg1YmRkM2YzNTBmYzcxMDc5ZDYzMDNiYjc3MjFlZTY4NGQzOTg0ZDE3MWFhNDZmMjc4ZDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3MjFlYjBhMmMwMWRmNzY5ODAzNjNkMzgxNDdhNDYzZDQzMTJhNDAwY2NhMjFmMmQ3ODk5OTNhYTZlMmE4YjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmNzEwOGQ5NDNjNTMzNzg2Y2UyNTVkNzkyNGQwY2Y5NmI5ZWM2N2FlMGYyZjVlYzE1NDU5M2ZmYmM5OTM3YWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_df34d7f4049e4e11812b55aea05a0821",
+      "statement": "Blueprint registration is effectively permanent for an application; removing a blueprint requires rebuilding the application object rather than unregistering it.",
+      "evidence": [
+        {
+          "resource": "repo://docs/blueprints.rst#L33-L40",
+          "version": "repo-lines-v1:sha256:a8d08e6b8fdced0e07155f6e584a63929a4506e99bd21bbe621b90d2e38811b9:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmYxMTFmYzUyMDc3MjFlZDdiZjBhOGFlZGFmNWY0MGVkYjg5Y2RhYTA5ZjZlYzRiZTJkM2Q2MjEzODg1NzIzZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODQ2ZGVlMmMzNDY1N2E3MDU2ZThmODJhMzUyNWJmZTBhMmMyZTZlYWVkNzg5ODYzOTRhNjk3ODQzYmQwNDRjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzQwNmVhZjdlNzFhZjZhMTAzOTUyNmY3ZDE3ZmU4OTJkMzcxNTNkNmY0NDk1MThlZTBhNmRlNGIwZGUwZmViMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjkyMDM4MzI2ZjA4NTkyZDY5MzU0NjJmYzUzNzA5NjE0MTljMTgxMDRhNjMyZDE5MmMxMzIxN2RkYjdhZjc4ZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T13:38:32.140Z"
+  }
+}

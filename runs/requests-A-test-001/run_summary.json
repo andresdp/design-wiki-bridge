@@ -1,0 +1,15 @@
+{
+  "completed": 20,
+  "condition": "A",
+  "degraded": 0,
+  "elapsed_s": 272.9,
+  "empty_context": 0,
+  "failed": 0,
+  "questions": 20,
+  "run_id": "requests-A-test-001",
+  "run_stages": [],
+  "unresolved_citation_ids": 0,
+  "web_capture_failed": 0,
+  "web_triggered": 7,
+  "written_at": "2026-11-23T12:05:22.670899+00:00"
+}

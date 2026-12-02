@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_32663228a553_2026-11-22",
+  "captured_at": "2026-11-22T21:49:18.647079+00:00",
+  "key": "32663228a5534ebeb0f60091a4d9c430cd31ae7ddea417888357d9cea6be6d71",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "When using Requests' iter_content to stream a response body, is the body length determined by the streaming API or by HTTP/1.1 message framing?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "When using Requests' iter_content to stream a response body, is the body length determined by the streaming API or by HTTP/1.1 message framing?",
+    "request_id": "1aa748c2-2afd-4b24-b60e-253aae5d643a",
+    "response_time": 2.03,
+    "results": [
+      {
+        "content": "This is because, according to HTTP/1.1 rules, request and response bodies either need to send a `Content-Length` header, so the other side knows how much data it'll receive, or change the format of the message to use chunked encoding. With chunked encoding, the body is split into parts, each with their own content length.\n\nChunked encoding is pretty common when it comes to HTTP/1.1 responses, but very rare when it comes to requests, so it's too much of a compatibility risk. [...] 303 redirects are allowed, since they explicitly change the method to `GET` and discard the request body.\n\n### Requires CORS and triggers a preflight\n\nStreaming requests have a body, but don't have a `Content-Length` header. That's a new kind of request, so CORS is required, and these requests always trigger a preflight.\n\nStreaming `no-cors` requests are not allowed.\n\n### Doesn't work on HTTP/1.x\n\nThe fetch will be rejected if the connection is HTTP/1.x.",
+        "id": "245d9d-00",
+        "raw_content": null,
+        "score": 0.5306469,
+        "title": "Streaming requests with the fetch API | Capabilities | Chrome for Developers",
+        "url": "https://developer.chrome.google.cn/docs/capabilities/web-apis/fetch-streaming-requests"
+      },
+      {
+        "content": "This is because, according to HTTP/1.1 rules, request and response bodies either need to send a `Content-Length` header, so the other side knows how much data it'll receive, or change the format of the message to use chunked encoding. With chunked encoding, the body is split into parts, each with their own content length.\n\nChunked encoding is pretty common when it comes to HTTP/1.1 responses, but very rare when it comes to requests, so it's too much of a compatibility risk. [...] 303 redirects are allowed, since they explicitly change the method to `GET` and discard the request body.\n\n### Requires CORS and triggers a preflight\n\nStreaming requests have a body, but don't have a `Content-Length` header. That's a new kind of request, so CORS is required, and these requests always trigger a preflight.\n\nStreaming `no-cors` requests are not allowed.\n\n### Doesn't work on HTTP/1.x\n\nThe fetch will be rejected if the connection is HTTP/1.x. [...] Anyway, that's response streams, the exciting new thing I wanted to talk about is request streams.\n\n## Streaming request bodies\n\nRequests can have bodies:\n\n```\nawait  fetch(url,  { method:  'POST',  body:  requestBody,});\n```\n\nPreviously, you needed the whole body ready to go before you could start the request, but now in Chromium 105, you can provide your own `ReadableStream` of data:",
+        "id": "c0c28f-01",
+        "raw_content": null,
+        "score": 0.5276208,
+        "title": "Streaming requests with the fetch API \u00a0|\u00a0 Capabilities \u00a0|\u00a0 Chrome for Developers",
+        "url": "https://developer.chrome.com/articles/fetch-streaming-requests"
+      },
+      {
+        "content": "This is because, according to HTTP/1.1 rules, request and response bodies either need to send a `Content-Length` header, so the other side knows how much data it'll receive, or change the format of the message to use chunked encoding. With chunked encoding, the body is split into parts, each with their own content length.\n\nChunked encoding is pretty common when it comes to HTTP/1.1 responses, but very rare when it comes to requests, so it's too much of a compatibility risk. [...] 303 redirects are allowed, since they explicitly change the method to `GET` and discard the request body.\n\n### Requires CORS and triggers a preflight\n\nStreaming requests have a body, but don't have a `Content-Length` header. That's a new kind of request, so CORS is required, and these requests always trigger a preflight.\n\nStreaming `no-cors` requests are not allowed.\n\n### Doesn't work on HTTP/1.x\n\nThe fetch will be rejected if the connection is HTTP/1.x.",
+        "id": "7ae220-02",
+        "raw_content": null,
+        "score": 0.5276208,
+        "title": "Streaming requests with the fetch API \u00a0|\u00a0 Capabilities \u00a0|\u00a0 Chrome for Developers",
+        "url": "https://developer.chrome.com/docs/capabilities/web-apis/fetch-streaming-requests"
+      },
+      {
+        "content": "RFC 9112 also states that the message body of a response can be determined by the server closing the connection. This is the fallback for when no length is specified, but it cannot be used for requests because the server needs to send a response back on the connection!\n\nWhen receiving a message, a parser determines the body length in this order\n\nNo Body  \nIf the status is 1xx, 204, 304, or the method is `HEAD`. [...] This is the standard alternative when the message body length is not known at the start of the transmission (e.g., when streaming a large file or generating dynamic content).\n\nAllows true streaming of data; no need to buffer the entire body.\n\nEnables sending optional Trailer Fields (though this is less common).\n\nMore complex to implement on a low-level socket.\n\nOlder or non-compliant servers/proxies might not handle it correctly (though this is rare for HTTP/1.1-compliant systems). [...] `import requests import json data_payload = {'key': 'value', 'data': 'some_text'} json_data = json.dumps(data_payload) content_length = str(len(json_data.encode('utf-8'))) # Calculate length in octets (bytes) # Requests library handles setting Content-Length automatically, # but this shows the underlying concept: custom_headers = { 'Content-Type': 'application/json', 'Content-Length': content_length # The size of the body in bytes } response = requests.post(' data=json_data,",
+        "id": "0ed9a4-03",
+        "raw_content": null,
+        "score": 0.47292688,
+        "title": "Mastering HTTP/1.1 Message Body Framing (RFC 9112 Sec 6)",
+        "url": "https://runebook.dev/en/docs/http/rfc9112/section-6"
+      },
+      {
+        "content": "Requests \u2014 a body is present if `Content-Length` or `Transfer-Encoding` is set. `GET`, `HEAD`, `DELETE`, and `OPTIONS` typically have no body (though the spec doesn't forbid it).\n Responses \u2014 all responses to `HEAD` requests and all `1xx`, `204`, and `304` responses have no body. Everything else may have a body.\n\n## Content-Length\n\nThe `Content-Length` header declares the exact size of the body in bytes as a decimal integer: [...] When the total body size is unknown at the time headers are sent (streaming, server-generated content, compression), HTTP/1.1 uses chunked transfer encoding.\n\n### Format\n\n```\nchunk-size (hex) CRLF chunk-data CRLF ... 0 CRLF [ trailer-section ] CRLF \n```\n\nEach chunk starts with the chunk size in hexadecimal, followed by CRLF, then exactly that many bytes of data, followed by CRLF. A zero-length chunk signals the end of the body.\n\n### Full Example [...] A parser that uses Transfer-Encoding sees a zero-length chunk \u2192 body ends immediately. The remaining bytes (`GPOST`) are the start of the next request.\n A parser that uses Content-Length reads 6 bytes (`0\\r\\n\\r\\nG`) as the body. `POST` becomes part of the next request with a different method.\n\nIf a front-end proxy uses one interpretation and a back-end server uses another, the attacker controls where one request ends and the next begins. This can:",
+        "id": "18c771-04",
+        "raw_content": null,
+        "score": 0.46265516,
+        "title": "Body and Framing \u00b7 Http11Probe",
+        "url": "https://www.http-probe.com/docs/http-overview/body-and-framing.html"
+      }
+    ]
+  }
+}

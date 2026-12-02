@@ -1,0 +1,39 @@
+{
+  "completed": 20,
+  "condition": "B",
+  "degraded": 0,
+  "elapsed_s": 244.988,
+  "empty_context": 0,
+  "failed": 0,
+  "questions": 20,
+  "run_id": "requests-B-test-001",
+  "run_stages": [
+    {
+      "candidate_ids": [],
+      "count": 0,
+      "extra": {
+        "command": "~/.nvm/versions/node/v22.22.3/bin/openwiki",
+        "tools": [
+          "openwiki_begin",
+          "openwiki_finish",
+          "openwiki_inspect_page_claims",
+          "openwiki_list_wikis",
+          "openwiki_list_workspaces",
+          "openwiki_next_page",
+          "openwiki_read",
+          "openwiki_search",
+          "openwiki_submit_page",
+          "openwiki_submit_plan"
+        ]
+      },
+      "input_tokens": 0,
+      "latency_ms": 1215.5801251064986,
+      "name": "wiki_server_start",
+      "output_tokens": 0
+    }
+  ],
+  "unresolved_citation_ids": 0,
+  "web_capture_failed": 0,
+  "web_triggered": 6,
+  "written_at": "2026-11-23T12:09:30.719302+00:00"
+}

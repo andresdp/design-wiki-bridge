@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:29997df7b9351a85cfa7d0ef1e681f0a5fa26747a0fd4de2c5c3180f78eef521",
+  "claims": [
+    {
+      "id": "claim_0e9d2ee775384a3eb37063f20534129c",
+      "statement": "A Session is the persistent state and transport boundary for reusable request defaults, cookies, response hooks, redirect policy, environment behavior, and mounted adapters; its adapters provide connection pooling, while per-call values are placed on a new Request and prepared for one send.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/advanced.rst#L8-L18",
+          "version": "repo-lines-v1:sha256:b56085848fe2e5de928aff8a3a34916a8a76289b409e0acc2df2b42cfea43162:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMGRjMTEzNmM1NzkxNGY4MTFhNjA2YzQwMTI4OGY4ZjFjNTJkYjFkNzQxOTI3MTczNWYwOGM0Y2Y2ZGMwMGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwODMyN2M2YmZmZDA1OGE2YTcyMzBmY2JkYTYzZjBkYjM0ZDVmMWU4YTc2YjI1ZDdkOGMwMGZjNzVlYzY2ZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiZmQxNTA2NGM2MDEyNDIxZTk1NmUyYjM2Y2UyMmU5ZjNiYTBmNmNhYmYzNmM1ZGRhN2U0MzkzNjIyOGYyNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZTQ5MzQ1NzM4NWJhY2NkMWIwNWZlZjlhOGM2OGMxZTMyNjNiZGJjYTY5M2QyMmE4NzMxMDc5NjhkMWU1ZmQifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L351-L445",
+          "version": "repo-lines-v1:sha256:810755927295f6e49dcca47d7cb1c1230ddd0dff59c2f789a5a64dd6425f1017:eyJzZWxlY3RlZExpbmVDb3VudCI6OTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiZDZhMzMzYTQ2MTVhNDkxM2Q5NzIwOWNjOGNkMTA3NjZlODhiMzVlNWEyNzYwNTkwMzNkMWYyMmM4NzRlZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE4N2E3NGZiOTAxN2JhNjk0NDc0YTY3ZTBhOThiNDIxNjIwNWNiM2Y1ZDJiMWFlMDAyZWZkNTM0M2FlN2I4ODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVkZGYyOGI4ZWI4NDA0NWU2MjUwZTliNDA4ODU2ZWYzMDEzMTU3Nzg3NzM4NGRiNjk5ZjM4OWJjNjU2OGJjMzIifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L519-L542",
+          "version": "repo-lines-v1:sha256:a3233a7b64e161f6fc2e046c8df351e758e12723d89cf3a094434c030a203f27:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzNGFiN2MzNmQ4YzNlYzUyMTVkZmU3OGM5OTM3ZDMzOTk1MzUwZTcxMGI4YzA3NmMwOTVjZGFhYWFjZDI5OGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzMzUwMmU3NzUwZjI3YjJiNjg1MDUxMzdiZjM2N2JlNTExYzc5YzA2MDhhM2Y0YzQ5MGIwN2UzNGI0NDljYmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1ZDk1YjQxZWU1OTJjMzM0YjA5NTUyNWNlY2Y0NDA0YTMwNTZlMDY1NzUxYzQzYjM5ZmFhMmViMGZjYWY5NzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwNzY1MWFmYjc3NmZlNTcxYjU4N2VhNWJhYjM4ZTU3ZGQ1NjQ5YTE1NmQ5M2VmZWU1ZmFhODMyZDhiMjFkMWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8587ff1b44fa4a1fa887a75c0681ce60",
+      "statement": "For mapping settings, Requests merges Session values first and request values second, so request keys override duplicate Session keys; merged keys whose value is None are removed, while non-mapping settings use the explicit request value when present rather than being structurally merged.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/advanced.rst#L41-L48",
+          "version": "repo-lines-v1:sha256:f73222629f6837dd556d03c59d8944c50b80305d865efdbc4a35f19bcdb9afc3:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE5OGY5Yzc4ZjMzYmRiYjA3NDFmMDU0NmVlMDMwZDZlODkzMWE4YzlhZjY4MWRmNmMwZjQyODBhMDUzNDRlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGU3YWUwOTA5ZjJhNzdhMjAwNzcxYTU2MDRkMjBkZjQ1MzE1YjgwNTc2NGE0NTczZDRkMTE0MGU4MzExYzE4MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGFkMjIzYmYwMzQ3MzhkY2EzNDYxMGRhYjg3ZTA3MDZiZDRmN2Y0OGEyZmU1NzU0YjQzMWU1MzM4MjVmOTJmOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWY5ZTJjNjdjMDQ0YjA1NjczOGQxZGUxZTY0YzJjYTY1MzZhMjFlMzFlOTRiOTIwYmEwZTJjNjQ1MjRiYTQ2OCJ9"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L500-L518",
+          "version": "repo-lines-v1:sha256:5534200b649d0abb8e0d612418cf71dd128be11467bf896732a5a8bfde7d4f34:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjZmQ3ZWYyZjNhZjUwY2FiZTg5MjY3YWU2M2E5NDIxZWMxNzgxZmIyZTFhNzQyMzc1NDE4OGQ1ZmIxZjRhZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwMTRhZWIwMTVlOGI4ZTcxMDdjNTQyNmZjODY2ZGZmOWRiYWMyNjBjNmYxMTZhYzM1ODYxYjcwOTk5OGM4ZmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjViM2M1Y2UwYWE0M2E1ODRlYjM0OTM1ZTI0ZWRjNzE1NzUxMzgwNjc1ODYzMTRkYTZkNmM5ZDgwYTM0ODhjNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkMGIyNzc1YmQ1ODc5ZjYxOWU0N2U0M2E5ZWRkOTRiMjNhNzJhMTFlOGNhNjllNjMyZTc4ZDEyODI4ZDE1ZjgifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L61-L91",
+          "version": "repo-lines-v1:sha256:87ffbbdcd2931bc36f63de22a2eb8ed03580d02b3158cc285d194f3dce61d030:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxYjIyODY0Yjc2ZjExZmQ2YWQwN2U1ZjQ1ODFiNjJhODFmOTUwMTM0ODYxMGNjYmQyZmY0YTkxMDBhMzE4Y2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2NzgzMGJkODI4YWUzYzgzMzJjODI3ZWE4ZGJkZjc0N2UzYzM4NTg5NGVjYjUwMGUzNzZiNGJmMGI2Y2JhNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2NjEyZDFkMzgwMTU5NzE5ODE3ZGE5OWI3NjVkN2E4ZWRhN2U2Nzc4NmE0MjVkNGQxNTQ4MDU1NmI4N2UyN2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhYTYwNGZhZmMwYzhiMzlmZDI0M2JlNDVlZmZkZDY2MmU0ZmMwMTljYTI0MDlmZmRiNTI2MDMwNWViMzFjNTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_01f6e024b16f49708f39cad9c13a96e0",
+      "statement": "Session.prepare_request applies Session headers, parameters, authentication, cookies, and composed hooks to a PreparedRequest, whereas Request.prepare calls PreparedRequest.prepare directly and therefore does not apply Session state.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/advanced.rst#L121-L168",
+          "version": "repo-lines-v1:sha256:2d6e6c369090ccb7f56b663f0e8ce92ac4d1503c5148dde6e7f39c5c37100341:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1ZDUyZjcyNDhkY2RhOTZmMDI3ODM2ZDQzNWYyNTc0MGUwZWI3NDI3ZGYyYmZiNzBkNmMzOTk4NmIyYjY2YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhkZGVlZmJlNTZkY2U1MjQwOTE5MGJlZGYyOGVjNjc3MDFlMmNmY2I0OWRmZWIzMWMxM2Y2NDkxMzgyYzc1OTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhYjM1NWUxMWUwYjc3MmNiMmQ2YTYyODFmNTRhNGYwNzBlYmQ5ZDU3N2Y1ODFlNGE5YjQzMDU5NzAxMTY5ODIifQ"
+        },
+        {
+          "resource": "repo://src/requests/models.py#L295-L318",
+          "version": "repo-lines-v1:sha256:a81a25dc2d4be6a61974aefebe0feba5c85ea7267871945ea95093aee948acc3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjZDdlMTQ1N2ZiMjYwZmQzYjMxZGFhMzY5Y2UwMGM0OTQ3Nzk2YTc0ZTZiZDE4MzVhNGZjOWZmY2JlMWY5MjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlNzFmNzEwMzc5OTMzZmZlYzAyOWVmOWUwNTVjMTMyMGIwODIwMmNhOWFhZmYwMmI0MjViZTllN2RiNmRmOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdjZWQxNDZlMDk1NzBhNDNlMzdiMWQwODA0NjRjNjkyNTQ0ZDU5MTBlN2Y4MWU3MTRmMTNkMzgwODFmYWJjOTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhODFmNWRlMzk4MTUwNWI4ZGIwZWUyMGFlMGMyMzA5NTU5MzBiMzBlMmM1NWQzMmE4NjZiYTg4Mzc3ZDVkMzgifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L457-L503",
+          "version": "repo-lines-v1:sha256:43278907fc52d3020a331405a18315cd4020bee8a45f71efebfa2cef10d03bf5:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3NWM2NmVhNDBiZTNhZThmZjE2MjExNGIxODQzY2E1OGFjNDZjYjIyYjU1ZmYxNWY5YzJiYjIwOTAyM2Q3OTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlMWE0MTE4NTVjMDA2MzQzMDAyN2U5NTY2MTJjMzRhOWJhMDQ0ZjY0Mjg4NmY5MmY3Y2M4OTU2MDk4MzU4ODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA3NzlhZjMxNDQ0ODY5ZTYwY2FiMWFmNzJmMTAyYThmZmQ4M2Q1M2I4NTllNjkzZTIxOWUzNGQ1MmU3NWVjYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0YjMxYTQzYjIyMWRmZjEzNDYzYWU3NDU2NzExN2Y3YjNhMTIxNDgwNTEzMWM0N2EyYWFiYmNkNTVkZGUwYzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_42190b44b7eb45f98c0d548718d863aa",
+      "statement": "Session cookies and request cookies are combined into a separate jar for preparation, with request cookies merged after Session cookies; therefore a per-request cookie overrides a same-name Session cookie for that request without persisting back into Session.cookies.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L469-L478",
+          "version": "repo-lines-v1:sha256:f856f73ce42c1af7b89c5dda01640a7808c9cd7b29ac0052c27c71235fbda7ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjYzk4NTdjNDZjMzMzYzIxNGI2OTlhMWMwNWJiOWNjMDE2NGY0OTQyOWI5MTBhNjRmMTgxMzhiZTVjMzNkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhZTUzZjBmZWY5MmM5NWNhYjBmYjQ3ODY0YjM0MDY2ODYwNTY4NjQ0ZjA3ZDYzN2VlZWZhYWJhOTFiN2ExY2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1NjY2YzBjYmI1NDVhNjA3MzUxODQ0MzA5ZTdlNWYxMzA2ZmU3YWU4NmJkMDZhOTI5YTE4ZTY3YzMxM2VkMDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhMGY4YjEzYjk5OWYzZTViYWY3NWI5ODdjMmJhODFmMmFjMmMxNTExNThlZTcyMjJkOTM1NDkxZTRkMjlkYTcifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L409-L420",
+          "version": "repo-lines-v1:sha256:f1c90f09d5a8e4518dcf13a7709ddbf9f6db46926e0c561736f9163623c6e44d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxMTQzMzZlZWI0MTAwNGFlOTBhMmRjMjdlZjQxNTE0M2FlYmI4MTJiZWYxM2I4M2NmOGYwMjhlZGIwYTlkYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiMGMyMTQ5ZGIzZDExYjA1YjM2YmMyN2U1Y2JkODkyMmUwZGVlZjUxNmE2MjIwOTE4YjI5NWViNTY1OTI0MWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhjYWVhYzcwNWY5YmM2M2NmZjQzODMzZmQ5NjZkMWJiNGMyYTVlYmNlNGMxNzM3ZGVlNjAyMmY1OGU1NGMwNDgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e6329231ebf343428315b03f812d9dc0",
+      "statement": "PreparedRequest.prepare_cookies stores the jar and generates the Cookie header through CookieJar policy, but cookiejar header generation will not regenerate an existing Cookie header unless that header is removed first.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/cookies.py#L140-L149",
+          "version": "repo-lines-v1:sha256:764b836b94fa7300af3c0ec2ef429569b3fd9d8ff2b97baab98ce336b6f6c236:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3NjAxNjJhNDdhMWIwMTYzMGI1ZjY3MWU4YTUwNWQwYWU0ZWE3MmJkZGFlOWZiNzRhYTM0ZGY4YWM3ZWUwNzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIwMWYwMGE5MmQ5ZjY2MTkxZTE2Yjk0ODAzNGJkNjhjNjJiMDQwOTliMTMyM2IxMDgwM2ZjODk5ODZjNzQ2NTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkYzFjY2E5NjA4ZDE4MDc1NzU3MGFkNGM0ZDE4NGEyNTFmM2E2MmUyMTMwYjE0YzRmZjc4NDQ5ZTMyNzViYzEifQ"
+        },
+        {
+          "resource": "repo://src/requests/models.py#L610-L629",
+          "version": "repo-lines-v1:sha256:e8c1617d4ef0ec11d09a24f7a402b6c89977dfc30e19d4216686ecb91ad0cfe4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMDdmZmQxZTBkM2I5ZTc1NWE2ZmIzMDRiODM5YzE0Nzg1YTY4OGU4Yjk0OWI0ZDZjMGI4NmU0NGNjMTRlMDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjZDFmNjBmMjg3MjczYTNmMzUxNzE0OGMwYjQ0YzdhZjkxNWQyYTc1NDViM2ViYzQ3MGM0ODcyYzAzOTNiMWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk2MGNlYWMwMzVkMGM3YWM4NWRhOWY4ODk4OTEzMDJhMDI3NWQyMWM3NzM3NWZlNGNkMGYwNWJlNWZiMTIyOWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e78ae93104234d7fbb16db70b7725667",
+      "statement": "Response Set-Cookie headers are extracted into Session.cookies after sending, and redirect processing extracts cookies into the copied next request, merges Session cookies, regenerates its Cookie header, and persists each redirected response's cookies; thus cookies set on redirects can be sent on later hops and later Session calls.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L240-L281",
+          "version": "repo-lines-v1:sha256:50ca81d96bb14c598c89262fc108f64639ff2f9edfe45b2c26cc428fd4bd19a7:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkMmI4OGM1NTVmYjdlNWNmZjJiYjIxMWU3YzUyOTYxYzY1YjdlMmJlOWE5OGY2ODE3ZmY4M2U3YTgzNGRlNGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3NDlmMDU1MTJkZGM3NzBhMjM3ZDkyYjU2ZGE4Y2FiNWVmNmUzZWY3MTVmYzQxMmYzYzAzOWE4YzFiYWI4MTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI2M2Q1NGJmMWM5NmVhZTFjYzdkMjk2NGM2ZjBmNDJkOWU5NTQ1ZTI2NWZjYTQ0N2U3OTM3YmIxZjQ4ZjFhMTcifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L692-L724",
+          "version": "repo-lines-v1:sha256:8ba893dbf1e895ecfaf64796d618dc1511b89bacf0b150bc1f21c882c0c38e3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5M2Q2ZWM3MzkwZmM3MTQwZTA5ZGIwMDg0NzM2YjNmZTY5ZGFkNzkwMzBhNDJlZjk5ZDBiNzRhNGU0MjU5ZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2OTUxNTU0ZmUxZGE3MTAzMzk3YjhlMjBkNDQ5Njk5OGY5NTgyNjNiMmUwNzI4OTUyZGYyNzlkNGJkYTYzNDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiMTI0MjA5NjRlODAyNmI4ZjE2YzczOThhYjNmNGYyMzU1NzVhNDg1OGU1Njk2NjJlYTMwNWRhYzUzMjA4N2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkNDY2MDUzZDRiNDFkMzU2NjA2ZjYxYWRmYzg0Yzg5MjQ2NzRlNmM0ZDZkNWRkZjc1OTgyOGI4Nzc5ZmIxZDQifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L376-L413",
+          "version": "repo-lines-v1:sha256:79e77772c5abd93be399d7fa900f13f6b9197ffb18dd7f255b9b71ca30566f00:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjN2RjYjJiYTlmOTMwYzI3MmY3MzU2NzgzNDIxZWFlMGM0ZThmYWE2Y2YzYWYzZDI4YmYzYzE0YTY2ZmFiNDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlMDljMjg4Yjk5YTBhODBmZWYxOTQ4NGEzNmViMmQzM2U1OTk1ZDVlYjM4MTBhZTk0MzgxNjg0ZWFiZWZjYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1N2MwMThjNjQzYzhhYWU5NGEyNzZiZTEwNTBhOWNjNzgzYmNkMjIzMzVmNGRhZGE0YWZjYzQxNTJlMzIyMDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyZjFjYjJkNzg1Nzk3YTIxZWNmNzM2ZGEwZjFiMzJiMWExNGVkYWExZjk3ZTNiNjUzNTRmMmQ0ZTlhZGE1MjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3c5fc766a3bb441f98ca3133f63c5cce",
+      "statement": "RequestsCookieJar is a CookieJar-compatible convenience class with a mapping interface, but Requests internally relies on the CookieJar interface and accepts generic CookieJar-compatible implementations.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/cookies.py#L176-L198",
+          "version": "repo-lines-v1:sha256:35fe9f36ba087497ecbbdb76947280aaf44d0037b6ff4c9a13d45fcb504c098e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiZWNiNDQ3YjcyMTNkNTAzODAyNWJlZDVlMTE3YjU1MjM3YmRmNmI4OGMxZmJmNTUwOWQ1YWYzN2E2OGRiZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAyYjI1NzhkODVmMDU0N2ZhOTE3ZGE3YjE4ZDIwNzg5OTE4MjlhNTM4MmM3OTEyOGJlMTZmNmYxMDg4ZjdhYjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYzNDgyMmNhMzdlYjNiMTgxMDVkYTk0NjI5ZjYyOWIxZjdhMTk2YmIzN2JiODdiMmRhOGQ3NDBiZmMyMzE1YTUifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L421-L440",
+          "version": "repo-lines-v1:sha256:4d054692acd4b2761bdf6e09474579bbf11341dcf5d6ae0e7043cf3fe2dc3f7f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3MTE1MGM0Njk3MjFjMTU2ZDM2MTdlODEwZTJkZjk1Y2M1NGQyZjM2MDQ4NTM4Nzk5NzhkMDRmMWZmZWE1NTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0YWM2NGM0ZTJiZTZhNDM2MTJjNmMwNjk2NGM1NjhiODk2MGYxNDFmZTEwZTRjZWJiMThkM2UxZjhmMTgzOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI3OGIzNTc3MmM5ZTFkMzU0ZmFlY2I1YTM1MmVkNjBkZmRmOGQ0YTRlODY4MzkwZGQ0OWE3NWM0MTBiZjRkOGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY5ZTM5YzNmZGNiYjk1ZTBmYjk1ODRjMDAwZWZlNWM3OWE2M2U2ODczODBhNmU5OGEwMjYxNTQwYTkyMGZlNmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a47b1c048fc642f38ca37f407d85996a",
+      "statement": "The only built-in hook event is response; hooks may be a callable or list, are dispatched in order, and a non-None hook return replaces the current response passed to the next hook. merge_hooks prevents an empty request or Session response list from suppressing the other list, while a non-empty request hook list overrides Session hooks.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/hooks.py#L10-L33",
+          "version": "repo-lines-v1:sha256:63425953865e6ffdfbdd406381ca6cb3c1529ff96169982a6f03b3c3d551f5d1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxNGI3Zjk0MTM5YjQwMWNjMzdjODI1ZTNmNjI4M2ZlZThkMDYxMTI4YjUyMmYyMjk5NTQwYWY0MjNiYjU3MjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5OWMwYjBhZTNkN2RkYWIzZjJhNGI0M2RjYzkxMDc0Njc1NDliNGNhMDM5YTgyYTFmN2EzMDM5MWNkNTIxOGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4NmY1ZDAzMmY4ODA5ZTNjYzI4ZjIzNzYwY2YzZDkwM2E2YzljMzVmZGYzNWJkNjk0MTJhOTZjNGVjYWEyZmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L98-L116",
+          "version": "repo-lines-v1:sha256:1747f7cdb5386cf2cc808b8db65a692e591a2107becab1d6ecfa3d2fbad7cbdd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4MTQ0YjUyYTBlMDU5YzFiNzdmYzg4ODE5ZWQ0MGE0NjJkZTQ0MjE1YjMwYTkyMjcwZDRmOTE3NmIxMWM0OTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2OWNiNjU2Y2JkMDMyM2IxODg4MTY1M2Y1ZjgwNzI2MDc4ZWM2ZGRkOTEwZDE1MjZhODUxYTEyYmE2Y2Y3YjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxODA2N2M5NzhiMTQ1OTBlZGI2MWZlZTVjNTBjOWRjMzQ5ZGVmMWE3ZTQ2NGJlYWQ0MDA1NDA4MGQ2NzRhZTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMzMGVkZDY4NmE0MjRiZDA4NDhjNjM5YzllZjEyNGEyNTAyYjVjM2VmN2JkMWUxYWEwNjg4ZGMzYmFmZDk1OTUifQ"
+        },
+        {
+          "resource": "repo://tests/test_hooks.py#L6-L22",
+          "version": "repo-lines-v1:sha256:43cd99d49abc7ae55a54b1e772e06d025a15528a574555fc423a651997cc87f5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3YmZiOTljNjg3OGY3YWQ1ZmI3Y2QyMjA4YzZhZjJjZjIzZjI3ZjQxYTcxOWQxNzY5YjQwNTAyM2ZiZTc3M2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwZDgxZjFmZmY3ZTA2ZGUwYTc3OTcyOTk5MjY5M2M1OTgzM2IzNDM0ZmY3OTg5NDllODg3YzExNDRhMzQzMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwZGVhMzgxZWU4ZmVhMGNjMGRkNzJjYjU5YjI1OWE2Mjc2ZDRkNjlkOWRlMDBmYWM5ZmMyODAxMTYyNDNjNTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L1156-L1204",
+          "version": "repo-lines-v1:sha256:20612f03f4e736dbc0d0e9f07e412f974aa4aa86757c2d96ac4fe5e6cee78e6b:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4YjkzM2YwZjBlMGU2ZmVjNjZhMzE1YjZlNDViNDkxMjk1ODY2OTgwODg4ZWYzNTczZTBiYzhkZmZkZTFmZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEyYWQyZDhmZWVmOGZhNGNmNDJhMGFmOTA3NWJlMzJjYzMwZjBjMDk5NzY2MmJlOTI2MzIwNTBiYWY1NmE4ZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyMjYyZGQ2ZDhjODIzOWY5ZTIwZTkxZjIyMDQ0Y2E0MmJkZWExMTQ5YTkwYmUxMmQ0OTkwZWExNmFmMzM2Y2EifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_74ad36865ee94389932827102f800d67",
+      "statement": "Session is a context manager whose exit calls close; close closes every mounted adapter, so using a Session in a with block releases adapter resources even when the block exits through an exception.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/advanced.rst#L67-L75",
+          "version": "repo-lines-v1:sha256:78f380938b38e3bc80c9047f42ce04b3a0312f59378452a81040932f20f06880:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjRmYTc4YTU1N2ZiNmY1ZmEzZmMzMWFlYjRhMDAwODk5Y2JhZDA3NDM4YWUzYTEyMmNkZGFiOWQzY2QwOTNlZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTcxNzNhOGU5MzcyNTFkMjEyZTY0NTMzMTc5ZmUzOGI3NjlmYmY3NmFmYTUzMThlZGZjMzBmZjBiMDhjYTY4ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjMzZWEwNzY1ODIzM2RkMmQ5NTkwYWRhOGZhMmI2NzQzMjVhN2JmZDkwZDc5M2MxYmNkN2E0ZjEyMDFkMzJmOCJ9"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L451-L455",
+          "version": "repo-lines-v1:sha256:024671c56beefe24e1cc59b86984a5088cdfae1499774d278e4e77637660aac0:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjA3MjlmZWRhMmRjNTEyMjcyZjQxMDZhNzI5MzkyZDMyZjE2YzE5OTU2YjJkZDgzMzk3YzRlNjc4NGVlZWIxNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWNmNmRiMmIwOGY1NzA3MDNjNmZkNjBiNDA4MmYzMTFhYmZjYjk2ODE1NGZiMjFmNjViNjE5YWFiODA2MWE0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2E1ZjRmMDg3NzIxZGIwY2ZiOTZjNDEwOGU3YWQ4ZDc1NjFmMzVlYTdjN2YxYTg1MzM3MTY5ZTRjZmNhNWFjYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2IyYjBmYmFjN2U3ZjMwNWQyY2VlOTJjYjg0MjI0MDQ3MTU4ZjQ5MmM2NjM1MjNhNzg0ZTBhOGMxYjhlNTAwZiJ9"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L790-L797",
+          "version": "repo-lines-v1:sha256:d118efd1333c21ebf0db150e0fa094e94ebd360e714612b87798fb46874b786c:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2VkNmM2OTMwNzIxOWFmYzUwOGIwZGFjNmEwNjBjYmMyMzMzMmZlYzU5ZWE5NjdkMjgxYWEyNGRhYWQ5M2ZlYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODU4NjY3ZWE2N2QwN2I1ZmM0N2U4YmVmNGMyODAwZGVjOWI5OWRiMWE0NTljNTliNDE4OWU3NjAwMGI1MTFjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWM5NDE1ZGYzZjBhNTcwMjQxYWNlNGFkYTRlNjFjZjlhYzVjODUxMGJjYzYzMjY0NDFiZmY1YjcwZTlmNTk2MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c234d091361c4020a8ceb849917da231",
+      "statement": "Redirect processing copies the prepared request, normalizes the target, adjusts method/body and cookies, rebuilds proxies and authentication, and enforces max_redirects; authentication is stripped when should_strip_auth determines the redirect is unsafe for the existing Authorization header.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L161-L281",
+          "version": "repo-lines-v1:sha256:f79c3b7014cc2305d37f6d50962c30bbeb23df4dcbd0138f2478d49eeba92c29:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwN2IxYTE0ZTg2NjAyZTI4ZjliZGI5YWNlNjNkYjg3ZDRjNzc4ZWE1MmJkOGM0ZDY5NDUzZTgwYTk3YTk2NjBjIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlMTg3NjUxYmJlMTI2ZTgwMjA4MzIwZDEyMWMzMzE2YzFmYzlkNTE1OTZlNDAwZTFjYmM5ZTJhZTMxNGE4MjY1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyNjNkNTRiZjFjOTZlYWUxY2M3ZDI5NjRjNmYwZjQyZDllOTU0NWUyNjVmY2E0NDdlNzkzN2JiMWY0OGYxYTE3In0"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L294-L330",
+          "version": "repo-lines-v1:sha256:2a8f77454030ebf76ddb49967e429f9ddffb9793f6691339a4c947745249c8be:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2NTZkNjAwYWRhMGFlYTM3YjhlMjYwMjc5N2VhOTQ2NGVlNjVhY2NmZDY2M2RhZGM5OTRlOGVlMGEyZWIyMjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmZGQzMDNkNWYxNDRiZWVkY2ZlNWNiNzVmZjJhOWMwZTdmOTM0YjdlZDYxYzYwNGQyN2UyMjA3NTVjN2ZhODIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4YTUwNGE5OWQ1MDMwYjdmZDY3ZjQzYmY2NzUwYjRlMzJmMTgwNWNkNzhiMDdjMWNmM2U0YjBmN2E5MzgwYTAifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L702-L724",
+          "version": "repo-lines-v1:sha256:c3fc494ede97756d59caed3d2cacf08f022552d62d3d0617561e2d26479b4ff6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwOWRlYWJjMTc5OTM3ZjYzZTgyODIyM2Y2YzAzNmNhNjk2OTk1YjU1ODBkNTc3NGFhNzM4NjE2MDQzODA4MGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2OTUxNTU0ZmUxZGE3MTAzMzk3YjhlMjBkNDQ5Njk5OGY5NTgyNjNiMmUwNzI4OTUyZGYyNzlkNGJkYTYzNDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5ZDg1OGM5MTdiM2YyMDU5NzI3Y2QyYTg1NDQwYTJlNWE0NTQ3OWRmYmIyMTk2ZTAwMjczNTBmYTVhYmI0OTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkNDY2MDUzZDRiNDFkMzU2NjA2ZjYxYWRmYzg0Yzg5MjQ2NzRlNmM0ZDZkNWRkZjc1OTgyOGI4Nzc5ZmIxZDQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8bea246d693d4fcf9b16c275d88833ea",
+      "statement": "The prepared-request flow does not automatically apply environment settings such as proxy variables or REQUESTS_CA_BUNDLE; callers that use Session.send on a prepared request must explicitly merge environment settings when they need that behavior.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/advanced.rst#L151-L180",
+          "version": "repo-lines-v1:sha256:e3e8a4519dc22f3de2bea93f2dc98a51cc1e5a48a7f78438d435eb8cbdfd543a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzMjE0ZDE2MTU1MTNkNGIyODM4MDY2MzA5NGFjMmU1OTY1OTA3MjBhOGZlNGRkYzdhNmY4OWNkYjc4YzEwYjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiMGE0ODUzNDNjOGQ3ODc1YWRlY2UxMTMwOGNlMTRlNTI3MjNhNjY4YmM5M2UyNmZlNGQxZDNlOTY3MDIzMDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQzOTJjMDljN2ExMTNjNWRiOThkNWMxYWY5YTQzOWQwZDNlNmYzNmQyMzIzZWZkYTFhYzM4ZDE5ODJlMmYwYzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNkOTlmNDZmODFkZWI0NDRkZmFiYWUwN2VkZTA5N2QyNDNkMDFlZmM2MDk5YTQwNWM5ODJhOWUxYjViNGRiOWEifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L741-L768",
+          "version": "repo-lines-v1:sha256:e284f3518d177418003a16c4d7f75dd6fd0124b8a8c58aff42a312838f82f6d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxMDM0ODFjNTdkMGYwZGMwZjc2Y2QyY2M4YjM2MDRjNGU4Mjk2ZGE0MTIyYWRkMTllODE3NDVkYzdlMzMxYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1NDBjZTVlYjBlZThlMTQ5YmQ3MTc5YjQ1YzRmYWViNDJjNjVkMGNlYmU2OTk3ZGViMzlkZWE1NTEwMWFkZGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhYzQ5MDk2MmQ3YmZjNGY1NDkwOGMyMjc4NzM5NjRiMzI1OTRjMWE5ZWYxZjc4ZDE3ODg3NDVkMGU1NjllZmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlODc1ZDc4ZGM5YmQzMzZmZjRhNWJjZTM1MDllZDUwNTc5Y2JhYzA2YTA5MWQ2N2EyZTM4ZGUzYWM2MWVkOTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c958d655430745009cb0d93098c0a28c",
+      "statement": "Session.send dispatches response hooks before persisting response cookies and resolving allowed redirects, and passes send keyword arguments to the hooks so they can reproduce or inspect the request context.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L685-L724",
+          "version": "repo-lines-v1:sha256:9d80f4a957aa8fedae11f11c8704a21926209d9735645f1dbf784f26a5abb926:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2OTUxNTU0ZmUxZGE3MTAzMzk3YjhlMjBkNDQ5Njk5OGY5NTgyNjNiMmUwNzI4OTUyZGYyNzlkNGJkYTYzNDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmYzI0NWFhMzVmOTMxODM2YmY1NjFmZmI5Zjk1OTZkZDhjNGJkZGRiZTc0YTAwNzg0NjFiMTIwMjk2YmMxNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkNDY2MDUzZDRiNDFkMzU2NjA2ZjYxYWRmYzg0Yzg5MjQ2NzRlNmM0ZDZkNWRkZjc1OTgyOGI4Nzc5ZmIxZDQifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L1156-L1165",
+          "version": "repo-lines-v1:sha256:77a96f58f58da136223b06cbe2b4ed266b039baaa672b13811bf6b6cd1a8c47d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4YjkzM2YwZjBlMGU2ZmVjNjZhMzE1YjZlNDViNDkxMjk1ODY2OTgwODg4ZWYzNTczZTBiYzhkZmZkZTFmZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEyYWQyZDhmZWVmOGZhNGNmNDJhMGFmOTA3NWJlMzJjYzMwZjBjMDk5NzY2MmJlOTI2MzIwNTBiYWY1NmE4ZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2NGNhMjJjN2U4NDViYzViNjQyYzgyZDhlOTZkMTE4NzNjNDNkMGYxMDczZmIzOWU2YzM1MjY4ZmUyNDk5YWEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T14:27:38.275Z"
+  }
+}

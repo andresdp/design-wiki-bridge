@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_9bb7312389d7_2026-11-23",
+  "captured_at": "2026-11-23T11:45:46.331770+00:00",
+  "key": "9bb7312389d750dff1f7f5ba4a2dd5b476dfb760752ec4432f360427bbdee2ee",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "When Requests 2.32.5 follows a redirect, how does it change the method and the request body for 301, 302, 303, 307 and 308? Where does that agree with RFC 9110?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "When Requests 2.32.5 follows a redirect, how does it change the method and the request body for 301, 302, 303, 307 and 308? Where does that agree with RFC 9110?",
+    "request_id": "505d1af4-1cb9-4853-bb37-b29f3afaed14",
+    "response_time": 2.14,
+    "results": [
+      {
+        "content": "308 is the strict, modern 301. MDN: \"The request method and the body will not be modified by the client in the redirected request. A `301 Moved Permanently` requires the request method and the body to remain unchanged... but this is incorrectly handled by older clients to use the `GET` method instead\" (MDN, 308). RFC 9110 is blunt: for 308, \"the client MUST NOT change the request method.\"\n\n### Two codes that aren't redirects (but get mistaken for them) [...] ### POST \u2192 GET surprises\n\nThe single nastiest redirect bug is a POST that silently becomes a GET, dropping the request body. This is exactly why 307 and 308 exist. Never put a 301 or 302 in front of an endpoint that must keep its request body - a payment callback, a webhook receiver, an API write. Use 307 (temporary) or 308 (permanent) and the method is guaranteed to survive, per RFC 9110's \"MUST NOT change the request method\" language. [...] ### 307 Temporary Redirect\n\n307 is \"302, but it keeps its promises.\" MDN: \"The difference between `307` and `302` is that `307` guarantees that the client will not change the request method and body... With `302`, older clients incorrectly changed the method to `GET`.\" For a plain GET request, \"`307` and `302` responses are identical\" (MDN, 307). RFC 9110 puts it in normative terms: the user agent \"MUST NOT change the request method if it was not GET or HEAD.\"\n\n### 308 Permanent Redirect",
+        "id": "2a2f1b-00",
+        "raw_content": null,
+        "score": 0.6962682,
+        "title": "URL Redirect Types: 301 vs 302 vs 307 Explained",
+        "url": "https://minily.org/blog/url-redirects-301-302-307-explained"
+      },
+      {
+        "content": "On the method, 307 is the most explicit: a user agent that follows the redirect automatically MUST NOT change the request method. RFC 9110\u2019s section on 308 has no such sentence. Instead, the specification says 307 and 308 were added \u201cto unambiguously indicate method-preserving redirects,\u201d and the 301 section points to 308 for cases where changing the method is undesired.\n\n## Why 301 and 302 turn POST into GET [...] 307 and 308 aren\u2019t in these method-conversion conditions. When the redirect can be followed, Fetch therefore does not replace the method and body with GET and a null body. The conditions also show that this conversion does not apply to PUT or DELETE on 301 or 302.\n\nThat does not mean every request body can always be replayed. Earlier in the same procedure, Fetch returns a network error for a non-303 redirect when the request body cannot be replayed. [...] RFC 9110, the HTTP specification, groups 301, 302, 307 and 308 as redirects that say \u201cthis resource might be available at a different URI, given in the Location header.\u201d Two questions tell them apart:\n\n Is the move permanent or temporary?\n When the redirect is followed automatically, may the request method change?\n\n| POST\u2192GET allowed | Method kept |\n --- |\n| Permanent | 301 Moved Permanently | 308 Permanent Redirect |\n| Temporary | 302 Found | 307 Temporary Redirect |",
+        "id": "1d3c37-01",
+        "raw_content": null,
+        "score": 0.67875296,
+        "title": "301, 302, 307 or 308? Permanent vs temporary redirects, and why POST turns into GET \u00b7 Motitory",
+        "url": "https://motitory.com/blog/http-redirects"
+      },
+      {
+        "content": "The original HTTP specification intended 301 and 302 to keep the request method. Browsers did it differently: when they followed a 301 or 302 after a `POST`, they sent a `GET` to the new URL and dropped the request body. This became so widespread that RFC 9110 now explicitly allows user agents to change POST to GET for 301 and 302. [...] To have unambiguous codes again, HTTP/1.1 introduced 307 (temporary, method preserved) and 303 See Other (always switch to GET). The permanent counterpart 308 followed later in RFC 7538 and is now part of RFC 9110. Together they give you a complete set:\n\n| Method may change to GET | Method always preserved | Always GET |\n --- \n| Permanent | 301 | 308 | \u2013 |\n| Temporary | 302 | 307 | 303 |\n\n## What \"method preservation\" means in practice [...] 307 Temporary Redirect is a temporary redirect, like 302, but the client must repeat the request with the same method and body.\n 308 Permanent Redirect is a permanent redirect, like 301, with the same guarantee: method and body are preserved.\n\nSo the relationship is simple: `302 \u2192 307` and `301 \u2192 308`. The only thing that changes is how non-GET requests are handled. For search engines, 308 behaves like 301 and 307 behaves like 302.\n\n## Why 307 and 308 exist",
+        "id": "eb54e2-02",
+        "raw_content": null,
+        "score": 0.67854,
+        "title": "307 vs 308 Redirect: Method-Preserving Redirects",
+        "url": "https://redirect-tester.com/307-vs-308-redirect"
+      },
+      {
+        "content": "`Location`\n\nAgainst 302. RFC 9110 lets a client change a POST into a GET when it follows a 302, for historical reasons. MDN puts the difference plainly: with a 307, the client must keep the method and body unchanged.\n\nAgainst 303. When the follow-up request should become a GET, for example after a form POST, HTTP uses 303 See Other rather than 307.\n\n307 is not in RFC 9110's list of heuristically cacheable codes, so caches reuse it only when the response carries explicit cache controls. [...] A 307 redirect sends a request to a temporary URL without altering it. In HTTP (RFC 9110), 307 Temporary Redirect means the resource is temporarily at a different URI. When a client follows a 307 automatically, it must not change the request method, so a POST stays a POST. Clients should keep using the original URL for future requests.\n\n## Why a 307 keeps the method and body [...] The server should send the temporary URI in the `Location` header. 307 and 308 were added to HTTP to signal method-preserving redirects without ambiguity, after browsers began turning 301 and 302 POSTs into GETs. MDN describes what follows: the redirected request reuses the original method and request body.\n\n`Location`",
+        "id": "cf0419-03",
+        "raw_content": null,
+        "score": 0.6322757,
+        "title": "What Is a 307 Redirect? Temporary, Method-Preserving",
+        "url": "https://pagepro.co/glossary/307-redirect"
+      },
+      {
+        "content": "MDN states that after a 308 the client sends the redirected request with the same method and body. A 301 has a looser rule: for historical reasons, RFC 9110 lets a client change a POST into a GET when it follows a 301. MDN therefore recommends 308 over 301 when the method must not change. Like 301, a 308 response is heuristically cacheable.\n\n### 308 in Google and Next.js [...] Based on 35Clutch reviews\n\nseo\n\n# What Is a 308 Redirect?\n\nA 308 redirect is the strict form of a permanent redirect. In HTTP (RFC 9110), 308 Permanent Redirect means the resource has been given a new permanent URI. It works like a 301 except that a client may not change a POST into a GET when following it. 308 and 307 were added to make method-preserving redirects unambiguous.\n\n Reviewed by \u0141ukasz Gawin\n Reviewed 4 Nov 2026\n\n## 308 as the method-preserving 301",
+        "id": "e8280a-04",
+        "raw_content": null,
+        "score": 0.5609142,
+        "title": "What Is a 308 Redirect? Permanent Redirect Explained",
+        "url": "https://pagepro.co/glossary/308-redirect"
+      }
+    ]
+  }
+}

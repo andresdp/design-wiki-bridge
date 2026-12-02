@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:25e3edea9e57b7abf72aab9daa743c1de87ecff9de7046b2be50a41d8e7229b7",
+  "claims": [
+    {
+      "id": "claim_3256d85684c34293baccad1e8608ddf1",
+      "statement": "Requests publishes module-level HTTP helpers (`request`, `get`, `options`, `head`, `post`, `put`, `patch`, and `delete`) that construct requests and return `Response` objects; the top-level package re-exports those helpers together with `Session`, `Request`, `PreparedRequest`, and `Response`.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/__init__.py#L145-L184",
+          "version": "repo-lines-v1:sha256:42fe532c8830839e4897e61dfc3e6b96e8ebca972217af20d1282039d14a078a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhMTFlYTQ3Yzk5NzlhNzJlZTljZDNmMTM0N2RmMWZjM2ZjMzAyZDFkMjQ4NmY0Y2JiOWI2ZDY2MGE2Mzk3ZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2YWVlOTNmMzQwOTk2MzI3MzRiOGY5OGQzNjliODAyYTJhNTUwYTAxOTIxNGIyOGY3MzAzMmVjZTg4YzYzMDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzNWQzMTE2YTc0ODczYzg5ZDkyNDYxZmEyZmNkNzE5MmQwYjc5ZDY1ZTllZjUxMzc2NjQzMWY4NGIyYTY3MDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/requests/api.py#L1-L157",
+          "version": "repo-lines-v1:sha256:fd96fd39aeedcd5222cd32b016b3e30c463d7a3b66fce9d2444467003c46b10b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTU3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJhMzAzZWNkZDRhNGQxMGYxOWM3M2ZkNDJmZDEyNDM3ZmQzMzU0YTgyNjgxNjA1ZGE1MjU1YTk3YTM5MDY4ZGJiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJhZDViNWMzYjdiMTBlZWMxNDg5MzBmODM4NGRmMzI1NTA1NTYzYWZmZjJiZWEzYjkzMDVhY2IxNmE1NWE2MWY5IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MCwicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_79f44bf7c47341f0bc72ac11a6a833e7",
+      "statement": "A module-level request creates a temporary `Session` with a context manager and delegates to `Session.request`, ensuring the temporary session is closed after the call; `Session.request` constructs a `Request`, prepares it, merges environment settings, sends it, and returns the response.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/api.py#L12-L75",
+          "version": "repo-lines-v1:sha256:1e411b93f9cacf5dedfcfc723dd02c8c6664f037dd24fb9f18e884fdb95c9c6d:eyJzZWxlY3RlZExpbmVDb3VudCI6NjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg4YzIxY2Q2Mzc1ZTBmMmQ0Njc1OTNjOTNhMzJlZmJiZmRjNjNmZTA1ZmRmNTZjZDBjNGEyZTZmYTFkYTEyZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkZWFjZmRkNjNhNTc2ZmU5NTJiYWM0ZGJmN2I2NmVlYzQyYzAxYjMyNTBhY2IzOTlkZmU5ZWQ2NzI1Mzk0MTYifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L521-L601",
+          "version": "repo-lines-v1:sha256:94da742161bc08fb990d41d3e2cf789bcfb0bd0fc0477ed946ffdc69048dd92e:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmYmY1NzdlMDNhMmQyMWY5MWIzZjNhZGU3ZTQ1ZDliNzc0NmI4MWViYjE2ZDc5ZTZiODVhZTBlNGQ3ODk3NDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0YzQ1Njk2OWM5MmNlODkyZjM3OTYxNGI0NTA5OWRjMTQ0YjY0MTYwOTA0Njc1YmQ2Zjc4YmVjZDM0Y2IzZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmMDZlZmE1ZTQwMzUxNDU5MDZlZGM1MzIzMDM1MTA5OGUxOTY0NjBhMzljNWI5YWI5MmYyNjYyNjVkM2VkNTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6d900aa5491446458b1f2ddb4327f95f",
+      "statement": "The package supports Python 3.9 or newer and declares runtime constraints for `charset_normalizer`, `idna`, `urllib3`, and `certifi`; optional extras provide SOCKS support and an alternative `chardet` detector.",
+      "evidence": [
+        {
+          "resource": "repo://setup.py#L7-L49",
+          "version": "repo-lines-v1:sha256:d1c14f4eb1032d2ead4a4ecaba0b07e66e6287f7dc97807d8d82493c649f5b03:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5NDE2ZTA5Zjc4YmEzMTZjMDMyNTY4MjEzYjg1NWVlNzU2ZTQxNTY1ZDkxOGYwOTUxOWM4MWZkNjIwZjQwNjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMDYxYWU5YTEzYTQ5ODIzZGNhODYyMzkwNDE3ZDFhYzIzMGMzMWI4MDA3MGMyYThiNWZlY2ZlY2NmMjk2NzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3OGYwYzJhYTYzNWM3NGVhZjIyMmNlYjVlOGQzMjdmZDI4YWIwNmY0YjQzNTdkNzA5NzRmODE2NmMwN2M5MTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1e825ed279004541bfb68e1377ba3ba5",
+      "statement": "The repository's Makefile defines the primary developer commands: `make init` installs development requirements, `make test` runs `pytest tests`, `make ci` adds a JUnit report, `make coverage` runs coverage for `src/requests`, `make docs` builds Sphinx HTML, and `make test-readme` checks README and HISTORY markup.",
+      "evidence": [
+        {
+          "resource": "repo://Makefile#L1-L27",
+          "version": "repo-lines-v1:sha256:c31f5628de71af324c7db9b61579e8a287caae87f76586d70994a7dc86964ec7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxNGFjOGQ5NjNjN2ZmNjRlZGU1MWU0ZjdiYWM3MjIyN2VkZWEyOTUxYzY4NmJkODZjZWIzNDVlZjUwOTA3MDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiNTdlOTc4YzkyNmYwMmM1MmU3MmVhZjkxYWEzMmM2NmZjMjFiYmZlOTkzNGFkMzBjNjUyYWFlN2FiYTczOWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3c6284d13d8b4fd8a1aa08fc85fb6253",
+      "statement": "The documented contributor loop is to establish a passing baseline, add a test demonstrating the change, implement it, rerun the full suite including the new test, and submit a pull request against the main branch; pre-commit supplies the repository's formatting and style checks.",
+      "evidence": [
+        {
+          "resource": "repo://docs/dev/contributing.rst#L45-L106",
+          "version": "repo-lines-v1:sha256:e564c2523b769b21b4bcad9081f5c65e2aa8764de7d10d0604768033e1ccc5d6:eyJzZWxlY3RlZExpbmVDb3VudCI6NjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzYTNjZWI5YWVlNmE1Y2I5YzgzZmQzZGQ3YjNiYWEwZDQ4MzYwNTBiMjRmZjkzZmYyMGY3Y2YxZjk3MjQ4NWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyYWVmZGUwNDAxODYzNDZhNWFjYzg4Y2U0MjcyOTE4ZTdkMGUxNGY5OWUzNTRiMGUyYTBlNDNhMTBjNjRiOTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE2MDFmN2I4Zjg0Mjc0NTkyODVhOGY5ZTkxYTEyZjMxNjBhYjQ3OWRiMjIzZmNkMWI3NjhhOGU5ZmYyZGIzMGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJiNmI2MTIxYTQ0NjNjYjA5NDhjNzZjMzRhMzhlNTdjZGJiZGQ2Y2FhZThiYTdlZDFlOGY3MTM5ZjZjNDMxMzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_133853a233544c5dbd16aa25c306dab4",
+      "statement": "The user-facing quickstart documents query parameters through `params`, form or JSON bodies through `data` and `json`, multipart uploads through `files`, response status and JSON access, cookies, redirects, and streamed content; it warns that `verify=False` disables certificate and hostname checks and is vulnerable to man-in-the-middle attacks.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/quickstart.rst#L302-L478",
+          "version": "repo-lines-v1:sha256:13f4aa6cbf14ecba4e0c322b98c4a59dccafa418988d755949d95ae5d333dcb4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTc3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxZDQ0ZDhhZTIxYjFlYTVkMmM1OGY2M2U3YThmMTc0ZWQ5NzhmNGI1Y2Q4YzI4N2QxODY4MGQ3OTRlMDMyOGZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJjM2I5NjM1NDlkMzViYzljNjM0NGQ2YTQwZmE2MTA2MWQzYjA4YmRhYjkwYzQzNWI3M2Q0NTJjN2FiNTJlYTRlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIzNjBkOTQzYmRhZjA5NTBhN2FmMGVjZWJlMGIwZmE1YjExZDI5MGU1NjAyYjI3ZmQxYjA4MGI5MGY5NDc1YWNiIn0"
+        },
+        {
+          "resource": "repo://docs/user/quickstart.rst#L31-L207",
+          "version": "repo-lines-v1:sha256:e15066f02d9b0fc84c14d6d097d780cf4cf867509e5094d960826a0ce0d8dba7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTc3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiODNmNDczYmJmMmJiNTUyNTIyN2QwYjI4NWMyOTA5NzhhNWVlOWQ0MTMwOWIxMzcwMmUyYmMwNDI2ZWUxY2U2IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkY2RmZTI0ZWVjMjA5MzRkZTk4ZTFkYTZiNGMyZDUwYzJiY2FhMGI0YmY2MzRlNmYwZmY1NDQwNDVhMzk1ZDI4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1NzhjMzczZTcxNTA5ZGNkNWJiZGU4ZGZhY2I3NWNjMTBjY2MzZTZiMTI1ZmJiMmFiNTA5MDhlZjlmM2EzOTVjIn0"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L521-L563",
+          "version": "repo-lines-v1:sha256:8793344be4a4dfd8e09dcc3b1cb610af7d737af8d4df6b351acab1a0ec95cb2e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlZjhhZDA5NzZhZDk4ZjVkYWEwOTQwNmU0Njc4YzFjZDBhM2IyOWE3YjZlZTRmZGVkNGZjZjJlMDE4OTFjNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0YzQ1Njk2OWM5MmNlODkyZjM3OTYxNGI0NTA5OWRjMTQ0YjY0MTYwOTA0Njc1YmQ2Zjc4YmVjZDM0Y2IzZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNiNzRiNTk4NjRhNDg2ODkzZTM0NGM2YmNlMDllMjhjNTNhN2U3MzA4ZDU1ZjE2NmI1Yzg1ZjgyNzAyZGNmYjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f0e5f0e3005e407c960cf764a45da993",
+      "statement": "The Sphinx documentation entrypoint organizes the user guide around installation and quickstart, and the repository's `make docs` target builds HTML by running `make html` inside `docs`.",
+      "evidence": [
+        {
+          "resource": "repo://Makefile#L23-L27",
+          "version": "repo-lines-v1:sha256:b45448059e526986fc3ce25f5f320c0e66a2f84c74b13591bff05aa5c96cfc04:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTA3N2QyOGVjZDllMmI1ZDUyOTVmZmEzODZjMmJkNGNjZmFhZGVmYjhiYzM4ZTBmNjkyNWJhYWQxNTIxNGQzMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2I1N2U5NzhjOTI2ZjAyYzUyZTcyZWFmOTFhYTMyYzY2ZmMyMWJiZmU5OTM0YWQzMGM2NTJhYWU3YWJhNzM5ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzZiOGJmYmE0ZjFkZTZhOTVhMjc3ZjViNTFjODI2NmY1MmY4NTFlMWQzMDVhNWU4MjlkZTI1ZjhmZTU4ZjliZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://docs/index.rst#L60-L107",
+          "version": "repo-lines-v1:sha256:0f7aed6fc8df7675a149b423d22d5222a6e67d6917857de1927227dbebd85be4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5ZTAyYmI5OTViYjk3OThhMGM3ZTcyOTcyODkxYzc4MGZiYjA1ZGUyNGFkMTYwMzBmNjIzMTc1OGEwOTI5M2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2MmJiMTIxODg2MWQzYTI4YTVmZTZmMzljYjVkYmUwYmI1NzAwNGNlYzIyMDVjNDNlYTg5MTkxYjg1NTQ0MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5MjlkMGMzZGQ4NzM1OWIwYjRkYmYxNDU4NzBiYzRiZTZkZDhkYWY1NzQ0YjRkZmEwMzVlYjEwYzRlNDMyNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhZTNmYzg0Mjc5MzQ2Y2MyMTRhYjRhZjM0NGY2YWRkYThmNTMwODFkODUyMmM3MTE3MjVjOGYzODlhZWEwZGEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T14:27:38.275Z"
+  }
+}

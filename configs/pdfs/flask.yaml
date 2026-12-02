@@ -1,5 +1,9 @@
-# PDF corpus for Flask: the evaluation corpus (three Flask books). Files live in
-# artifacts/books/ (gitignored). Index with:
+# PDF corpus for Flask: the evaluation corpus (three Flask books). The books are
+# copyrighted and not redistributed: obtain your own copies, save them under the paths
+# below (artifacts/books/ is gitignored), and check them against the SHA-256 values. The
+# index id hashes doc_id, version and file content (not the path), so only a byte-identical
+# copy reproduces pdf-flask-books-v1-5b41dac5d845; another printing indexes fine but gets a
+# different id, and the frozen manifests then need that id. Index with:
 #   dwb index pdf configs/pdfs/flask.yaml
 # The books predate Flask 3.1.2 (Grinberg: Flask 0.12.2; Aggarwal: Flask 0.10.1); expected
 # answers use only book claims that still hold for the pinned code. The RFC corpus used
@@ -8,13 +12,19 @@ corpus_id: flask-books-v1
 documents:
   - doc_id: grinberg-flask-web-development
     version: grinberg-2e-2018
-    path: "artifacts/books/Flask Web Development Developing Web Applications With Python, 2nd Edition (Miguel Grinberg) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+    path: artifacts/books/grinberg-flask-web-development-2e.pdf
     title: "Flask Web Development, 2nd ed. (Miguel Grinberg)"
+    # O'Reilly, 2018; 314 PDF pages
+    # sha256: 7703074884ab8735ad31811b4c714a1bfd16707ba235208132f0e6a715b25b99
   - doc_id: aggarwal-flask-cookbook
     version: aggarwal-1e-2014
-    path: "artifacts/books/Flask Framework Cookbook (Shalabh Aggarwal) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+    path: artifacts/books/aggarwal-flask-framework-cookbook.pdf
     title: "Flask Framework Cookbook (Shalabh Aggarwal)"
+    # Packt, 2014, 1st ed.; 258 PDF pages
+    # sha256: a9b26274d26549458d14a44a56dce4f8ee15370a8b2ababcd297133864da6de4
   - doc_id: aronowitz-flask-cookbook
     version: aronowitz-1e
-    path: "artifacts/books/Flask Framework Cookbook Building Web Applications with Flask (Alexander Aronowitz) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+    path: artifacts/books/aronowitz-flask-framework-cookbook.pdf
     title: "Flask Framework Cookbook: Building Web Applications with Flask (Alexander Aronowitz)"
+    # 1st ed.; 97 PDF pages
+    # sha256: 7294b9d3ff7777b69160c816f8dc3c0fb9439be0a80ba3f1f83441c10c12a57a

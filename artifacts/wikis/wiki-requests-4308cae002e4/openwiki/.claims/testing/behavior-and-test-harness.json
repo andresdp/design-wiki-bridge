@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:32da17586b10b82016cc89cfcb6ddc40995772e384d32ed7fa5e67341cfc2843",
+  "claims": [
+    {
+      "id": "claim_16cd5fd74d7844368f00d216de39b8c4",
+      "statement": "pytest is configured to run the tests path with doctest collection enabled, normalized-whitespace and ellipsis doctest options; tox exercises Python 3.9 through 3.14 in default and use_chardet_on_py3 environments with security and socks extras.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml#L7-L10",
+          "version": "repo-lines-v1:sha256:8a44745dc33f35d9b621b8188ae8519082ab7726fab84fd2b43e2e0273a4cc2a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFiMTY0OWM5N2Q5OWI5NGE1NzA3ZmM2OGIxNTExY2FmMWVkYWEyMDY3ZjE3MWNkYWJiYzhkZGRkYmY0ZjZjMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDEwODVhZDA5MDQyNTcxMWFkYjRmMTVmMjhlMjVjMTcxMDc5MmMxZDQ1ZGE3Mzk0ZWU5MTJlMDM4MTkwNDU5MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTAxMjAzYzc2ZGNiOTdkOGYyNmJkMjBiYjI4MjUwNjI1YjI3MDdmMDEyMDliMjQ2MGMzN2IxNDA2ZjkzYjM5YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://requirements-dev.txt#L1-L7",
+          "version": "repo-lines-v1:sha256:74d9e52c4dda032917c64ede457adc2885e4b66ddbfaefac89eada149384f81d:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYThiYjgxMGNiYmRiMGUyYzA5OWMzOTQ2NGU2MjcyM2RhYjY4NTUzYzUwZTYwYzliMmFkMDVkOTliZDFjZjdlZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYxNDgxMjFiODA0YjJkMzBmN2I4Nzg1NmIwODQwZWJhMzJhZjkwNjA3MzI4YTU3NTY4MDI3NzFmOGRiZmY1NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://tox.ini#L1-L18",
+          "version": "repo-lines-v1:sha256:c68cee48d51a07b5274deb623c01e895248820f050d094708221331fbaea2f68:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwYWI3NjVkOWU2MGJmN2U3MGQ1ZDU4NzU4NDNiZjdmZjMxMWIwOGYyZjBmNzZiOTc0ODc3NzQxZTc0MDJiZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljNDZmNzAxYmZiNTU1OGI1MjhhMDhmZWQ0ZGFhYWE2YmFkYzdjMDY3ZTczYzdjNzEyYzhhOTYyYzc4NDQ3YTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_89ed79104bb541faa752fd39900c4345",
+      "statement": "The shared httpbin fixtures normalize the service base URL to one trailing slash and join endpoint suffixes, while nosan_server creates a trustme CA/certificate, runs a local TLS HTTPServer, and returns a CA bundle for controlled certificate-warning tests.",
+      "evidence": [
+        {
+          "resource": "repo://tests/conftest.py#L13-L58",
+          "version": "repo-lines-v1:sha256:9eafe7a17f3deebd6e5f03bbd1e405ef624e3f7c66d58f762b737e869b90d829:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjYmU1NjU1MjM0NTYzMGEyYjUwNmQzNjQzZWNiNTc1NmU5YmQ2ZGVhZjU5YWYxZDkwNGM0ZGUzNTc1YzczMjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUxMWI1MDVjZWIwODMwYzM5MzAzMDhkMTM3NWZiNDc1NWE0YmViZTllODhmYWIzOTkwMzI5ZWQ2NWI5YWRiYzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ca76cac74dce4ced8afe5d729d1c020f",
+      "statement": "The local Server harness binds an ephemeral socket, signals readiness, handles a configured number of requests in a thread, records handler results, and closes the socket/thread through context-manager cleanup; timeout and exception paths are designed not to leave the suite hanging.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_testserver.py#L130-L165",
+          "version": "repo-lines-v1:sha256:9375646a9647f51f212a749737df1c4cc64c89023fc3a4f096da1d0779c4407f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4YTNlZDFhY2JjMmUxZWZiMzEzMGRlZmM5MjY0NjJjOWYxZjdjYWZiMzExODk3MWZmYWYwZjQzMjc3M2U2MWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjljYzg3MTMxNjdiMjEzYmQ3N2EzNDE3YmYzMzMxZTc2OGFhZmM3NjY2NzM1YWJhYjliMDkyMmFlYzg5MzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ1NTZhZGFhMzkyMTcwZjdkYjI1ZDFkZDZkOTM0ZDU1ZTk2ZjFjZWI0ZGU5ODYwNTg3MDdiMTdhZDEyMWMzYjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://tests/testserver/server.py#L19-L127",
+          "version": "repo-lines-v1:sha256:08e8987d9b2dac54f2bd8b240f9b63363573ade3a80a7c85050ea017bccfd426:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI3NTkxMmUyNjU2ZGMyZjc1ZThmYjBmNjU1YTMyZmZhYWMyNTU3NjBlMDBhNzhkZDdlYjYwZDc2NTc4MmQ3NDJhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiNTIyYTc4YzEyN2NjNzM3M2Q0YjU0MDJiYzljNDk3YTA1ODY4YjJlMDFhZGZiZjExNGI1YzcyNTAyYjY5ZDkwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI3ZDkyYjZjYmJjZTE4ZjU1YmE3NjY2MGMyYzFkOWU0NDRhYjQ0NDNlODI3NWQzYWM4NGNhMmIzYTEzYzlhMjY0In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_0e82c59f1e594874a49b17645b23b9b4",
+      "statement": "The local harness provides minimal valid and custom wire responses through text_response_server and basic_response_server, allowing tests to assert exact request bytes and response framing without depending on an external HTTP service.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_lowlevel.py#L24-L125",
+          "version": "repo-lines-v1:sha256:61fc3dec4df8b8133f8f2f6f4c284151d33059d3fd0d1ed4cf0ce6f14b51383c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0ZTg4NmNjNmY0OWJhYmQyNmZiZTlkYjRiNzNlNzk5NWMyMWJhNzFmMzViNGZiNWVlYzZlNDAwOTU3MWRlNTI5IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0NzhmNTRkMGMxMjM5YjU3MTc4YTJkMWJlMGFmNGNlOWJiNWRhZWIxNjhhNWIxMjMxZjA4ZTJkYmVkYzY4ODYxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiNjRiMWMxYmQyZWI3ZjQzY2UxZTBmZWU0ZjYzOGY1YjM5ZmIwOTU4NmJkZTcwMTBhOTdjYmYzNDI2ZGJiN2M3In0"
+        },
+        {
+          "resource": "repo://tests/test_testserver.py#L42-L61",
+          "version": "repo-lines-v1:sha256:31a9fd81dec78dc1e082ca1e1a8e1b102fbeff2991bc5ca9fe63d1c66e2b7a04:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmOWRkYjhlNTllYjcxY2QzNmE1YjBjYTNlOWE4YzlkZWViYzhjNzYyNzY5NWUwYTVlYjhlMGRhZGNkZDAyN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiMGQ4ZjcwZGQyYmViNzkyMGFmM2I0M2IzY2Q4N2M0MTNhNGZhYjllNjI5OWI0NDY3Njk5YmI2ZDQ4ZjRmYWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMwZDQwZWVjNDExMWQ2M2QxNDVlYjQ0NmQxYTNiN2M0NjE0Zjc0ODkzMDdkYjFjZDVlY2ZjM2M3Zjk4MzhhMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxNzIwNWYxZmU1OGRlNTcxMTExY2YyMmUzMDU4MDIwNDFlNWE1NzdkMDA0MGVkZTI1Mjc4MzdkYzhkZmNlNmUifQ"
+        },
+        {
+          "resource": "repo://tests/testserver/server.py#L30-L45",
+          "version": "repo-lines-v1:sha256:c2d7435db6b5c952f8cb9cb906a2de30c28c31b976448555d717d7df7cde7393:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmZDdhMDdhODNkZDE5OTZmYjUxNjg0YjQyYWVjYWY0ZTkwZmI3OGJhNzIzMGU1NDJlZDdiZDAxZDQyMzAxYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MGI0M2FmYjFmNjk4NzdjNjE0M2NiZTk3NWFiMGYwOTM0M2U0YTIwNDgwMWQxOTRkOTNlZGNhMDI2ZTczOGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkMjI2NGVjMmFiYTc1M2RmMjkyNTQ1OWY3YjBiNTUzNGY4M2E2Y2JkZmE3ZjdjYzk1NWY2YmNhNjgyM2Y0OTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjMzQxNGFkNGRkY2RlODBkMTE2ODA4OGUxYWYyNGYyMThmODk1MTg4NjQ4NmZkNGY4OGUyZjAxMDYyZWY1OGYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_459f7f370b4b4135aa9528fff0120bc7",
+      "statement": "Low-level behavioral tests protect protocol invariants including chunked generator uploads, singular Host handling, rejection of conflicting Content-Length headers, malformed chunked-response errors, fragment exclusion from wire requests, and Digest authentication retry/reset boundaries.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_lowlevel.py#L24-L238",
+          "version": "repo-lines-v1:sha256:85aaae486ee2dc3b6aaf1a0853dd112555f665fd1630a095f6ebeb221410c182:eyJzZWxlY3RlZExpbmVDb3VudCI6MjE1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0ZTg4NmNjNmY0OWJhYmQyNmZiZTlkYjRiNzNlNzk5NWMyMWJhNzFmMzViNGZiNWVlYzZlNDAwOTU3MWRlNTI5IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJhMzcyMTU4ZTc1M2E0ODM4NzVhZDllZGY4N2Q1NDU0MDAxM2U3OWUwZGY3ZDk2ZDdlMGFhMjc5MjExNDVkYmFhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0NzhmNTRkMGMxMjM5YjU3MTc4YTJkMWJlMGFmNGNlOWJiNWRhZWIxNjhhNWIxMjMxZjA4ZTJkYmVkYzY4ODYxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmZDY1OGE2ZWVlMDk5MWFkZDAyYTBmZThkMTM3YWY0NDgwMjRlNjY4YWNhMWMzYWFjMjkxMDFhNjdlM2UxNGMyIn0"
+        },
+        {
+          "resource": "repo://tests/test_lowlevel.py#L342-L428",
+          "version": "repo-lines-v1:sha256:857eec424172bb10de0550892190f78e4b42fa78ff0b6c9bee7dfd47b8966aae:eyJzZWxlY3RlZExpbmVDb3VudCI6ODcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhOGE1YTQ3MmI5OWNjZDNhZmVkYzdjMWM3ZWMxMjBjOTM4ZDhhZGRkMzgyNWE4Y2EzODUwOTZkNTYzNWY0OTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0MmI5ZGMwZjJiMDRiYjRmNjE4YWQzNGIxNDAwZTYzMTc3YzA3NjJjNmM5NzQ1ZmY4YmRjZjA4YjVlMjUxODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkNThmZjI2Yjc3M2RjYjY0NjE2ZGI1MDZlZjhiYjNkNjljYzQ0YTBmMWY5ZmMwYWJlZmI2YmRiNjlhNjliZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_027c00bb2d884a5f96ebdc8fa18e63b9",
+      "statement": "The request integration tests cover redirect method/body/header rules, redirect limits and history, cookie persistence and precedence across redirects, Basic and Digest authentication, streaming, proxy environment behavior, TLS verification and warnings, and response lifecycle closure.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_requests.py#L212-L440",
+          "version": "repo-lines-v1:sha256:6f8228db2b3ad400a18e16cac5e023fba0d7bc3e9518c7436ffe301e30c94488:eyJzZWxlY3RlZExpbmVDb3VudCI6MjI5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIzNTkzNmVmYWFkOGViNjUxZmQzYTExYWEyY2U1MTA0N2VmM2Q2NGE0MTkyNThmMTcyNzNhOWJmZmI0NjYwOTU3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiNGFjNjRjNGUyYmU2YTQzNjEyYzZjMDY5NjRjNTY4Yjg5NjBmMTQxZmUxMGU0Y2ViYjE4ZDNlMWY4ZjE4MzliIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYjA2MWM1MzAxY2RlNjdlNzQ0ZmY1N2UyOWE3MjVmYWM1M2U5ZjdlNThhZTAzZDEzNDU0Njk4NjY3MWM1ZTg2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI2OWUzOWMzZmRjYmI5NWUwZmI5NTg0YzAwMGVmZTVjNzlhNjNlNjg3MzgwYTZlOThhMDI2MTU0MGE5MjBmZTZjIn0"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L2123-L2232",
+          "version": "repo-lines-v1:sha256:cc1767515e467ff3781e21d2ac6db585e71e66f625089ee0a9427494c534dc88:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyMTYzODQxNTg0NTJiNTI2ODdlZGYyZDVlNDEzZjhkNzBlMGZjZjZhYzg4NDdhNzRhZTBmN2Q1MThkNDM5OTlhIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJkZjE0ZmZiMTVlNWIzODljZmFmMjE0YzJjMGQ4YTcxYzMwNWNhMjE2MGY5MjdjODAxMjhhMDhmYjRkMTUyMzdjIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJjMzkzNzZiMTljOTEwMmM5Y2JiNTUzMmMyZTI1Y2M1MGU3YTAwMWNhMDE5MDFhNzg0MTQ1YjI1ZmUwMzVjMmQ1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI4MjEyYjEwMGVlZGQyYTgwZjI0YjQ3MmUyZGY0ZmNmY2QzYWEwMTFhMTMzMDFjNmU5MTU1NjYyMmVhZGQ1ODQ3In0"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L529-L800",
+          "version": "repo-lines-v1:sha256:09278731a20567440955b7b67b344f44f8a1bc91236acc5429f1c617513d25ab:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI1ZWE4OGRiNThmODJjNjRiMDZkYzc5YmJkODM0YzQ4ZThhZGRiOTNlNTY1OGI5NzRkZGJjZDA1NzQzYmVmZWQ5IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI5YTYxM2MyY2I0N2Q2ZWVjYjc5OThkZDY2Y2JiNDY5MjlhYzlmYjhjYmU1NzNlYTNjZmE1MzdjMjU4NWUxMTVjIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmZmQ5YTFlZTM1YmM1Nzg1Njc1MGZhNjliODhiODQyYWRiNzc2NGJiOWFhNGNlNjZiNjExODdhNWFhNmIwNGJjIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIwMTY1MzFkYzk3OWZmNzhkOWQwNWQwY2ZiZmYzNjA2NDZmNGE3NjU0MTM4OTBhNTVhMWI1YzAyYjIxNzVmNzU5In0"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L956-L1058",
+          "version": "repo-lines-v1:sha256:1d4a5bb9bb250289375a1387a89f1001e3d17887219f33e7c6791b8b02713879:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI1YWU3ZDY3NGNhNjU5MjY2ODk5NWQxNjNjNjIzNTNjZjc4MmE2NTg4YzQ2ZGY3YzljMjE0NTY0OTQwNTVjOGE0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI2NjZjYWNiYTRmYzNlZWVmNWJkZmI4NDRkMTNjNzY1YzA4OWVlMzQ0YWRmYzUzNmU5Zjc0ZDM4M2NkNGExMzhhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzN2MyZTQ2YzQ5ODMwZjA2NWU1MDY0ZGU2ODE1NTAwZmQ1ODI1OWE4YWUxNDU1MDRlZTMxYzg4ODYxNmZiNTFmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiNjhiZWQxNTM0N2FhNWE0N2IyMzM4NWIxNDNkMGYwMDc5NTkyZjM0MzU5NTQ0MDg0NzhlODNhNzhiYTNhNmJhIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_3bd8aae644604b8ab7f7989276a05d05",
+      "statement": "Proxy behavior is tested independently of successful httpbin responses: environment-variable combinations are parametrized in low-level tests against a fake SOCKS endpoint, while request tests cover proxy selection, authorization, prepared requests, redirects, and invalid proxy failures.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_lowlevel.py#L275-L301",
+          "version": "repo-lines-v1:sha256:d5246306e044d7fc892fa32c16f65d218ba188ade0a803296eb15ef93907e2ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmODQwOWUzNDAwNDI0NmRhOTMzNzVlYzE5MWMxYzMyODM1ZjM5ZDVmNGE1M2MwMGQ0N2E2YTVjMTY1MjkxNzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhODBjMWYzMWRkZDg1NDhmN2IzYTUxYTUxZTk1YTgwM2ViN2YwOTM2ZGQwN2E4NWQ5OGE2OGU0YzQwNzU5MjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkNThmZjI2Yjc3M2RjYjY0NjE2ZGI1MDZlZjhiYjNkNjljYzQ0YTBmMWY5ZmMwYWJlZmI2YmRiNjlhNjliZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIxZjNkYjZjYjU1NGM3NmYxMmYxZTRiOGRiODExZGRiZDA2ODc2ZDdlMWVlODg3ODU2OGQ0YzdkM2U2ZDk4YzAifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L2616-L2644",
+          "version": "repo-lines-v1:sha256:17e22b7020dfeb994562488e699e6d361b725455215118682050bb3dd3eae5ef:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmMzQ1ODNhNTk4NzY3YmY1NmFlZmViNjVlMjAzM2ExNjUxY2M0YzhkN2U2ZjBhZjNlNWNmZDMyOTNmOTMzYjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwMmM0MTRiNTRjZjg2ZGZiNGY5MGRmZTdkN2JkYmZhNjY2YjdkZGRkMzJmMTI4NmYyMzBhNWI1MzI0MTgxOGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkMjQ0YzI3NmQ5YzIxMTI5ZTZmZTc0NTU1ZjgxNjQ5NWZhYWM0ZjEyNDg1NWI1ODM1ZWM1NzE0MDFjOWVlMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxZWFmMjBmYzM0ZTA1ZTJkM2YyOTllYmI5ZjBhZDcwNzBlYzRlNzE2OTk0ZDkyMjdmZDNhMTEyNzQ5NGU3YmQifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L583-L673",
+          "version": "repo-lines-v1:sha256:c989272381e8ccb9535c8a46a11c4b48f0554d400c33d2c15a326689ad22b096:eyJzZWxlY3RlZExpbmVDb3VudCI6OTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlNDYzYzU2NmQxMTQxNTFkMWRkNjcxZDNkNjBlNmRjNzllYmUyMWJkY2ZjN2JkNDIwMmQwZjM3Yjk4ZGRmZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkMjUxNTM0NjFjZGQzOGE0MTc4YmNlMmZjMjEzNGIwMWE0M2JkZWI5ODUxMGU1YmE4YTU4MmI0NTIyZWMwMTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxNDE5ZDdlYWJmMThhZjBmOTE2ZGEzMDkxNWFkNjYxNDVhMzllZGJmZGM2MGZmNzllNDAzNjEwMmRjZjViZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViN2E2NWNhZTMzZGU5MzM4ZjM1NTM3MWY1ZmI5MTJmMDY3YjcyNmUxOGE1NDQxNWQ5MWNmZWU3MGIyNjc3YzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9bbf960a070d44968880bc3774b989d6",
+      "statement": "Utility and compatibility behavior is isolated in focused tests for stream/file length calculation, netrc and proxy environment parsing, URL/header helpers, cookie utilities, case-insensitive structures, hooks, and optional package surfaces.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_hooks.py",
+          "version": "repo-file-v1:sha256:a9e5163f538543a660be3b06650cd0b803ff0c503f5948f66b6fc50ede38109c"
+        },
+        {
+          "resource": "repo://tests/test_packages.py",
+          "version": "repo-file-v1:sha256:90875423db059d65b39416d7b6d01b18938851b8071279877400beb506e08676"
+        },
+        {
+          "resource": "repo://tests/test_structures.py#L1-L78",
+          "version": "repo-lines-v1:sha256:f7b80e00888105ae80312203279e0cf9256726740bcaa15c6cee7c2c07d33d60:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3NWE4MzAyYzYyMTkwNzQ2Y2Q4ZmMyMjljNjE4NmYxMWZiNTMxNDIxOGIyMGQxYjc0MjkyMDMwMWE0OTViNzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4MzJiNjY3MmRlNjI4OGZkM2ZkMWRjM2M1MGE0MTgwZDdhYjYxNWZiNWJhY2U5YzJkNmJjNDdjNDlkN2Q3OTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://tests/test_utils.py#L43-L280",
+          "version": "repo-lines-v1:sha256:394798e8041f31a88677d1f627f896f3c2d4b81aeec86476a65a8918db1926a2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjM4LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJmZjI4YTU0OGQ2ZjE3M2Y2NmFjMThlODFiYjBiNmI2ZmY0NDM3OTVlYTk2N2VmOWY4NmI4ODg1NjkwMDBhZTg2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0YTgwZTcwY2MwOGU1Y2EwYzA4ZDIyMTI5NGM3MGFhZDdiM2U5MjZjMzc0MjBiY2FlZDYyOTdlYzMzODExYTExIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYzdjZTA2ZjhjMzU2NjUwNDUwNjc4YjNiMzQ2Mjg4Y2I3NGJjZGYxZWRhNTdjZTc2MzNiMTJhMWY1NWQ3ZTk2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0ODhmMWUyNWNjMTFjY2MxMzliODVkMGQ1MjRhYTQxYjZmN2JlN2Y4OWVlYWM1MWIwMjdlNDI4YjUyNmQ3ZjcyIn0"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T14:27:38.275Z"
+  }
+}

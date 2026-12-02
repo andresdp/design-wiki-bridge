@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_4179e58ea4ad_2026-11-22",
+  "captured_at": "2026-11-22T21:49:06.361377+00:00",
+  "key": "4179e58ea4adeb3f18ce681af814945550fd41bdbcb4a9893272304821cb7d2c",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "Compare the HTTP request-target forms\u2014origin-form, absolute-form, authority-form, and asterisk-form\u2014and explain their respective use cases.",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "Compare the HTTP request-target forms\u2014origin-form, absolute-form, authority-form, and asterisk-form\u2014and explain their respective use cases.",
+    "request_id": "b136356c-8bab-43f1-8e9e-3b218eb7fb25",
+    "response_time": 3.1,
+    "results": [
+      {
+        "content": "Mapping key (optional), consisting of a parenthesised sequence of characters (for example, `(somename)`).\n\nConversion flags (optional), which affect the result of some conversion types.\n\nMinimum field width (optional). If specified as an `''` (asterisk), the actual width is read from the next element of the tuple in values, and the object to convert comes after the minimum field width and optional precision. [...] | Flag | Meaning |\n---|\n| `'#'` | The value conversion will use the \u201calternate form\u201d (where defined below). |\n| `'0'` | The conversion will be zero padded for numeric values. |\n| `'-'` | The converted value is left adjusted (overrides the `'0'` conversion if both are given). |\n| `' '` | (a space) A blank should be left before a positive number (or empty string) produced by a signed conversion. | [...] For floating-point formats, the result should be correctly rounded to the specified precision. The rounding mode matches that of the `round()` builtin.\n\nThe alternate form causes a leading octal specifier (`'0o'`) to be inserted before the first digit.\n\nThe alternate form causes a leading `'0x'` or `'0X'` (depending on whether the `'x'` or `'X'` format was used) to be inserted before the first digit.",
+        "id": "254ae5-00",
+        "raw_content": null,
+        "score": 0.03574581,
+        "title": "Built-in Types \u2014 Python 3.15.2 documentation",
+        "url": "https://docs.python.org/3/builtins/stdtypes.html"
+      },
+      {
+        "content": "to issue an asterisk grade rests with the individual instructor. It is strongly suggested that students request a confirmation email from the instructor granting the Asterisk Grade. Amridge University Academic Catalog Page 80 b. The issuance of an asterisk grade assumes that all information submitted to the instructor is accurate. An asterisk grade will be rescinded if it is later determined by the instructor that the information provided by the student was not correct. c. Asterisk grade [...] ascertain if early completion will be possible. Depending upon the nature of the coursework and the time remaining in the semester, this option may not always be possible. \u2022 A service member who anticipates that he or she will be able to complete coursework from the reassigned location, but not within the timeframe of the regular semester, may request an asterisk grade. A service member who is unable to complete the course within the extended timeframe will receive a grade of MX and will [...] as soon as problems occur and attempt to work through the problems during the semester while keeping the instructor apprised of the situation. 3. Asterisk () grades are issued to allow students to complete a portion of the work of the course and are not a substitute for a withdrawal \u2013 the appropriate action for students who have not done any work. 4. Early Credit and Dual Enrollment students are not allowed to request or receive an asterisk grade for their course(s). 5. Asterisk () grades may",
+        "id": "70e1b2-01",
+        "raw_content": null,
+        "score": 0.01461567,
+        "title": "Amridge University Academic Catalog 2026-2027",
+        "url": "https://www.amridgeuniversity.edu/pdf/Amridge%20University%20Academic%20Catalog%202026-2027.pdf"
+      },
+      {
+        "content": "\u2022 The results tables can also be used to predict which tag types may remain available for second and third choices in either allocation stage. MPR values with an asterisk () indicate that there were tags still available after all first-choice applicants had been awarded a tag. These are the tag types most likely to be available when considering second- and third-choices. Tag types without an asterisk had all available tags awarded to first-choice applicants. If you desire one of these tag [...] Notes for tables on pp.68 to 72: WMUs not listed did not have a quota of that type last year. Second Chance Minimum Points Required is not applicable (N/A) where there were no Second Chance Tags Available. The MPR values include the Northern Ontario preference point (p.61). MPR values with an asterisk () are tag types that were available after all first-choice applicants had been awarded a tag. Values without an asterisk had all available tags awarded to first-choice applicants. For WMU 18B",
+        "id": "ea16b6-02",
+        "raw_content": null,
+        "score": 0.011732464,
+        "title": "2026 Ontario Hunting Regulations Summary",
+        "url": "https://www.ontario.ca/files/2026-03/mnr-2026-ontario-hunting-regulations-summary-en-2026-03-10.pdf"
+      },
+      {
+        "content": "| Feature | AutofillActorFormFillingSplitOutContactInfo | If enabled, ActorFormFillingServiceImpl will attempt to split requests for a form section fill (when relevant) into two sub-fills - one for a \"contact info\" sub-section and one for an \"address\" sub-section. | source | [...] These are the 1,549 command line switches and 4,962 feature flags defined in Chromium as of November 22, 2026.\n\nTo apply feature flags to Chrome, append them to the end of the executable path when launching the browser from a command prompt. For example, running chrome --enable-features=Feature1,Feature2 launches a session with those capabilities enabled, and chrome --disable-features=Feature3 can be used to disable them. Command line switches can be appended to the executable path directly. [...] | Feature | AllowUserAgentHeaderFromScript | If enabled, the browser's own User-Agent is carried separately from script-supplied request headers, so that it stays CORS-exempt and is used for CORS preflights. This is a prerequisite for letting scripts set the User-Agent request header, which \\`net::HttpUtil::IsSafeHeader()\\` still forbids. See crbug.com/40450316. | source |\n| Feature | AllowUserMediaAccess | Add Cast Features here. | source |",
+        "id": "0b057e-03",
+        "raw_content": null,
+        "score": 0.008813166,
+        "title": "List of Chromium Command Line Switches \u00ab Peter Beverloo",
+        "url": "https://peter.sh/experiments/chromium-command-line-switches"
+      },
+      {
+        "content": "This Ishikawa diagram, developed by members of the MAP RWG and/or the MAP Sterility Working Group, summarises some of the key considerations when assessing the risk of infection from a MAP product. Factors highlighted with an asterisk () have been identified as particularly relevant, either because they are exclusive to the dosage form or are particularly pertinent to MAP products. These specific factors are discussed in this article.",
+        "id": "89e0b7-04",
+        "raw_content": null,
+        "score": 0.005842605,
+        "title": "Assessing the risk of a clinically significant infection from a Microneedle Array patch (MAP) product",
+        "url": "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/557114964/1-s2.0-S016836592300425X-main.pdf"
+      }
+    ]
+  }
+}

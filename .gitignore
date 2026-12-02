@@ -7,13 +7,33 @@ __pycache__/
 .ruff_cache/
 *.egg-info/
 
-# Large, regenerable artifacts (indexes, wiki snapshots, Tavily store, repo checkouts).
-# Their manifests are committed elsewhere (configs/, data/).
-artifacts/
-runs/
-reports/
+# Local agent configuration
+CLAUDE.md
+.claude/
 /graphify-out
 /.agents
 
-# Paper drafts (kept local; not part of the public repository)
+# Large or non-redistributable artifacts: repository checkouts, SWE-QA files, indexes,
+# copyrighted books, judge caches. Their manifests are committed (configs/, data/).
+# Published exceptions, needed to reproduce the reported runs:
+#   artifacts/wikis/            the two pinned OpenWiki snapshots (condition B and C)
+#   artifacts/tavily/<store>/   the recorded Web captures replayed by the test manifests
+artifacts/*
+!artifacts/wikis/
+!artifacts/tavily/
+artifacts/tavily/*
+!artifacts/tavily/tavily-flask-v3/
+!artifacts/tavily/tavily-requests-v2/
+
+# Run traces quote the copyrighted books, so only each test run's manifest and summary
+# are published. Evaluation reports of the test runs are published in full.
+runs/*
+!runs/*-test-001/
+runs/*-test-001/*
+!runs/*-test-001/manifest.yaml
+!runs/*-test-001/run_summary.json
+reports/*
+!reports/*-test-*/
+
+# Local drafts
 paper/

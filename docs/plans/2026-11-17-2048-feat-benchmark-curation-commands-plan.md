@@ -13,7 +13,7 @@ execution: code
 ## Goal Capsule
 
 - **Objective.** Add a `dwb benchmark` command group so a human curator can draft, validate, freeze, and check question sets from the terminal, using the existing functions in `src/dwb/benchmark/`.
-- **Authority hierarchy.** `docs/journal-extension-plan.md` owns the benchmark protocol. `docs/plans/2026-11-15-1948-feat-cross-source-qa-research-system-plan.md` owns the question-record schema (its R8, R12) and the freeze rules. This plan owns only the command surface. `CLAUDE.md` owns environment and workflow rules.
+- **Authority hierarchy.** `docs/study-design.md` owns the benchmark protocol. `docs/plans/2026-11-15-1948-feat-cross-source-qa-research-system-plan.md` owns the question-record schema (its R8, R12) and the freeze rules. This plan owns only the command surface. `CLAUDE.md` owns environment and workflow rules.
 - **Stop conditions.**
   - Stop if a requirement would change `QuestionRecord` or the freeze hash; both are frozen contracts.
   - Stop and ask before installing any package. None is expected (`huggingface_hub` and `pymupdf` are already in `taxonomy`).
@@ -31,7 +31,7 @@ Add four `dwb benchmark` commands. `draft` turns a selection file into draft pub
 
 ### Problem Frame
 
-The curation steps exist only as library functions (`build_drafts`, `validate_against_checkout`, `freeze`, `check_disjoint`). A curator must write scripts to use them, and nothing checks PDF spans or reports all problems in one pass. The test set must be built and frozen by Nov 28 (journal plan schedule), so the curation loop must be cheap to repeat: edit records, validate, fix, validate again, freeze.
+The curation steps exist only as library functions (`build_drafts`, `validate_against_checkout`, `freeze`, `check_disjoint`). A curator must write scripts to use them, and nothing checks PDF spans or reports all problems in one pass. The test set must be built and frozen by Nov 28 (study design schedule), so the curation loop must be cheap to repeat: edit records, validate, fix, validate again, freeze.
 
 ### Requirements
 

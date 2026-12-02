@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:74981258c84c993f0f18098579cc98648210239729dfe9762b8f425b2cb96b0f",
+  "claims": [
+    {
+      "id": "claim_59ed14c8714042aaa6fa5755b8424551",
+      "statement": "Flask's WSGI entrypoint creates and pushes a RequestContext, runs request dispatch, invokes the response as a WSGI iterable, and always pops the request context in a finally block; an exception from dispatch is routed to handle_exception before the response is invoked.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1479-L1524",
+          "version": "repo-lines-v1:sha256:7600ecdbb7d54b71f0dbd656d128df016bccff80958553971c46746b0a5d3b08:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzZWE1ZWYxNmY4N2Y5MzJmYTllNTZlN2NjNjUyNjcxMmRmYzFlMTBiN2U4YmNiMWI2ODMxMTlmMmUwZDg0NzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzZGY2OGZhNGE2ZTIwODBmNWQ0MjNiZjhlMjUwNzY2OGQ2NTY2MWUxOWQ1MjhmZGM3OGZjMWQzMTA2ZWE3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkNTIwMjlmODJhMmI1YzNiNzJhNmE0YzI4MTUyZTI2NDJjYzY4N2I2YmZlYmNmY2YwZDE0YTA4ZDM5MmEyYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5MGRiODU2OTEyNTQ3MDczOTc5ZTZkMTZkOGFiMTRjMWNhZDRhN2FjMjVlZjc2MzFjZTQ1YTg3MDVlNzQ5MmIifQ"
+        },
+        {
+          "resource": "repo://src/flask/ctx.py#L367-L449",
+          "version": "repo-lines-v1:sha256:7641f728e39bb490d65a72cda77cdf7c142756148fc4a3055fcd02cda4302665:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMjJlMzU1YjA3NDllZmQ1M2Q0NDMwNDA2ZThjNDc3Yzc4OTdmNjA0Y2RhNjBlNzBhMzY2MmFkNDBkZTZkMTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5MDlhNTNhNjE4ZDAyOGUxZDMwMDBjMGE3YWJjZWVjYmU1ZmIzN2Y0ZTUxMWVmZTQ2NjQzZmFkNmU2Njg3MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxNzhlYzJiNzRjMmYyMThmM2QyNTVhYTQ1MDE0NmY2YjQyNzc1YWMwYjc1OTVhMDcyMjAyODFjNTViZGIyMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3206256c18124210bb596e11c9e3c8fa",
+      "statement": "RequestContext.push establishes an application context when needed, binds the request context, opens the session once while request context is active, substitutes a null session when open_session returns None, and matches the URL only after session loading.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/ctx.py#L367-L390",
+          "version": "repo-lines-v1:sha256:62302ced32fe54b3cf2a3eb5fa780eb2f521f917792157662791a164a37373be:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMjJlMzU1YjA3NDllZmQ1M2Q0NDMwNDA2ZThjNDc3Yzc4OTdmNjA0Y2RhNjBlNzBhMzY2MmFkNDBkZTZkMTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxNzhlYzJiNzRjMmYyMThmM2QyNTVhYTQ1MDE0NmY2YjQyNzc1YWMwYjc1OTVhMDcyMjAyODFjNTViZGIyMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmMjVkZjQ5YjcyZjIzOWQ3ZThmNjA5YmJlMzA5NGRiZGZkYTVlMGNjMGEyODM5YTY4YTcwODk4ODczNjVjYjUifQ"
+        },
+        {
+          "resource": "repo://src/flask/sessions.py#L260-L290",
+          "version": "repo-lines-v1:sha256:d4974f9fc1866fae0a4fe1a9012bce2cd124871567dddc08c45012468e98cc41:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5OTQ5ZjAzZmNiODdjMmM2MzRmM2VlMTc1NmMwMDdiZTk5MjA4M2ZmODVkZTg0YjJjMjNhYTc4MTljNzA2MzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxMWQzYzYwZWM0ODQ5ODhiOTYxNGUyYjA0Y2E1YWJlYThkMWQ1NGNhYzU1ZTYxNjExYmFkNTQ5ODY3YWUzYzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1ZTBjNTI5ZTlhMTBkOWZhY2QzZTY3ZGUxOWZkNTdiNWRkNjVmZWRmMDU4NDcxNzllZjBjODg2MjZkOGFmNzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjMjAyY2M5YTQ2MzFkOGVhMzA3NTM1NTMyYjU0ZDJlZDIyMjQyNzY2MjZmMmVkYjBhNDA5ODY5ZWNlMTVjOWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_51fb9d7e7b2740c1942b504c4f2c0c4e",
+      "statement": "full_dispatch_request sends request_started, runs URL-value preprocessors and before_request functions, short-circuits when a before_request function returns a non-None value, dispatches the matched request, and finalizes the result.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1280-L1297",
+          "version": "repo-lines-v1:sha256:62f626321b7ff77bf8fd88ae0d0abb49bb66cf385337e86fcfed836e55482bbe:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdjOTM5NjQ1MzUzMDNlNzJmYTZlMTg2OGJmMjlmYTM1MWM5Y2U0MWQwNTYxOTE4OWUyNTY4YzViYjk1YTU0YjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRlMjA3NGVjYWZjYjQ2ZDRmYmFhYTNkNjA5OTg1NzA1MDY3MWE1MjA5ZWI1ZDU1YWVmZmNiNTQxZDQxZTRmOTYifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L938-L960",
+          "version": "repo-lines-v1:sha256:acd0fc410b871cab0e71643e7f3cfb838e9cb42cffedae764fad41a96760048e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4NTY3Nzk5ZGU5NjBkNGRhYzU4N2FhNDAyNDE5ZjYwZDQ1ZTliZmUxODRhYWYwN2FlYmQ0MDdiNmMwM2IxMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzNmIyMTEwNDc5NzcwZWNjZTY1OTJlMTUxNWRmZTlkYzhhYzU1MWM3ZWI2ZDdlMGE2ZTc2Mzc0Yjg1MTk2MjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiODQ0YmNjMjViZTMyYzBkNDA3NTQ5NWVjNzVlZDdlMmEwYWNmMDRlOTBhYmIyNWY2M2IwMmRkMDZhYzRlZGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_086137468cdf45f5ac95d49085b6fd6d",
+      "statement": "Response processing runs after_this_request functions before after_request functions, saves a non-null session after those response hooks, and sends request_finished only after session persistence succeeds.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1298-L1324",
+          "version": "repo-lines-v1:sha256:5a5850fc09c285e976c5d67b68da575281fbc43d78854d61146fd5bfc8a9ed11:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzZGQ3NmJjYzQ2YWViYjA2YTg3ZmZhY2Y3OWZhMzEyNGJkMmIwNzlmNjg3YjIyMzk2ZjlkOGI2NzFjZmUxNTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhODQ5NmVlOTY0MjcyZmM5MTFhMmMyMmVlNDFkYTBmY2U3Zjg0OWJmYWRlMzQwNjUxMmJlMWQyYzgxODhjZWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5Y2ExNTQ5YjhkMjNhYWU2NGVkM2RlMzFkY2FlZTBiMjE2YjQ3MjM0NDA3YzM3ODcyMWZlZTBiYTBiYzM1YjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1MTIwMmM3Y2MyYTBlMWQ0Yzc5NjU5YmE2M2NiMDE1MWUxZDg2YmZjNGI3MjBiNjEzNGM5OWQ1MzA1M2U5YTkifQ"
+        },
+        {
+          "resource": "repo://src/flask/signals.py#L7-L14",
+          "version": "repo-lines-v1:sha256:fe914af8df316cc4326c856c4a856757246cc3b2bc5954f9c60c72f85aedd8b4:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWNmNDVkMGQ3ZDU5OTA3NTYyMWIyNGVlNzFkMmE1YTA5OGFjMDQ0NmMyNWY2MTVjZjJjMmU1ZDQyMTRlOGIwNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTUzNzhiNjk2ZDdkZmYyNDliNzI5NTA0ZjYyMTMyMWE3NWU0ZDUzYjI1MmFmZDkwYjE1OThiYzYzZjE4Zjc2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjM3MGUwZmI5ZDg0NDVjOTY0OWU0ZWJjYjc5MGRhZTg2Njc2YzIyZTIwYTVhOTVmMjdjYjllMTZlYTk2ZGMyOCJ9"
+        },
+        {
+          "resource": "repo://tests/test_signals.py#L55-L99",
+          "version": "repo-lines-v1:sha256:95bbbcd950f8d763ee777208e21514a4b2623495c2f9cd3aa5a033522ae42a96:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyYzM4MzY3NTMyMWMxOWMzYWVmNTZhMWQ0NDgxYjM3ZTRhZTE2NWU0NmZlNmJkZmE2Y2MzMzY2MWFhN2Y0NDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5ODg0MWY5OTJiNTE3YjU3MzZjNTMwNDExMmNhYzMwODI2YThkYWNkZjAyZTA0Mjg2YjhkMzlhNDAxYjk4MzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NDkyM2E0ZDFmYzY1OTYzZjU4YTgyZmYwOTIxZjA0MWExNzMyYTc2ODQ1MTRhYjA5NjZlNGY1MDgzZWJhNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlhODIyNzc5ODdjMTRkODE4NTgyZThjOWUwZjA3NGRlNGI5ZmViYzg3NTZiNTQzMDE1N2MxYWJkNGJjODM2OTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_678a389b4ca94669a6a4ce644f67b2c3",
+      "statement": "Routing failures are stored on the request as routing_exception during adapter creation or matching and are raised by dispatch, allowing HTTP error handling to produce a response; internal RoutingException redirects bypass user error handlers.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L647-L683",
+          "version": "repo-lines-v1:sha256:e4a4fccdfcb9394265d3b0a23f43213b848049d5a0a1f5fd8f37db9ea20beebd:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkNjJlM2VmZDgyNTViNTZhZWNlZDExYzVmNDYxMmI2YzQ4MWE5NmU5YzRkMGIyNzY0MmNkYjBjMTBkMTkwMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3YTA4MTY1NjAyMmIxODYwZTZmNzY3MjUxN2I1ZmY2MTI1OTljOGFjMTdkYzYxMjliYzE1ZjU4MjdjMDMzMjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkMTc3NjVkZTFiMGMzZDAyOTY5MmFmMWU1ZDAxOGY3ZWNiMTM2MDBlYmIyNmNmMTI0NWMwNzNjNWM5ZmVmOGEifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L938-L960",
+          "version": "repo-lines-v1:sha256:acd0fc410b871cab0e71643e7f3cfb838e9cb42cffedae764fad41a96760048e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4NTY3Nzk5ZGU5NjBkNGRhYzU4N2FhNDAyNDE5ZjYwZDQ1ZTliZmUxODRhYWYwN2FlYmQ0MDdiNmMwM2IxMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzNmIyMTEwNDc5NzcwZWNjZTY1OTJlMTUxNWRmZTlkYzhhYzU1MWM3ZWI2ZDdlMGE2ZTc2Mzc0Yjg1MTk2MjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiODQ0YmNjMjViZTMyYzBkNDA3NTQ5NWVjNzVlZDdlMmEwYWNmMDRlOTBhYmIyNWY2M2IwMmRkMDZhYzRlZGUifQ"
+        },
+        {
+          "resource": "repo://src/flask/ctx.py#L303-L335",
+          "version": "repo-lines-v1:sha256:6f58e1a1d8a04bcc5632b4921bae51e5d5912a1ea0a6f46291b77e43e162f4ad:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzMTdlNjBiMjc4MTZhOWQ5NzhjMjg1ODgxOWVjOGEzMjRiY2RhZWY3MTk0YmQ0ZWNkNWQxMTZlZjk1MzNmNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyNzVjODMxZmQ3ZTRmZjFlZjNjMjkxZjVmMmZlZTlhYWE2NDk2ODgwMmM1NTg3MDRmMzJhMGZjOWE0NTRjMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0YTBhN2M5YWFmMTQzMzI1Yzk3MjVjYWVkZmExNjYyMmM2MGY4NTE0MTBjYmFjYTIyMGQzYThjNmJkYTU0MTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBlMTg3OWQ2ZWRjODI5ZDg2ZmUyNTgxNzQ1NDc2N2E2MjdlZjQyZDlkYmY5NzczYjIxMDkxOTA2OTg2M2ViZjIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d634d967830c4ca3b4c81d3108bbee24",
+      "statement": "Exceptions during preprocessing or dispatch are first offered to registered handlers; HTTP exceptions use code and class-hierarchy lookup, while an unhandled exception triggers got_request_exception and either propagates under PROPAGATE_EXCEPTIONS or becomes an InternalServerError with the original exception attached.",
+      "evidence": [
+        {
+          "resource": "repo://docs/errorhandling.rst#L126-L160",
+          "version": "repo-lines-v1:sha256:fd1a62b98819a5156d515b362a9a66d23e55f15824479123cf76f1b7ddfc0aa9:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5NDgzYzhkZDVmZjc5NzcxMGE4YjI0ZGNhYzJhMmE0MzExM2I2Y2YzZmVhZWI3YzdiODg1MzI0OTA3YzcxZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhMWM0MmEzMmEzMjAxOTBmNjY3YjA2OTEyZjJmN2ZlY2Q3NzM0YjAxMjMzZWE4NTZiZjA2Zjg3MTZhMDA3ZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmOTA2Y2Q1NDIxM2VkNmQ5MzA5ZTc2ZWFhNDBlMDc3NDc0MWM1ZjUwODU4YzQxMjJkOTdlNGY4ZjAyN2Y4MDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkNDY5MDczNTMwNzY4YjRhOTJkMWIzMWJmODhiMWIwZDRkZjNmNGZmMGY4MmQxZDRkYTQzMjJhYmMyYWU0NjgifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L704-L780",
+          "version": "repo-lines-v1:sha256:d6aeeef047b1a9ca5154662f79d4e1a5be958603db0e1546b9a7c68e365c4c40:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzYTYwMTY0OTlhYjA5ZmYzOTAxMTUzZTEwMmIxZDViMDkxZDMzZmZmZWQ3YjE1YTVmNzBhZjA0MDQ5OTExMmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhMjQ2OWViODgwNzU4NWY5Y2Q4YjFmYThhZTdjNWE5ZWE5ZjhmNDAyZTc5ZDBkYzU4NGE4OThjYzAxMzdmYzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI0NGRlYzYzMWMwZWFmMjlhNDk3Zjg3YjI4YmI0YTYxNDZhYjc3YjhkNjczNTQzYTNmYjc2YjFjODkwY2VmNzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyNzVlMzY3YjhkODVmNWQ1NGM5ZTg4N2NlZDUzNDVlZTg5YTg1NzM3ODg2ZDE0YjVlOWIxOGQzNWI3YjJjMzgifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L808-L875",
+          "version": "repo-lines-v1:sha256:af5c9c80fd9efc82be7f0e79c46ab11d273e117f71996855fdb2509c1b7c8814:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4MTE3ZjVlYjYxNmM3Y2MyNjZhNGE0NmNmMWVjNTAzNDFjMzNkNGMxODlhZGZiM2ZjYTNmNDkyMTc3ZmE2ZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlZDdmZmJhNjI5OTkxYjNlZGNhMmRiZGQzYjMyNDdlMzc5OGEwNTBkZTE3YmUxYzMxZTY0NjhiYmExODVhMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4OGM3ZmI3ZjBiYzczOTY3N2FkZjQwNzkxNjljYWE1NzcyOGQ3YTkyNjIwZWVjMzU3MzI1ODRlNTQzMzVlMmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4df77dd33f284cefa0a9eec48ce25b62",
+      "statement": "An unhandled error response is finalized in safe mode: response-processing failures are logged and suppressed, whereas failures during ordinary finalization are re-raised and handled by the outer WSGI error path.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1479-L1524",
+          "version": "repo-lines-v1:sha256:7600ecdbb7d54b71f0dbd656d128df016bccff80958553971c46746b0a5d3b08:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzZWE1ZWYxNmY4N2Y5MzJmYTllNTZlN2NjNjUyNjcxMmRmYzFlMTBiN2U4YmNiMWI2ODMxMTlmMmUwZDg0NzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzZGY2OGZhNGE2ZTIwODBmNWQ0MjNiZjhlMjUwNzY2OGQ2NTY2MWUxOWQ1MjhmZGM3OGZjMWQzMTA2ZWE3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkNTIwMjlmODJhMmI1YzNiNzJhNmE0YzI4MTUyZTI2NDJjYzY4N2I2YmZlYmNmY2YwZDE0YTA4ZDM5MmEyYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5MGRiODU2OTEyNTQ3MDczOTc5ZTZkMTZkOGFiMTRjMWNhZDRhN2FjMjVlZjc2MzFjZTQ1YTg3MDVlNzQ5MmIifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L808-L875",
+          "version": "repo-lines-v1:sha256:af5c9c80fd9efc82be7f0e79c46ab11d273e117f71996855fdb2509c1b7c8814:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4MTE3ZjVlYjYxNmM3Y2MyNjZhNGE0NmNmMWVjNTAzNDFjMzNkNGMxODlhZGZiM2ZjYTNmNDkyMTc3ZmE2ZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlZDdmZmJhNjI5OTkxYjNlZGNhMmRiZGQzYjMyNDdlMzc5OGEwNTBkZTE3YmUxYzMxZTY0NjhiYmExODVhMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4OGM3ZmI3ZjBiYzczOTY3N2FkZjQwNzkxNjljYWE1NzcyOGQ3YTkyNjIwZWVjMzU3MzI1ODRlNTQzMzVlMmIifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L986-L1017",
+          "version": "repo-lines-v1:sha256:6aa35b699ee193801bf1aff455b621ecd79ea5e4c3ef4b5a72046a1cffc09dfc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3ZmRjNjhmODBkODdlM2U1ODMxOTMxNGZjNjEzZDExZDlkZmU4YjAyYWQ2ODkwYzk2OTYzOThmOTcxMWE2MDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjY2I1MzQzZjAwY2IyNzhjMWI3MTgyODQ3NmFlMzc5YjU1YTg2OWYzNzY0ZWU5MDE3OTBlZjAyZWZiYmM5MDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjZTZmNWQ0ZTdmMjdmZjU0MWFjNDI5NzAzNWJiYjBlNjdiNDA1ODc4MTBlM2I2MWU2NGFlNWRhOWEzNjhiZjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_71a4ed43372d46099c9a18744d0af653",
+      "statement": "Request teardown runs before the request context is unbound, and app-context teardown runs after the request context is unbound but before the app context is popped; the corresponding teardown signals are sent in those stages.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1326-L1390",
+          "version": "repo-lines-v1:sha256:b7e61629374fe15799127409c29940705d8523975c20820ba0bd5337ccccf95b:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MmY2OWNhNGY4ZTliYmJjN2NhZjZlNThiMWNiYjM3YmU0NmRjODBkZWNhZDRjMTMwNGQ1YTFmNTAxZDcwZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM0MzQ5YmIzMDM3MjE2MmIzMjk1N2M4NTk3MzEzNDIyMDEwNGZmN2JiZWM3OWMzOTM0NzljNmNlZDdkYmFkYjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3NGU0Zjk5ZDMwM2QxZTAzMmU0ZmMzZTI0MGRlZjEzZGY0MjQyODI3NmU2YmU3MWMzMGE0NjVlOGI5ZjVjZDkifQ"
+        },
+        {
+          "resource": "repo://src/flask/ctx.py#L402-L440",
+          "version": "repo-lines-v1:sha256:b0fa4a1d70a3159dfdc3b39cf333272922c9896f4e04c7618827e1277b04e666:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2OGE1YWYwZGEwODZiYmE4MGVlYWRiOTUzYjdkMDZjNThiMGZkNTRhNTIxMGY5N2JlY2IwNGE3ZTkyZDA5ZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmNjNiNmJiMjVkNzE5ZTkzNzc4M2JmNjQyNTE0MTMzNjcxNWIwZjg2ZGVkYTVlZDI4NjFmZDczZWRkZDA2NGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1OTljMDk0ZmMyMzYzN2QyZTkxMjI5Y2ZhZWI3OWQ4MTdkNmVhMzQ5MWM0MDEzMjFiZDQzODhhODA1ZDg5MWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZGYyZTNmOWNmOTVhMmE2ZTBhN2Q0ZGRkMDIxM2Q0NjdjZGFjNjhhN2RiZDdlYWFiYjk5Y2FhZTY0N2FlYWEifQ"
+        },
+        {
+          "resource": "repo://src/flask/signals.py#L10-L17",
+          "version": "repo-lines-v1:sha256:4f554abec159872f0fba5335f3b6fdedcbc14d4759df25da491b44ec6bf231e9:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzJjMmU5NTEyMzA1ZjMxZWQ3MmFlN2VmYzcwMGQ0YTU3NDE4Y2NjZjdhMjU5YWNlN2M2NTM3NzI4MjEwOTIzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjQwZDhmOTNkMTI0MGMzNzM5MDcxZWNiZjYxZjVmNzA5MGViOTYxN2FmM2I1YjNiMzcyMzg5ZjcxY2E3OWNkZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTdkYjY4M2FiZGUyYjY4OWZiNDVjZWZjZDUwMzNmMWY2NTExMmJjYzQ0YzBmMGVhOTk5MTRlMzg1ODgwZTcyNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d8c74a5e489e4c058bdf9c932ea06137",
+      "statement": "The default secure-cookie session interface loads signed cookie data, treats absent or invalid session cookies as empty sessions, adds Vary: Cookie when accessed, and writes or deletes cookies based on session state; null sessions are not saved.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1310-L1324",
+          "version": "repo-lines-v1:sha256:c4b842f29a2d15178b4ec6e0b6e298b17423ba1d8e4cd1f5e2dac2b02de76097:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhODQ5NmVlOTY0MjcyZmM5MTFhMmMyMmVlNDFkYTBmY2U3Zjg0OWJmYWRlMzQwNjUxMmJlMWQyYzgxODhjZWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjMTMwYzZlZTRjOGY0ZmYyNzRhMTQ2ZWY2MmZlMTE3M2M1ZjVkZjY4OTgxYmY0MzFjNjFmMTM0ZWUxYzkxMjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1MTIwMmM3Y2MyYTBlMWQ0Yzc5NjU5YmE2M2NiMDE1MWUxZDg2YmZjNGI3MjBiNjEzNGM5OWQ1MzA1M2U5YTkifQ"
+        },
+        {
+          "resource": "repo://src/flask/sessions.py#L180-L220",
+          "version": "repo-lines-v1:sha256:c601910f2441ed3157cf2ef3ecf1fe0b300129b1393fa7e47522faf35a7049ca:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1ODA0MzQ0Mjc2MDJkMDgxMDE0ZWMyNjE2YjMzNmI4ZDBiOTJmNTI2YTNjZmNhMTE1ZWI2Mzk0NDdkNzg3YWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2YTg5YWY1MGExNTczN2U1MzRiYjg2YTExYzAxOTdkN2NmMjk0OGUwZDU5YmM5MjE5ZTIyNjM4MTRjNWFlNTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYwODllMjNjM2Q3YzVkYTIzZTgxNzJhMmVkOGQwYWM4OWU3ZmUzNDYwNjY0MjJiMTU1ZmIwOWVhMjVjZDRkNjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3ODU2MTRkNjFkNjJhZTRkNGYxZWI4YTU3NTBmNDQ3ZTQ0MmVhNTUxNTA1MTVjOGUzODc5NjU2YjBkYjM4MTcifQ"
+        },
+        {
+          "resource": "repo://src/flask/sessions.py#L300-L385",
+          "version": "repo-lines-v1:sha256:a57d4dffb62e99cca61a8d0268158b217bc31087b3e86a13b5f200cfb978681c:eyJzZWxlY3RlZExpbmVDb3VudCI6ODYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzMjBhN2JjZjExYThlNzdiZTUwMDliNzdiOGE2Y2VkZDc4ZTliNTg5ZTJjZWE2MzA2N2QzMTcyMWM0ODk4NTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU2NGYyYWRlZDM1YTI4NmEzYWI0OTYzZWUwOTEwMGYzZWEyOTRmYzQ4Y2VhYzVkNjA4NzBmYWRmNzU2ZWMzMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU2NTU4OTJlZTBlYzNhZWM4MDdmOTVhNjkyYTcwMTRmNTMyOWRiNWM2ZDA5MDYzYmFkZDU4ZDgwN2ZiMmRhMzMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7d1d3febae7446c3a9fb80dd6ab52b83",
+      "statement": "Response-call or later iterable failures occur after Flask's dispatch and finalization recovery boundary, but the WSGI finally block still performs context teardown.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1479-L1524",
+          "version": "repo-lines-v1:sha256:7600ecdbb7d54b71f0dbd656d128df016bccff80958553971c46746b0a5d3b08:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzZWE1ZWYxNmY4N2Y5MzJmYTllNTZlN2NjNjUyNjcxMmRmYzFlMTBiN2U4YmNiMWI2ODMxMTlmMmUwZDg0NzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzZGY2OGZhNGE2ZTIwODBmNWQ0MjNiZjhlMjUwNzY2OGQ2NTY2MWUxOWQ1MjhmZGM3OGZjMWQzMTA2ZWE3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkNTIwMjlmODJhMmI1YzNiNzJhNmE0YzI4MTUyZTI2NDJjYzY4N2I2YmZlYmNmY2YwZDE0YTA4ZDM5MmEyYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5MGRiODU2OTEyNTQ3MDczOTc5ZTZkMTZkOGFiMTRjMWNhZDRhN2FjMjVlZjc2MzFjZTQ1YTg3MDVlNzQ5MmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_297b2d894c1f477e998e725ed2af2822",
+      "statement": "Focused tests verify request signal ordering, exception and app-context teardown signals, context cleanup after session-opening failure, teardown on context pop, and routing including automatic OPTIONS and method failures.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_basic.py#L26-L112",
+          "version": "repo-lines-v1:sha256:851b8a99b0aa497c444eb23b0e5b620843c99402fda5a2c282eeb6fdf2adffcf:eyJzZWxlY3RlZExpbmVDb3VudCI6ODcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkNGZmMTM5N2FlMjMwNTBjZTUzN2YxMDU4MmVjNDg0MzZmNDgyZjc2YTBlZDgwZjNmN2M5N2MxZmJlMGJhMDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyNjdkNzBhYzA4NDgyNWEzY2ZiMmI5MWIzNGFiMDM2ZTFjNTdkOWUwNjFhYjUxNzUzN2E2ZDMwOWFhYjAyOGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmN2UwZDcwNTIwZjhmYjNmZWYzZTAwZWY0YmVhMGYwZjk0ODI3NWQyYjgwZjM3NWEzZjJhNzk0MDgwYzQ4NWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzZTQ1ODhkNTYxNTdkNzlmZWJjYzYzYjU4ODg0MDhjMjYxM2U0YmQ2MmQ4MDgyOGZkZWI0OTVkOGY4NDczZmQifQ"
+        },
+        {
+          "resource": "repo://tests/test_reqctx.py#L13-L24",
+          "version": "repo-lines-v1:sha256:cd8674ce90efd08d3638db9a9fb6bf40ad2c615f5ef50c0dd01721fd8ba3d977:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzZjNlZWE5ZDg2MTZmMTg1MDdiYzYwYWEwZmYwZmRmMzc1ZGI1YjQ1ZDdkYzBiZWMwM2Q5NzMwMmU4MTA2YmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1NDZkN2M2ZjRiZmFhZDM2ZTQ1MzQwYTAwMTQwZGY3ZDQwNTU1OTg5ZGVjMmJkMmVkNjE0MzE5YWFhYTRhNGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhYTYxNmJlZTE1OTc2MTZmYjlhNjhkOWE1MDNiNWNjMTJkMzcxMzUzNzViNTllOTRlYTkyYzk0MDAxNDdmNjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiYTQwM2YwZTg5ZWYxZjg2NDQ3ZmU1MzNhNDRhYWVjNjRmMzQ4NmNiMWYzYTA3ZjMzNTQ2ZDEyOTFkYjM1ZTQifQ"
+        },
+        {
+          "resource": "repo://tests/test_reqctx.py#L178-L204",
+          "version": "repo-lines-v1:sha256:74553c2d97b18a6d6c04cd64dc8cea43f20d902086b0e5b4902623b2b94a982f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM4ZmRiOWUwMTk3N2JhNjExOWFhMWQ3MTM3OGQ5MmNiMmViNWVkZGFmMzEwMWFkNmVkODFkNjIzNmU2MzgxMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk1YWQ1YzhjNTliOGMzZTM1Y2RjZjM4MDU3ZjJiZmYyNmU5OGEwY2E0NWJhMDBkMjc0M2QwYWJhOTA3NjgwZjIifQ"
+        },
+        {
+          "resource": "repo://tests/test_signals.py#L55-L181",
+          "version": "repo-lines-v1:sha256:6f7c6e9236ccbe84fe2d6e8d239214ea0c9b9bcd0d3e1d624fe84dded32365d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTI3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI5MmMzODM2NzUzMjFjMTljM2FlZjU2YTFkNDQ4MWIzN2U0YWUxNjVlNDZmZTZiZGZhNmNjMzM2NjFhYTdmNDQ2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwOGU5ODI4YWFhNzcyYmNjNjJhODFiNGY0MTNiODVlZTczZmY1ZDRiMWFkMzg2ZDJiNWIzNzdiMjdiODBiYzdkIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI4NjQ5MjNhNGQxZmM2NTk2M2Y1OGE4MmZmMDkyMWYwNDFhMTczMmE3Njg0NTE0YWIwOTY2ZTRmNTA4M2ViYTU5IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T13:38:32.140Z"
+  }
+}

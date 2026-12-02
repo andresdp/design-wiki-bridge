@@ -4,11 +4,11 @@
 
 # Design Wiki Bridge
 
-> **Status (2026-11-23):** the three conditions, the shared stages, the batch runner and offline evaluation are built; the test sets are frozen, and the paired test runs and their evaluation are complete. Results, interpretation and limitations: [`docs/results/2026-11-23-test-set-results.md`](docs/results/2026-11-23-test-set-results.md).
+> **Status:** complete. The three retrieval conditions were run on frozen test sets for Flask and Requests (2026-11-23). Findings: [`docs/results/2026-11-23-test-set-results.md`](docs/results/2026-11-23-test-set-results.md). To check or rerun them: [`docs/reproducing.md`](docs/reproducing.md).
 
 Cross-source question answering over software projects with verifiable citations. The system uses a generated repository wiki ([LangChain OpenWiki](https://github.com/langchain-ai/openwiki)) only as a map for finding the original code and test evidence. Answers then combine that evidence with external specifications (PDFs, Web pages) and cite each claim to an original source span.
 
-This is the research code for the journal extension (Electronic Journal of SADIO) of a 55JAIIO conference paper. The study design is in [`docs/journal-extension-plan.md`](docs/journal-extension-plan.md), and the implementation plan is in [`docs/plans/`](docs/plans/).
+This repository holds the research code, benchmark and results of a study that extends an earlier conference version of this system (a hybrid RAG over a repository, PDFs and the Web) with wiki-guided retrieval and a controlled, paired evaluation. It also packages the pipeline as `dwb`, a command-line tool for asking cited questions about any git repository. The study design is in [`docs/study-design.md`](docs/study-design.md).
 
 ## Research questions
 
@@ -36,16 +36,40 @@ All conditions share the PDF retrieval, the item-declared Tavily Web policy (rec
 
 ## Results
 
-On the frozen test sets, replacing vector search with the wiki route (B − A) lowered required-claim correctness by 0.20 in both repositories, mainly because the wiki route never reached the needed code for 20–39% of the questions. Combining both routes (C) recovered those losses but added little over vector search alone (+0.02 Flask, +0.06 Requests). The wiki route was 12–14% cheaper in tokens and about 10% faster per question, but the most expensive per correct answer. Citation support stayed between 0.79 and 0.90 in every condition. Full results, interpretation, limitations and practitioner guidance: [`docs/results/2026-11-23-test-set-results.md`](docs/results/2026-11-23-test-set-results.md).
+On the frozen test sets, replacing vector search with the wiki route (B − A) lowered required-claim correctness by 0.20 in both repositories, mainly because the wiki route never reached the needed code for 20–39% of the questions. Combining both routes (C) recovered those losses but added little over vector search alone (+0.02 Flask, +0.06 Requests). The wiki route was 12–14% cheaper in tokens and about 10% faster per question, but the most expensive per correct answer; the combined route cost 10–25% more tokens than vector search, with no extra latency. Citation support stayed between 0.79 and 0.90 in every condition.
+
+<p align="center">
+  <img src="docs/results/figures/fig_paired_outcomes.png" alt="Questions on which the second condition of each pair did better, tied or worse, per repository" width="640">
+</p>
+
+- Full results, interpretation, limitations and practitioner guidance: [`docs/results/2026-11-23-test-set-results.md`](docs/results/2026-11-23-test-set-results.md)
+- Statistical tests (bootstrap intervals, sign, Wilcoxon and permutation tests, rank-biserial effect sizes) and how to read them: [`docs/results/2026-11-23-statistical-tests.md`](docs/results/2026-11-23-statistical-tests.md)
+- Per-question scores, judge verdicts and costs: [`reports/`](reports/)
+
+## Reproducing
+
+[`docs/reproducing.md`](docs/reproducing.md) lists what is published and gives three levels:
+
+1. **Recompute every statistic and figure** from the published per-question scores, with no API keys:
+   ```bash
+   pip install -e '.[analysis]'
+   python scripts/paired_stats.py --reports reports --out docs/results/stats
+   python scripts/result_figures.py
+   ```
+2. **Rerun the experiment** with the published manifests, wiki snapshots and recorded Web captures (needs an OpenAI key, the pinned checkouts, and your own copies of the three Flask books, which are not redistributed).
+3. **Regenerate the wikis** with OpenWiki 0.9.0 (results will differ; generation is not deterministic).
 
 ## Setup
 
 ```bash
-conda activate taxonomy
-pip install --no-deps -e .          # installs the `dwb` command
+git clone https://github.com/andresdp/design-wiki-bridge.git
+cd design-wiki-bridge
+python3.11 -m venv .venv && source .venv/bin/activate   # Python 3.11 or later
+pip install -e '.[analysis]'                            # the `dwb` command plus the analysis scripts
+npm install -g openwiki@0.9.0                           # only for wiki sources (conditions B and C)
 ```
 
-For the research harness, put `OPENAI_API_KEY` (and `TAVILY_API_KEY` for web search) in a `.env` file in this folder and run `dwb` from here. As a tool in another repository, `dwb init` stores the keys in that repository's `.dwb/.env`. The wiki source needs [OpenWiki](https://github.com/langchain-ai/openwiki) 0.9.0 (`npm install -g openwiki@0.9.0`).
+For the research harness, put `OPENAI_API_KEY` (and `TAVILY_API_KEY` for live web search) in a `.env` file in this folder and run `dwb` from here. As a tool in another repository, `dwb init` stores the keys in that repository's `.dwb/.env`.
 
 ## Usage
 
@@ -69,7 +93,7 @@ dwb ask "How does Flask answer OPTIONS?" --repo flask --wiki
 dwb index code flask   ·   dwb index pdf configs/pdfs/flask.yaml   ·   dwb wiki snapshot flask …
 dwb experiment check configs/manifests/flask-A.yaml configs/manifests/flask-B.yaml
 dwb experiment run configs/manifests/flask-A.yaml --web-only           # record the web results once
-dwb experiment run configs/manifests/flask-{A,B,C}.yaml --web-mode replay
+for c in A B C; do dwb experiment run configs/manifests/flask-$c.yaml --web-mode replay; done
 dwb experiment run configs/manifests/flask-C.yaml --web-mode replay --resume   # after a stop
 dwb experiment evaluate runs/flask-A-test-001 runs/flask-B-test-001 --out reports/flask-test-AB --deepeval
 ```
@@ -87,16 +111,23 @@ ruff check src tests
 ## Layout
 
 ```
-configs/       repos.yaml, chat.yaml, pdfs/, manifests/, wikis/, eval.yaml
-src/dwb/prompt_files/  versioned generator and judge prompts (hashed into manifests)
+configs/       repos.yaml (pinned SHAs), manifests/ (one per repo and condition), pdfs/, wikis/, chat.yaml, eval.yaml
 src/dwb/       evidence, manifest, trace, budget, rerank, generate, graph, runner, chat, workspace, cli
   benchmark/   question schema, SWE-QA loader, freeze
-  retrieval/   chunking, Chroma code/PDF indexes, wiki types
+  retrieval/   chunking, Chroma code/PDF indexes, OpenWiki client
   web/         Tavily record/replay store
   eval/        matching, recall, claim judges, DeepEval diagnostics, report
-data/questions/  test/ (frozen), dev/, selections/
-docs/          usage.md (guide), architecture.md, benchmark-and-evaluation.md (protocol),
-               results/ (findings), journal-extension-plan.md, plans/, spikes/
-artifacts/     gitignored: repo checkouts, SWE-QA files, indexes, wiki snapshots, Tavily store
-runs/, reports/  gitignored: run traces and evaluation reports
+  prompt_files/  versioned generator, sufficiency and judge prompts (hashed into manifests)
+data/questions/  test/ (frozen), dev/, selections/, drafts/ (provenance)
+docs/          reproducing.md, usage.md (guide), architecture.md, benchmark-and-evaluation.md (protocol),
+               study-design.md, results/ (findings, statistics, figures), plans/, spikes/
+scripts/       paired_stats.py (statistical tests), result_figures.py (figures)
+reports/       evaluation reports of the test runs (per-question scores, judge verdicts, cost)
+runs/          manifest and summary of each test run (full traces are not published)
+artifacts/     wikis/ and tavily/ are published (wiki snapshots, recorded Web captures);
+               checkouts, indexes, SWE-QA files and books are local only
 ```
+
+## License
+
+The code and documentation are released under the [MIT License](LICENSE). The benchmark questions derived from [SWE-QA](https://huggingface.co/datasets/swe-qa/SWE-QA-Benchmark) keep that dataset's terms. Flask and Requests are © their authors (BSD-3-Clause and Apache-2.0). The recorded Web captures are excerpts of third-party pages, included only to replay the runs.

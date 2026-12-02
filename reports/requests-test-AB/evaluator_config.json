@@ -1,0 +1,46 @@
+{
+  "deepeval_version": "4.1.8",
+  "eval_config": {
+    "deepeval": {
+      "cache": "artifacts/deepeval_cache.jsonl",
+      "enabled": false,
+      "model": "gpt-5.4-mini-2026-03-17",
+      "price_per_million": {
+        "input": 0.75,
+        "output": 4.5
+      }
+    },
+    "judge": {
+      "cache": "artifacts/judge_cache.jsonl",
+      "model": "gpt-5.5-2026-04-23",
+      "prompts_dir": "src/dwb/prompt_files",
+      "temperature": 0.0
+    },
+    "matching": {
+      "jaccard_threshold": 0.5,
+      "min_overlap_lines": 1,
+      "web_passage_overlap": 0.5
+    }
+  },
+  "judge_prompt_hashes": {
+    "claim": "779bb9f6403b29d434b26ee5d03c136dc06bc18a54c042e1fa867195cc1ed972",
+    "support": "76e324908b0d8d9283240bdc16778b602f2a612e9147edcbc795b009952f30e9"
+  },
+  "match_rules": {
+    "jaccard_threshold": 0.5,
+    "min_overlap_lines": 1,
+    "web_passage_overlap": 0.5
+  },
+  "paired_check": {
+    "allowed_unpaired": false,
+    "failures": [],
+    "notes": [
+      "repository candidate budget differs: A=40 B=20 (reported, R7)"
+    ],
+    "ok": true
+  },
+  "runs": {
+    "A": "runs/requests-A-test-001",
+    "B": "runs/requests-B-test-001"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:b916ef528448595aecab19b4475a28aad1d6264e255a18df5978640ae5af7781",
+  "claims": [
+    {
+      "id": "claim_1f78608d841749b3a880518137638511",
+      "statement": "Flask's public package surface re-exports the central application and blueprint classes, request and response wrappers, context proxies, routing and response helpers, template and JSON helpers, and lifecycle signals.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/__init__.py#L5-L51",
+          "version": "repo-lines-v1:sha256:d6c62501183cb5fa9a3755f485c54e72b29a18d80a99b290d697775c752d1837:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0ZmM2YTI4YTY4NTc5MDQxNzQ5MDMxZWJiNTA5YzQxY2MyZmVkNDE5NzcxMTI5OTkwYzBkZGEzZDE3Y2QxZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5N2M2ZTg3ODc0ZTYwMjkyODM5ODRlYmJkYThkOWVhOThkZDQxYzYyMDMxZDk5ZGFjNDJlZTBkNjZiZDJhNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRiZDYxMzgyNmQyZGMyZGJjMjBiZjhlMDQyMzdjNmRkYzM2YTVhOWZjOWRlM2NjZThlMTljYThiZDA3MTBmZWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f586de19b3bc4cdda45e2707584e97f4",
+      "statement": "The explicit Flask application object is both the central registry for application state and the WSGI callable, with its import name used to locate resources and support extension context.",
+      "evidence": [
+        {
+          "resource": "repo://docs/design.rst#L9-L70",
+          "version": "repo-lines-v1:sha256:a9c3e59ea04992d811f95fd57db5b234be34dd85333da65f5f05ad0d11e3c2f1:eyJzZWxlY3RlZExpbmVDb3VudCI6NjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljMjAxNTFiNTczNWJlYzQwN2I4NTdjZTRiYWFjMmNlNjIwYTc0ZGYxNTdhNGE5YjFlMDlhNDc4OTMwNzBlOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkMjdmMGM1MmEwN2Q0NDQxYTNkM2RhMTEwMjVkMzMzYTczOTBmYjlhOGE5ZTZmN2ZmMDhjOGRkZWE4ZTUzMGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlNmUwOWEwYzI5Njc3OTk0ZTFjM2U0OWE5MDIxNTY0MWZmOGEyODk2NWVhODc4YWJkMzM3ZjhkODQ0OGUyMDAifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L81-L126",
+          "version": "repo-lines-v1:sha256:f43422f659620e8fed7b63853efe334f819fdc1a6e4f5456b655546bd786af5f:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhOTMwM2Q2ZDg2NTVmNGI5MWVhZTFhMmEyNmQ2N2VjNzAwYTNmMzljMWMwYWM2Y2I3NDQ4YTk2NTBiNmZhMTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4MmNiNzlmZThiZGE1YTg3ZGRkM2E2NjU2Njc5ODA2MDNkNTY4MWUwZjFiNTVkNzBlNjExYWQ3MzkyYjQ3ZDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1YzdiMjlmN2RmYjY5YTA5Nzk4Y2M2MTU2MDdiODQ2ODY3ZjA3NDVlMmMzZmI0NGNlYzdlMTE2YjgyZGE0NGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI1YTBmYmM4ZTgxMzM0MGUzZGNiMTYwYWNjNTFiYTU3ZjdkYTJhZWNlZmFlNTA2NjljNjQ3YzNiMDcyZTYwMDYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_848c0dd5292947b799ccac6ee9ac320c",
+      "statement": "Scaffold and the sans-I/O App layer own declaration and registration state for routes, views, scoped handlers, request callbacks, template processors, URL preprocessors, configuration policy, and replaceable provider classes without owning WSGI environment execution.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sansio/app.py#L59-L210",
+          "version": "repo-lines-v1:sha256:4d2c908189545e5be90bdce9fb2cb280c72972a623e375948c7bcaddd796a82c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0NmIwODQ0MDg5ZWYzMjllZjY2MjVlNWEyOTU1NWI2ODQ1ZThkMGU2ZmIzN2Y4ODE4YTdhNjRkOGI2ZWFmNjhiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlNDM4NWU3ODc5NWMzNThlOTAwODQ1Y2NjZjM3ZTE5NmM2MDM0MmRiNzg2MDU0N2IzOTQzMGYwYWZjYTFmNzk1IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI1NWM3YjI5ZjdkZmI2OWEwOTc5OGNjNjE1NjA3Yjg0Njg2N2YwNzQ1ZTJjM2ZiNDRjZWM3ZTExNmI4MmRhNDRkIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyMWFlODVjNjVjM2RiOTIzYzA2MWEwNjdmM2I3ZWNlNWZlNzMzMzU5MGFlZjFmZTVhNTJiODBiZTc0MGU3ZmQ4In0"
+        },
+        {
+          "resource": "repo://src/flask/sansio/scaffold.py#L45-L204",
+          "version": "repo-lines-v1:sha256:15c03099644a8d9c32a5b39a9ff23b139382f787d8d1b925622a477fd2c161f6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJjMWNmZTllNDcwNGRkYTQxNzAyZDVjMmY4ZWY5YTY5OWJmZTM5YTZiYzNkN2Y4ODEyOThmMDczNjJhODYzNzhlIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI3MmFkODIxZTY1NmMyMzFiMjkyZmNjYmEwMmJiM2RmNTc0YWQyYzk2YWFhOTgwMmRjNWU1MTIyY2YyZjExMjMwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI4YTZmMWEyOGEyMjc3YWFiY2NlNmE2MTVlNjNjZWNiYzllMDk1NjVlYWI3YjkzYmE2NDhjY2UzNDRjNzAzYjBmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI4ZjI2MWRhOGNjNzc5ZGQ2MmJmOWY1NjM5NTUyZDhkNjdjMmQ5OTBkZTZiOTdiNzVlMDljMWU3ZDFhYmY1YWEwIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_bed75dd342754541a663506aa3ff5752",
+      "statement": "A Blueprint records setup operations for later registration; registration creates setup state, applies effective prefixes and options, merges scoped functions, runs deferred callbacks, composes nested blueprints, and rejects setup mutations after registration.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L106-L221",
+          "version": "repo-lines-v1:sha256:7bf7871e3bf331bcd70276bf61074590ffafd43f685337dc31a526647740f1f6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJmMDkzOTc2NWY5NDIwODk2ZjY2OTVhOTUzZjk2Yjg4YzM0MTgxOGFkMzIzOTBlZDRiZmUyMzQ4ZGE2YTRjNzE0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI1NTAzMmU5NjRkMDkzMjM1MWU1ZDE4NTI2OTI4MWIxNzFhM2EwOWIwOGIyODZlNjYxZWE0NzAzMjNjODJlYjRkIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmMmZmMTBmODIwMTMwOWNiY2YwN2M3ODQxMzdhYmJkM2M1YzVhYjMwNDY3OTQ0NmM4ZDQzNTAxOWQxYmRkYzg3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0M2RlZTA5ZTk1NDMzMmZkYjFmOTU3ZWQxYjVkM2NkY2NjNmM3ZDEzYWZmMDkzYTUwMjNkNWRmMTE0M2Q5OTBjIn0"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L301-L384",
+          "version": "repo-lines-v1:sha256:623b388d0915564e160f1de816234cc9b67696dc387bc657efa9801a127e1e27:eyJzZWxlY3RlZExpbmVDb3VudCI6ODQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlMTJkOTgwYjAyOWRmZWVjYjc1ZGEwM2IyZDA0YzliMjRkOWMyZWY0N2RhZjQxNWJlZTU0NzNlM2E1YTMyYmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkYjA5ZWY2ZmM3ODIxMThmZjRlNzhiYjAzOTEzNDgzMWIzOTFhYjRiYjM1NGY0YTY4MjZlYzc5NjA3ZDUxNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjZmY4NzA1MTY5ZGQ4YTZlNWQ3NDc3NGEyYTg4OGM3OWFlNGE0MTM4OTM1N2JhNWI5ZDRmMTk2ZTdjMzQ1NDgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6bb5b728b658488db6ba63c056c42364",
+      "statement": "The concrete Flask runtime owns WSGI execution and request lifecycle: it creates and pushes a request context, performs full dispatch and response conversion, returns the WSGI response, and pops the context during cleanup even when errors occur.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1479-L1536",
+          "version": "repo-lines-v1:sha256:e91433274c82bc162494245467ea6e5c3895c0e67613ed721f9e5950e84145a0:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzZWE1ZWYxNmY4N2Y5MzJmYTllNTZlN2NjNjUyNjcxMmRmYzFlMTBiN2U4YmNiMWI2ODMxMTlmMmUwZDg0NzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmYWFlYTM4NzBjNjhkY2FlYmYxODA0M2I4MjBlZDBkNDU5MDM4OTZkODJhYWJlOTczNDZjNzk3ODkyZjVkMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkNTIwMjlmODJhMmI1YzNiNzJhNmE0YzI4MTUyZTI2NDJjYzY4N2I2YmZlYmNmY2YwZDE0YTA4ZDM5MmEyYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L904-L944",
+          "version": "repo-lines-v1:sha256:f620cd2b7a0dcde5dfdaa9fb08c0c484f0d987b46008fbfd6cb48692ead79f1e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMmQ4M2ZkZGIzYjdmZTdiOGE0MjJiNGZiNjhmODM1YjY0ZjJjM2FjMzlhZjExY2MwYjM3N2VjMTk3MzY1NzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyNmFmZjJhNTc5NmI1YTc0YTE2NDFiYTFkNjkwNThhNGIwMzY4MDU5ZGFkNWYyYWJlMTFjZDY5NDYzZWViZDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4NGQwMTAzYjM4NzkyOTE3ZmVlZjY2YzBlZWJhOWY5YTQ4NTRmZTc3MzY3MjNjNzg5NmMzYWJkOGUzNDliYmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_30516e5059384d8a9fc68485c228710c",
+      "statement": "Flask delegates URL-rule construction and routing storage to configured Werkzeug Rule and Map classes while mapping endpoint names to view functions and rejecting conflicting endpoint registrations.",
+      "evidence": [
+        {
+          "resource": "repo://docs/design.rst#L73-L91",
+          "version": "repo-lines-v1:sha256:907cf49493d2138571ee1b74b03bda8aa46fb39ecf7befc99a299244294a5e82:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2YTc1M2ZmN2M0ZGZjNzVmNmJjN2I1MTVmMWM1NWEzNjY2NjM5MTg1ZTdmZWExZTlmYjI2NWFlODUzYzg2MzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMTU1NjJmMjU1YmI0YWE2YjFmMjY5MGY3NzNjZjE5NGVhNzJiNWFiZmVkN2RjMzg1ZTdmOGFlNDNjN2VkMDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImExMzc1NjY3ZTg5NzM0NTVlZWJhOWQ3NmZlZjNiMWNhYzY5NjY2MTY5MDEzMWZmZThiOTU1ZDVkNjY4MzlhZGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFmM2NjMzZlYWVlMWRmYTE1MmNlOTM0NjlhNzMxMzhiZjk4MjA5ZmFjNDRmODdjMTkyZGU3YTVhNWNlZjA1MTIifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L605-L672",
+          "version": "repo-lines-v1:sha256:cc0500e664ad30e17b19edb8b4a98aee71023be9a843a8346b12127c5d145935:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyODcwMzk2ODlhYjQ1OWI3MjJhMGNkN2Y3M2I5ZmEzOTM2Mzg2MDMyYzlmYTJiMzE2ZTBmZGNiZThiNTBiMTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiMTQ5ZDM2NDRkOGQ1ZmY2Njk2NjAyNDgyODJhYTU3OWJiYjI5NTM5ZDcyZDA1YTQ3ZjIyMzhjYWMxMDk1NmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiMDljNDBhMzJkZWY4MWIyOTY4M2JkNjUyM2IyN2VhZjk0NWU5MTllYTcwYzk0Y2QxNjdiN2ZiZDU4NjBkYzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmMWNiMWRjMzUyMGEyNjYxOWZjNWNlNDg3NDQxNjdkY2FiZmQyNmU5NWMyMmY5OTQ0NWQxYTRiNTJlMjg2ZTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2f49594d53db427b932ae9e63a6bb84f",
+      "statement": "Flask's Request and Response wrappers extend Werkzeug wrappers with Flask-specific endpoint, routing, blueprint, configuration-limit, JSON, mimetype, and cookie behavior, and the request and response classes are replaceable through Flask class attributes.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L210-L225",
+          "version": "repo-lines-v1:sha256:c68f9313c17f97a996d9f6469100ec99741825262eec54902e44333083ad1d9a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwYzFmMTg4ZjE0MmVkN2E4MjQ2ODBiMjA3MTcyYzU1MTliYzYxNGE0OGZkYTdjZjE2N2VkYjhkZGY3OTk1NmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQzNTk3YzcwOGE3YTkzY2ZlMzZiZjY5Y2I0ZmIzNzlhMzU5N2U4NGQwYzVhYzg3Mjc4NDM0ZjdiMWFiZDc5MGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzYjQ3ZDk0OGU2YzViMGI3OWVjNWU5N2RmNzhiMjY3ZTZjNzA1MmJjNjU5YWRkZGJlYWZiNDY2NmRmYThiNmQifQ"
+        },
+        {
+          "resource": "repo://src/flask/wrappers.py#L14-L45",
+          "version": "repo-lines-v1:sha256:2dc5437b2c2be1d4b059aafc8cf19359c3c19026b47ae645e97f7c62f7531fb0:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5YjgzMWFkMGY1MTg3ZDgwNmYxYjhkZDkxNzdkZDA1NTljYmY0NjY5NTU5MzI2ZjMyMTYyMDIyYjk3ZDJiNDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1NDZhZDcyZjVmNmEwYTIyYzljN2QyZGE0OTQ2MjkxOGU5NTczYzg4MWM1ZThkODUxNDczODk2ZWMyYjUzYWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkMGE1ZjgyZmM4NDZkYTJhMjRmNzBiMmIzMmEzMmNjMzNlYzIzOTc1N2VhMzBlNjMzZTJjZTJiMDZiMjgxYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMyZDIxNDNkYzFkNDVjMGE3MmNmMzU1Mjc3NTMwMTE0MTliOGUxNGY4MWE5MWNiMzhkMDI3YzkwNjYyMDRhNjMifQ"
+        },
+        {
+          "resource": "repo://src/flask/wrappers.py#L183-L256",
+          "version": "repo-lines-v1:sha256:b9125155753c9177e32360d7453926c6035bcc9353f055673213250ddd9336dd:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0OTc4YTFjYTkwZjY2NTU1YjU0MzE1NWQ1YzA2ODczNTViZGE2ZDQyZjU3MDdhMGU5YTQzYzU4NTFmNGNkNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2OTI4MzdhNjVlODdiYzE1ZGQ5NGIyNmFlMzA2ZWI1ZjI2MjI1MTVmMDg0Mjk3YTQxYTFkZjEzOWRjMTI3NTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdkOTI3MzA2MTVhNDQzOGZkNjljZjFiYjFjODZkZTNmMDVhMTI4ZGIzZmFjNzJjMGIyMjNkYjhmYzZkYjk4YjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMxMzAzYWExY2Y4MzUyNWM4OGQ5ZGJmZDk5Nzk2ODQ0YjkwOGM5MzFiMDE4YzAwZDdhNjMwZjA3YmJmNzg1M2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cabb609c744c4ae5b0aaf49f80820e70",
+      "statement": "Middleware should wrap app.wsgi_app rather than replacing the Flask object, preserving access to the original application registry and methods; extension hooks include registration callbacks, scoped lifecycle decorators, replaceable providers/classes, signals, and context proxies.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1479-L1536",
+          "version": "repo-lines-v1:sha256:e91433274c82bc162494245467ea6e5c3895c0e67613ed721f9e5950e84145a0:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzZWE1ZWYxNmY4N2Y5MzJmYTllNTZlN2NjNjUyNjcxMmRmYzFlMTBiN2U4YmNiMWI2ODMxMTlmMmUwZDg0NzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmYWFlYTM4NzBjNjhkY2FlYmYxODA0M2I4MjBlZDBkNDU5MDM4OTZkODJhYWJlOTczNDZjNzk3ODkyZjVkMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkNTIwMjlmODJhMmI1YzNiNzJhNmE0YzI4MTUyZTI2NDJjYzY4N2I2YmZlYmNmY2YwZDE0YTA4ZDM5MmEyYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L36-L55",
+          "version": "repo-lines-v1:sha256:22b5fc5a614ab5b7d7362f4aed220ba2358eed60c6075aa629cbedfc0a8e060e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxMmMxN2FjNjQ0NTc4ZDhhNzM1NTQ3NDAxNWIxOGY1MTQ5MmI5M2NkNDgyZTI1ZDU1NzcwZDYxZWViYzEwZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlM2E5NWEyZDMyYmI0MjgzYTk4NzQ1OTk5N2JlMzE0ZGViN2U3YWIwMDA4NWQwMjhiN2JlZGExNjAxY2FiZjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkNDlkMDhkMWM3OTVkZmMzMmNiMGFlNmNhN2FmOGZhZjMxZGQ4ZmEyMTA5MzgwNTNlZGU4ZjlkNjhmOGYxZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1MjRkMzA2N2RkMjcxYjM3ZGRiNjliYmQ1OTgwNmIyY2VjNTEwOGE1NDhjYzQyN2U5M2E4N2UwNDUwOTFlZTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/typing.py#L45-L92",
+          "version": "repo-lines-v1:sha256:5719e7d5b42a903fd37026036523a7a816de3f9a0843416a0ee177a254d4d7ad:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2NDA1ZWE2ZmRiMTg0Njg2ZmQwYTMyZWMzY2RlMWZhMDBlMzU3NzI3MGZlNGE0M2Q5ODhlNWY2ZTRhZWQyOTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MDI2ZjhlZjkwNTRjNzI5ODU3ZTgzNGY3MTQ0Y2Y4YWI4MmNiODI2NTY5ZGJkZjY0ZDcxMDI4MDhlN2ZmMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3OGVkN2FhYmViODhmNGJiMDYxYzY4ZDVkZDA3NDc4YjNiMWQ5NjUxNjRiMjUzNWUwZmY3YmIzNjI1Y2E4YTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5NDE2ZTA5Zjc4YmEzMTZjMDMyNTY4MjEzYjg1NWVlNzU2ZTQxNTY1ZDkxOGYwOTUxOWM4MWZkNjIwZjQwNjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_add2eaf310a14d5888d98b765c774c76",
+      "statement": "Flask's architecture intentionally leaves database, form, authentication, and similar policies to extensions rather than placing them in the core framework.",
+      "evidence": [
+        {
+          "resource": "repo://docs/design.rst#L151-L190",
+          "version": "repo-lines-v1:sha256:5e39a531cd0fb203d051ae4904ff0ed2401336e1019da345a73ab9fa452da7a4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlNGE5ODAxN2FlMjE2MjkyODdlZjllZDY1YmM3NDBiMTY1ODAzM2EzODFmOGY5NGMyZjZkOTgxMzg4OTU4NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjNmViOWYzNzIzNmU3ZmIzYTRlMjdkZjMwNDQ1ZjYwM2QxMDdlMDRlZGZkMzFlNDBhZWQyZWQ4ZTgxN2JkOWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3ZDlhZjFlYWRkYmQzNzNmN2QyODRmMGVkMDRlMDZkMGQxNDU5YzFiNjkyOTUyZGU5NDZiYjE2NDE3OWM1MDQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T13:38:32.140Z"
+  }
+}

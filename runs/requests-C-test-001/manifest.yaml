@@ -1,0 +1,49 @@
+run_id: requests-C-test-001
+condition: C
+repo: requests
+repo_sha: b25c87d7cb8d6a18a37fa12442b5f883f9e41741
+checkout: artifacts/checkouts/requests-v2.32.5
+question_set:
+  id: requests-test
+  path: data/questions/test/requests.jsonl
+  hash: 5bb97f34beb4feb564f9aad416d0aa694a876ba7eef5979809b71433ca36f7b1
+indexes:
+  code_index_id: code-requests-3c43be80eea9
+  pdf_index_id: null
+  wiki_snapshot_id: wiki-requests-4308cae002e4
+pdf_enabled: false
+models:
+  generator: gpt-5.6-luna
+  reranker: gpt-5.6-luna
+  embedding: text-embedding-3-large
+  temperature: 0.0
+prompts:
+  generate:
+    path: src/dwb/prompt_files/generate_v2.md
+    sha256: cd2fe96b7d718863265b22553ea91cc4219338c7b8593dc1b94b8fecff92763b
+  sufficiency:
+    path: src/dwb/prompt_files/sufficiency_v1.md
+    sha256: 6a2b8b50559cb0a717ebbd69d1b8b63b298e746fcc554feaa50fa778ec2b95fb
+budgets:
+  code_top_k: 40
+  wiki_search_k: 10
+  wiki_read_sections: 5
+  wiki_max_spans: 20
+  max_span_tokens: 1500
+  pdf_top_k: 10
+  rerank_pool: 40
+  rerank_top_n: 40
+  context_tokens: 8000
+web:
+  enabled: true
+  mode: replay
+  store_id: tavily-requests-v2
+  max_results: 5
+  search_depth: basic
+  exclude_domains:
+  - requests.readthedocs.io
+  - docs.python-requests.org
+  - github.com
+  - pypi.org
+  conditional_web_search: true
+notes: ''

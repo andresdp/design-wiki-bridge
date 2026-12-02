@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_ced13f92939e_2026-11-23",
+  "captured_at": "2026-11-23T11:45:49.130030+00:00",
+  "key": "ced13f92939ed9dac4da1971f514ead7d44e55c65a39d4c78cf7ec5851be629e",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "How does a Requests 2.32.5 `Session` carry cookies from one response into later requests, and what lets it reuse a TCP connection across HTTP/1.1 requests? Relate each to what the HTTP cookie and HTTP/1.1 connection specifications require.",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "How does a Requests 2.32.5 `Session` carry cookies from one response into later requests, and what lets it reuse a TCP connection across HTTP/1.1 requests? Relate each to what the HTTP cookie and HTTP/1.1 connection specifications require.",
+    "request_id": "fd2812a5-e610-4d68-8bbf-de23432157ee",
+    "response_time": 2.6,
+    "results": [
+      {
+        "content": "Calling requests.request in turn creates a Session. If you are making multiple requests to the same endpoint you are better to use a session since it will hold open the TCP session between connections, keep a cookie jar and also remember any preferences for each request.\n\n## Get Anthony Shaw\u2019s stories in your inbox\n\nJoin Medium for free to get updates from this writer.\n\nSubscribe\n\nSubscribe\n\n- [x] \n\nRemember me for faster sign in [...] ### Understanding the Session object\n\nI often see code snippets like this, ignoring sessions and the JSON-native features.\n\nProviding a dictionary to json argument will encode the data for you, using a Session context-manager you can set default headers by the headers property. [...] All of the APIs that Libcloud talks to have some form of authentication, perhaps Basic HTTP (base 64 username/password), OAuth, API keys. All of these would require configuration of custom headers for the lifetime of the session, so we decided early to leverage the requests Session object for all requests. So now each Libcloud driver connection will have it\u2019s own Session in the background. I realised early on that whilst the high-level APIs were great for a single request, I needed to get more",
+        "id": "2b9b2b-00",
+        "raw_content": null,
+        "score": 0.3237007,
+        "title": "Python requests deep dive",
+        "url": "https://medium.com/@anthonypjshaw/python-requests-deep-dive-a0a5c5c1e093"
+      },
+      {
+        "content": "An HTTP/1.1 client MAY expect a connection to remain open, but would\ndecide to keep it open based on whether the response from a server\ncontains a Connection header with the connection-token close. In case\nthe client does not want to maintain a connection for more than that\nrequest, it SHOULD send a Connection header including the\nconnection-token close.\n\nIf either the client or the server sends the close token in the\nConnection header, that request becomes the last one for the\nconnection. [...] An HTTP/1.1 server MAY assume that a HTTP/1.1 client intends to\nmaintain a persistent connection unless a Connection header including\nthe connection-token \"close\" was sent in the request. If the server\nchooses to close the connection immediately after sending the\nresponse, it SHOULD send a Connection header including the\nconnection-token close. [...] A client that supports persistent connections MAY \"pipeline\" its\nrequests (i.e., send multiple requests without waiting for each\nresponse). A server MUST send its responses to those requests in the\nsame order that the requests were received.",
+        "id": "8953d2-01",
+        "raw_content": null,
+        "score": 0.26246357,
+        "title": "HTTP/1.1: Connections",
+        "url": "https://www.w3.org/Protocols/rfc2616/rfc2616-sec8.html"
+      },
+      {
+        "content": "A persistent connection is one which remains open for a period of time, and can be reused for several requests, saving the need for a new TCP handshake, and utilizing TCP's performance enhancing capabilities. This connection will not stay open forever: idle connections are closed after some time (a server may use the `Keep-Alive` header to specify a minimum time the connection should be kept open). [...] This model is the default model used in HTTP/1.0 (if there is no `Connection` header, or if its value is set to `close`). In HTTP/1.1, this model is only used when the `Connection` header is sent with a value of `close`.\n\nNote: Unless dealing with a very old system, which doesn't support a persistent connection, there is no compelling reason to use this model.\n\n## Persistent connections [...] Two newer models were created in HTTP/1.1. The persistent-connection model keeps connections opened between successive requests, reducing the time needed to open new connections. The HTTP pipelining model goes one step further, by sending several successive requests without even waiting for an answer, reducing much of the latency in the network.\n\nNote: HTTP/2 adds additional models for connection management.",
+        "id": "0108db-02",
+        "raw_content": null,
+        "score": 0.21917035,
+        "title": "Connection management in HTTP/1.x - HTTP | MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x"
+      },
+      {
+        "content": "I am working with python's requests module for HTTP communication, and I am wondering how to reuse already-established TCP connections? The requests module is stateless and if I repeatedly call get for the same URL, wouldn't it create a new connection each time?\n\nThanks!!",
+        "id": "604c4a-03",
+        "raw_content": null,
+        "score": 0.15291561,
+        "title": "python requests module and connection reuse - Stack Overflow",
+        "url": "https://stackoverflow.com/questions/24873927/python-requests-module-and-connection-reuse"
+      },
+      {
+        "content": "The different protocols involved in a web request are as follows:\n\nWe will ignore layers 1, 5, and 6 in this article. I did not investigate the physical layer and layers 5 and 6 are not necessarily required to carry out an HTTP request. One can very well imagine a request without cookies and without HTML in response.\n\nLet's go back to our HTTP request.\n\nFirst, we need to add information related to the TCP protocol to it. To do this, we will wrap our HTTP packet in a TCP packet.\n\n#### TCP [...] To understand this part, I need to explain two concepts: the socket and the TCP connection.\n\n A socket is an interface that the Kernel will give to a program to communicate with a remote computer.\n A TCP connection is a connection that two computers will use to communicate with each other. For a socket on the client computer, there is one TCP connection.\n\nWe can represent these two concepts as follows: [...] #### TCP\n\nJust like an HTTP request has headers and content, a TCP packet also has headers and content. The content corresponds to the \"data\" field in the diagram.\n\nIn a TCP packet, the data field will contain the entire HTTP request.\n\nThe information related to TCP will therefore be found in the TCP headers. And in particular, the TCP headers contain the source port and the destination port.\n\n#### IP\n\nSimilarly, the TCP packet will then be encapsulated in an IP packet.",
+        "id": "20a102-04",
+        "raw_content": null,
+        "score": 0.09268778,
+        "title": "How does an http request work? | Padok",
+        "url": "https://www.theodo.com/blog/what-happens-during-an-http-request"
+      }
+    ]
+  }
+}
