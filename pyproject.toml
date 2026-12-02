@@ -27,8 +27,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# scripts/paired_stats.py (statistical tests over saved reports)
-analysis = ["numpy>=1.26", "scipy>=1.11"]
+# scripts/paired_stats.py (statistical tests) and scripts/result_figures.py (figures)
+analysis = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8"]
 
 [project.scripts]
 dwb = "dwb.cli:main"

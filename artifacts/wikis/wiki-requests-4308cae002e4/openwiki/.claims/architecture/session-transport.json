@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:6192119b78b061072950372a6c3a8cff9cf1954edd1df40ed2582eb2da398813",
+  "claims": [
+    {
+      "id": "claim_9d4e2269fbe349eda7d6968cf27c7403",
+      "statement": "A Session owns reusable request defaults and initializes separate default HTTPAdapter instances for https:// and http://; Session.request prepares a Request, merges environment settings, and delegates a PreparedRequest to Session.send.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L322-L380",
+          "version": "repo-lines-v1:sha256:aaeacaf77ca2b30e01d2d33e0dd13a1a1a113329ea4a098ff8abdc456019282d:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3ZTQyMjgxYjZiNTc1ZmUzM2RjNDU0ZjhhMGNlZTkxZjQwNDQ2NzZhMTlkNzNiOWI0ZDA5NDRlZmI0MDNkMzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyYTQxMTIzY2VjNjM5MmY5NzQzN2U5NDljMTJmYTAxZmMzMDY5ZjFhYTJiYWYwMzRmODlkNzBkN2NhYTBkYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3ZDFiNTliMWQyZTYwZjUzZDZjOGMzNzVjNjUzNmQ0ZTY0MmI2M2QzZGZiMGZhNzI0OGRhNGJkZmQxYzVhNmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4ZTAzM2JhNTE5OWEyZTk1NGI3MjgyMTVlMDU2ZmViN2U2MzlhYzI0NTY4ODdjODZkNWIxMTdjYmUzMjY2MDIifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L497-L581",
+          "version": "repo-lines-v1:sha256:eeb0c1c5eddde237c84b6465f276043f7548f95fd0943b990965f26de2abfaff:eyJzZWxlY3RlZExpbmVDb3VudCI6ODUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5MDlhNTNhNjE4ZDAyOGUxZDMwMDBjMGE3YWJjZWVjYmU1ZmIzN2Y0ZTUxMWVmZTQ2NjQzZmFkNmU2Njg3MmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5MDlhNTNhNjE4ZDAyOGUxZDMwMDBjMGE3YWJjZWVjYmU1ZmIzN2Y0ZTUxMWVmZTQ2NjQzZmFkNmU2Njg3MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlZjgwZGVlNjcyYWJjZjcxZjIwN2IxY2Y3OWM2NmFmYTVjNzMwNWNmYmJiYmFmZjdmNDgzOTIwY2E4MTJjYjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFlM2Q4NjU3ZjY0OWFkNzU0ZmU5ZWFmYmYxNDE3ZmQ4YzBlYzI1MDljM2Y0Y2MyOTI1YzdmZjMyZDI2OGQzMTgifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L650-L720",
+          "version": "repo-lines-v1:sha256:99797077d4d024cc593d1982eaa86871aa666cbd63c3ef90cfb1f224d00e90dc:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlMmI0MGYxMmY5OGEwNTRmNmZjYzlkYTZhYTIyZjEzNjY3ZThiZDk0ZDE0MjIyNzNjN2YxZWNlYTliYTM2ZjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMzOTcwNGY1YmE5YWYzZjc1ZWQ4M2IwZTU1Y2NkNzdmMDhkMzdlNzRlNTNjNGJmMDk1NGMyMjAzNGYyMWY1OGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmZWI2NTAyN2QwMjA1ZWU1NmNkMDM3YTMzNDZlNTg0YmM5MTQ0ODk3NjNhODU3ZTc2N2FhNDI0Yjg4ZjcxMDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ade073cbde5741468a35e495381391e9",
+      "statement": "Session adapter routing is case-insensitive prefix matching, and mount() maintains adapters in descending prefix-length order so the most specific mounted prefix wins; an unmatched URL raises InvalidSchema.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L781-L815",
+          "version": "repo-lines-v1:sha256:bdd344d369a2aabab936c56703a70845b3e5aa257197f6706265662b4e2cc178:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyMTY4MDVlYzQxOGRmYWEzNjk4OGJmM2Y5ZGNjOTNkYWU5NDliMGE0ODFkNGRiZjRhNWQ4NGYxNjU0MDEzN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2ZGFlNjZmMDVjMGZhMGUyYjg2ZGIwYzI3YmM5MDBmZDY0ZmRhODg3YjdiYjdjNDU3OTFkY2M5YjYzODE0MTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVjNDRmNjZjMjNlYWNmM2JkZDUzZTI0NGUzM2Q2YzZlNWU4ZjAyOTFiZWQ2NjQyNzUyMmZhMjY0ZDJjMDBiYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkOTZhNTkwZjBhY2IwY2NiNDMyZjAzMzQzNjc4YjliZTkxOTlkMDcyNTY1ZWYzOGY2MTc4OTUwMWE3ZWZkYTUifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L1604-L1720",
+          "version": "repo-lines-v1:sha256:9082d93f0711a154ea30234e585a736c7b82659c0fea38ff27eea7732eb7066a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4M2U3ODNhMmQzZTAwM2U4NmZkOTkxOTBiZTVkNTg4ZjQ3NzBiZWVjMGMwNzQ2ZTM2NmU4MGE1Y2JhMDkxYjNjIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiZmU0MjM0MTc1ODBmYjM5NmQ2MGQwZmJkODFlNzliZDBhMWFjNTQ4MTNkODEwZGMzZTg4ZmQyYjQ3YWMzZWQxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiMGI3NGZjNTkxNGMwMTAxNzZlOGI3Nzk3MDVmODg4MjZjNzZlYzBjNDIyYjUzOWZiZTI4OTRiZTc5NTJjZTBiIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmYTdmMzY4MjQ1MWJmZWY3ZTY4MTQyNDQ2MGMzYzBlZGQyYjQ1NzgxNTc1OTIyYWQxMmQzNTVlMTA4ODFlNzIzIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_193fb2b6a8db44db83b129d0e7fe1834",
+      "statement": "BaseAdapter defines the transport extension boundary through send() and close(), while HTTPAdapter implements urllib3 transport and exposes subclass hooks for pool initialization, proxy managers, TLS verification, connection selection, request URL and headers, and response construction.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/adapters.py#L108-L141",
+          "version": "repo-lines-v1:sha256:3f0f14270aa4a31017ec7c25dfe346615a4a0c932a52767d43d8980f13fb12d8:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5MTRmZDVkMTUwYWRiNjY5NTNkOTc2MjRkNTBiOTIyNTVlMTg5NWY4NWUyNGE0MmJmNGQzMmExOGRkMzk5NjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1NTRiMDYxMmExYTdhNTA0Y2QzZjI4ZGJhNDZhNTEzM2FjMDE0NGUyNTRlMzYyMWRjYjAxNzY2YzFlZDI4MDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRlNTNhMjM0ZTM1Mzc0MDkyYjA3ZGExNDY1ZWFmYmVhZWMzZTFiMmQ5MjBkZDEzNGU1MTAxZTQxYWI0ODA3MTAifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L194-L271",
+          "version": "repo-lines-v1:sha256:05748ffe2baa88d373b5a9ea40845b2ea5120e162b7ff9c510869fc10ea56a9b:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkZGYzZTQ1OWVhY2NlZTliOGRlNWU2YTA5NmI0NWM0NmNkNzI5Y2Q0MDJhYjU2ZTA2ZmNkOWRiMjkwODRiMWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4OTdhNTZmZTRjZjhjODJlYTYzNDg4ZDQ5NTFhZmZmMjA5ZTg1NDg2MTZjYzBkNWE1ZGFmNDQyNjJlNDM0N2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiODc3MzE3Yzk0MzJkMTZiMDY3ZTM1YjlmZTc1ZGY1ZDY5ZDIxOGY2MmRlNTc5MzBmYWI0Zjk2MjQwN2UyNzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNmYyZDc3YjdhNTk3ODJhYTY0MTU0MDY1YmE0NThmYWU2MTEwMGEzYmMwZWMyZTg0OTc0NTk0M2Q3OWUyZmIifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L276-L360",
+          "version": "repo-lines-v1:sha256:b2e4d4d71875e71610e92483d64fb6f5e147e84953f797aa68d563a9e7a1f321:eyJzZWxlY3RlZExpbmVDb3VudCI6ODUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1MDg3NWIzYTU3OWMyZWRmYWE4NWIzMzVhNmYwNmJhZDc1MzJkNDcwNDkwMjY1NTVhYTEyZGMyNThhMDk1NGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU2OTFmYjEyMWFkNzI1NjY1NTA3ZWMyN2FjYzAxMmVmMDEzYmIyMDM1MWJiNTgyOWNhODc1MzhkMmYzZTA3MGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4Y2NlOTk2MDlkOTMxYTZhNzU0OGFhYjE5NzI0N2FhYjcwY2Y0M2MyMjQ4MGU3N2Q1MzJjNzM1ZTMyOWQ2NGQifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L475-L512",
+          "version": "repo-lines-v1:sha256:6596fe2be3254a882d3afbd86763deb80893c22478b7ce58191c41fb5c47876d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjliYmMwZTdlNjA0YWFmZWQ2N2M1NGZmOGJlZWY1NjQzNTE2YjMzODkyN2JmYjAyNDVmZWRjODM5ZTg0OGI0NDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY0YzhjNzllN2M0ZjRkYmM1NWUyNjI4NTJmMTRmOWZlMmJhZTBlYmU2ZGViMjExYjQyZDFlNDM2N2MyMjhmOTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fd8b701b03564be48d8e60dc8f2ef955",
+      "statement": "HTTPAdapter owns a urllib3 PoolManager configured by default with 10 cached pools, max size 10, and non-blocking acquisition, and caches a ProxyManager or SOCKSProxyManager per proxy; close() clears the main and proxy managers.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/adapters.py#L163-L193",
+          "version": "repo-lines-v1:sha256:30471f952fea67875b7dbd93a75d4d4e0cb716034db781a2b252a82f3ed683f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5YjU4ZjA1ODYwNGE5MmI0MzhmZGQ2MjBhMzJmNjVjMjU1NzNmZTY0YmE2NTVlY2UwZGU1MzJkOTc2ZWRlMWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljMWI4Y2FiYWFjMWJjMzJhN2QwZDdkY2U4OWZlNmRmMTk4NDJkNzg4YjUzYjJmNDg5MzMwZWEwZDg5ZWQzZmMifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L235-L271",
+          "version": "repo-lines-v1:sha256:4c567498fd6329971cf1b2526f2958ad0212c848d8a691629b505c443585c76a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNTYyOTEyN2EzOTM3ZWMwMWYxNTcwNjM4NTYyNWM3OTE2OTUzMDA2MTRhMzlhMTZjZWVlNjdiMWMwMjhjZWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4OTdhNTZmZTRjZjhjODJlYTYzNDg4ZDQ5NTFhZmZmMjA5ZTg1NDg2MTZjYzBkNWE1ZGFmNDQyNjJlNDM0N2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzNmRhZDI3MTIyYmQzYjBkOTY2ZTExNDA1NzcyZTE2ZjExNDg4Y2U3NThjMWMzMzlkMmI2M2MwNmNjMzhhMTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNmYyZDc3YjdhNTk3ODJhYTY0MTU0MDY1YmE0NThmYWU2MTEwMGEzYmMwZWMyZTg0OTc0NTk0M2Q3OWUyZmIifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L509-L520",
+          "version": "repo-lines-v1:sha256:8ca1946aacf48e213645533066437d43d22fb30a58ae21a19c0e601b64b3af06:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1MWRhYmNkMTYxMWFmNjZlYmExMDg5MGM2NjJhOTcwNzIwYzNmMDg1YjUzYzIwNGQ0NDEwMWQxY2I0NDBjMWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjNTAzZWY4NDIwNWNiMDE1MjJlMjAyM2IyYjFmYWJkZmUxODAwOGFlODMzNzI3NTEyYTUyMTNmY2Q4ZjcxNTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyZTkwYmZhYzhkMGQ2Mjk2ZjA0NDgxZTk2NjAxNzEyZWZmOTNmZjM3YmMwMTEwYWFkYTdlYzNjMDc4MDBlNDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiMTNlMDk4Nzk2OTE0ODI2MTA2MmFlNjg4M2VhZDcyOWQ4NDhmNTA5YzFjOThkZjRjNmZlMWFiYzc5NDQyMzQifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L64-L68",
+          "version": "repo-lines-v1:sha256:3019625a83bc59ea91cccc951a0fe3916af9af2a2b9e0cb4f5e1f585039fa31f:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmE5ZDM5ZjA0ZjY1NzU1MDlmYTZiZmM1MjA2NWQwMjI1NDgxNTg3ZDNhYjU2YjkxMzVkNjhjODAzYzAzNmJkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTk4NDEwZDQxMjAxOWIwNWNlZmYxODY3MmQxOGE0YWYwYmNkNjAyZTE4OTEzYTE3MTA0YmMxM2VkYjQ4MTQ5ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6582491aec914658ae3b54e78fb6278b",
+      "statement": "HTTPAdapter derives pool connection settings from the request URL, verify value, and client certificate: verify=False disables certificate verification, a string selects a CA file or directory, and client certificates may be a single file or certificate/key pair; missing TLS paths raise OSError.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/adapters.py#L276-L326",
+          "version": "repo-lines-v1:sha256:d0be1227d525cd756d5780b6607e16a13f0784e266943eba54b9ca86414f1f27:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiNzU3Zjc1MjY4ZDExYWM4MjYxOTM2Y2VlZDNjNThhODlhNWUwMmJmNjJmODM0MGMyOTE0Y2UwNWM0ZDUzNDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU2OTFmYjEyMWFkNzI1NjY1NTA3ZWMyN2FjYzAxMmVmMDEzYmIyMDM1MWJiNTgyOWNhODc1MzhkMmYzZTA3MGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyMTQzYzViNWFjZjk0ZTgxMDMzMGIzZTk1NzU1OTQxNzE5ZGY2ZmNiMTZiMGQ0ZmI1NjBmZGUyNWExZjYzZjQifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L377-L429",
+          "version": "repo-lines-v1:sha256:058f44cb2bede8c6d538229339ff3dc781cbbf0729a6af8273f583cc1a72e3cf:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwNDhkZDQ2OWQ5OTgyMWU1NGNkODc0OTE5ZjMwODhmOWVlMTkwNGE1N2UwYmRhODk5MTRlOTZiMjhiOTQ0MGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NmFhZjRmMDhhM2E4OTQyMDc4Mzk2ODBhZjMwNmJmMTA4ZTA2OTNkNWRkYzM5ZWFiMGMxMzljY2QxZmU3Y2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4ODdkNGU3MDgzZDlkZWYzODY4MGQ1ZGQxNjc5M2U3ZjBjMTdlODA5NDA5NGIyYzkwZmNiOGFmNmE3NmY0ZTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ4ZTFmM2VhMjVkNTQzMzA1ODJiOGQyNTVmYmZlOGIyZmM3ZDdlYTgwMWQzZTM2NTJhYTYxMzdiNWI1YzA0ZTIifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L71-L105",
+          "version": "repo-lines-v1:sha256:b25a29e100a3077dde352180dd82891cedd2046473cb0e5523ef2c8691cbf21d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMmVjMTRkYWIzZDhiYWUzNTY2ZTRkNmJhN2VmNGU2MDM2YTExY2EzNTk5MTRiZjFhZTRiOGRhNTVlNDdjNTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczM2ViNWE1YTc3ZjNiMGVmYzE0NTg1NTAyNGI0YzIxMTQzNGVmZGM3NmZmZDQ1YzViZjljMTZiZTFiY2U0YzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0YTAzNzAyMjQ4YTI5MzkyNmMzNjc2ODBhMjQ0M2ExMGQxNDdhOTA4MGMzYzYyYmEwNjFlYWI0MjE4NGNlMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzYjVhMjY0MjBhZmMyMGNlYjY5OGE4MzcwZmU0NTc5OTM0ZmFiZWM4ZWQzYmY4NmYxYWZkOGQ4OTNhMTYyYjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b42e32f3e8b8495f874837acea4af48a",
+      "statement": "The default adapter retry policy is no retries, represented by Retry(0, read=False); send() passes the configured Retry object to urllib3, and callers can supply an integer or urllib3 Retry policy for customized behavior.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/adapters.py#L145-L160",
+          "version": "repo-lines-v1:sha256:f6b399ce2db2ee5f3f4f2d14ccf9b68ecc9a35d3cef06b7df38dc9c8b1120057:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiN2M0NmU4OWM3MzIxNWI3YTYxNGU4M2E1NGMyNGY1NzcwMmVkNTFkYmMwYWU3MDBmMDdhMzRjOTllNzAyZDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlNTNhMjM0ZTM1Mzc0MDkyYjA3ZGExNDY1ZWFmYmVhZWMzZTFiMmQ5MjBkZDEzNGU1MTAxZTQxYWI0ODA3MTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5MWU3YWVkZDljMWExOWQwNTQ1Mjg1MDUzODgxMzcxNTNiMGM3OGQ0NWFiYmU0NzIwM2UwZWY3ZjZmYTI0YjcifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L177-L193",
+          "version": "repo-lines-v1:sha256:61c2e59fbc558f5c5fa13797f0771b2318dbd85c4eddc4f23150122f2058007f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk0ODlmMzk1YTY2MGUyZTJkZDFjYzYxZmU3YzJmNWVjOWZiZDRmMTViNzVlMDY0YTlkNjM3YWUzZjcxZjk0NTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljMWI4Y2FiYWFjMWJjMzJhN2QwZDdkY2U4OWZlNmRmMTk4NDJkNzg4YjUzYjJmNDg5MzMwZWEwZDg5ZWQzZmMifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L634-L646",
+          "version": "repo-lines-v1:sha256:3005f889598baf8efa585dfb25d3d2dc1c7d1e871379bf851793d9c961ba7068:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2YTIzNzk0NjQ3NjA3ZTU2MmRkZjAyOWIwMmNhZDVjNDA2YjE3MWU3NmEzZTU5YjFkNjA4Y2ZlNDZhYmIwMGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkYTU5NzUzMGIwMzMzZDE5MmQxZDkwZTRjMDg4MDJiOTg2YTAzMGQ0NDY4NWEwYTdiMTdlNzRjYjA2NWQwMmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkMjc3MTFkMjUxYzNlNTQyNDlhMzkzYjJiMDY5YjY2NmM4OWE1NmYzZjlkODg0M2NkNmE4NzZjMWQ5MmVjNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkOTM0YTZjZjQ1YTYzOWVmOWYwYzhjZDUzZDI3ZWFjOGY2OTZhZDhkMjZmMWI1NTdjY2Q4NDRlOTE1OGU5MjgifQ"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L2686-L2695",
+          "version": "repo-lines-v1:sha256:0132b7bd96da00c966d843dede5a8deb79e68a4ec22a59352e61cdec74312a13:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiZTcwZjU3YmU1ZGJjMTFlMGZkOTJiODU1ZjM4MDZkMjNjYzkzYzU4MDVmZWRlYzZmZDhlZWE5MGJmMTQ2ZWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyNjgzNmIzZjM1Y2YzYTk2MTU0OTAzM2U2ODJhYTVlMmFjY2NjNjcwZmI2MTZmZjk3Y2FhZTI5OWM4NDk2YjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmODdhZWZlM2I1NjRjMWEwMzk0Mzk4ZjUzMjJiMzQ3OGExMjk1YTNiZTZiODBjZjRkNGVlOTdkZjljMDgyY2EifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d4e04023b52a482daa8c1102178139db",
+      "statement": "HTTPAdapter.send() selects a TLS-aware direct or proxy connection, applies certificate verification, chooses the wire URL, converts timeout values, calls urllib3 urlopen with redirects disabled and unpreloaded content, translates transport failures, and returns a constructed Response.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/adapters.py#L377-L429",
+          "version": "repo-lines-v1:sha256:058f44cb2bede8c6d538229339ff3dc781cbbf0729a6af8273f583cc1a72e3cf:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwNDhkZDQ2OWQ5OTgyMWU1NGNkODc0OTE5ZjMwODhmOWVlMTkwNGE1N2UwYmRhODk5MTRlOTZiMjhiOTQ0MGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NmFhZjRmMDhhM2E4OTQyMDc4Mzk2ODBhZjMwNmJmMTA4ZTA2OTNkNWRkYzM5ZWFiMGMxMzljY2QxZmU3Y2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4ODdkNGU3MDgzZDlkZWYzODY4MGQ1ZGQxNjc5M2U3ZjBjMTdlODA5NDA5NGIyYzkwZmNiOGFmNmE3NmY0ZTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ4ZTFmM2VhMjVkNTQzMzA1ODJiOGQyNTVmYmZlOGIyZmM3ZDdlYTgwMWQzZTM2NTJhYTYxMzdiNWI1YzA0ZTIifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L532-L696",
+          "version": "repo-lines-v1:sha256:f46528290c8a83437b09122e7a964b6d308cdce177a10b2cd8f2b4863fb4a936:eyJzZWxlY3RlZExpbmVDb3VudCI6MTY1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxMWUyN2Y4NzVjNzJkMzY1ZDAxZjFkMzZiYTg5NTMyYzliMDNkODVlZGFlNmY3ZDIzZmRkYzFhMGI3MzcxOGQzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmMTE5NTQzZWJlNWQzMjc2MWY4MWU3NjZiYzhhZTYwNWFiNGQ0NjI0NjFkY2E5NTk3OTM5MTlhOWE2NDRkZmQ0IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_5acea0f21f034cf7b67267a70bc81b58",
+      "statement": "build_response() maps an urllib3 response into a Requests Response with status, case-insensitive headers, encoding, raw response, reason, URL, cookies, originating PreparedRequest, and adapter connection; Session consumes content only when stream is false, leaving streaming to Response.iter_content().",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/adapters.py#L328-L375",
+          "version": "repo-lines-v1:sha256:8250fc670550c52b74fc3396eba541781e267b8eccef4f1079e622de2adb7cac:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkOWJjNzczM2FmNzgxNGMyYzc3YTRhMzE3MzgyZDRmMjUxYTllNzczNWY3YzQ4ZWFlZTlhNzNkYzRlYjQwZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE0MjQ5OTc4Y2Y5ZTNlMzA5NzM4ZTE4OTVlNTYyMjZkOTM0OGIxY2ZjZTk0YjEyNTE3MmFhOGFlMDRiZDk1MDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkMzUxMjZmZTExNWU1YmI0NGUxMjYyMWQ5Y2FkZjJkN2VlY2Q4Y2U0NGVlMjY0ZWY4OTZiZDJkNGIwNjJhZWMifQ"
+        },
+        {
+          "resource": "repo://src/requests/models.py#L820-L885",
+          "version": "repo-lines-v1:sha256:dd87c9f0690bd91699ca7dae2eade188bcd387e33588825912d824cf0913bddb:eyJzZWxlY3RlZExpbmVDb3VudCI6NjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4ZGMwYjg2ODMwYThkMmUyNGZjZmY4MWI1OTI0OWU2ODVkZDQwYWIzMzQ1NDI3ZTM3ZjE1NDJhZWRmMzk4NGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzN2UxZmMxODFjMzA2MTI5NGRiOGE4ZjNhZDIwODcwMzYyMThiYjExZDRjZjE3MzczZTkyMjc3ZGZjMmQ2M2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2NDU5NzFiMTFiNjZjYmY2MDRkNThhMGY2Y2ViNDM3MGNlMDhlOTM2MWVlYjVkYjViYzc2NmFkZTUwMWE5OWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyZDU1ODcxZjUzNGUzMzg5MjBlNTMyNTliNjY5MTIyM2QyMjk1MzY3YWQwZTFhMjVmOGI1OGMxMDg2ZjBkYWQifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L650-L760",
+          "version": "repo-lines-v1:sha256:2b27077ce3235523640de7512a097ad83829f4b28a19aa77e72d69b2352a3751:eyJzZWxlY3RlZExpbmVDb3VudCI6MTExLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxNjVlOGIxNmI3MmFiYjk5YTMxMTVjMGUxYzQwOTcyOTA4ZTkzNTIwYmFkZDU2YWMwMzBiNGZjNDg2YzRlMTk2IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzMzk3MDRmNWJhOWFmM2Y3NWVkODNiMGU1NWNjZDc3ZjA4ZDM3ZTc0ZTUzYzRiZjA5NTRjMjIwMzRmMjFmNThmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxYTMxYzFjMDE5NmUwZTc5MmNhY2IyZDllZjI3MTUyMzYxMGNkNjIzMmQxMzIyYjliYzJlMDQ5NjJmMDkwZjZkIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_8784b3b7e1164da2a4c109244ec3cc2f",
+      "statement": "Session.close() closes every mounted adapter, and Session.send() rejects an unprepared Request, runs response hooks, persists cookies, and handles redirects outside the adapter.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L201-L290",
+          "version": "repo-lines-v1:sha256:25cfbe41f4ac337688e82ab2180b685a4c67548f72d0811ea97e292dcbdbca56:eyJzZWxlY3RlZExpbmVDb3VudCI6OTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4YTcyMDZiZjE4M2JmODZkMjVkMDBmYjIxODllZWM1ZDJiNzZkZjdhMWUyNmNkZmFiMzU3M2EwODNlMGYyZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2MTcwYjEwZDA0MGRmNzgxOTNkNWEzM2MxYzliYzJhZjQ4ZGJhNmZiMzRiMTQ2MzRiNzkzODBjMTUyMjAwNWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmZDkxYzliM2FhNDM3NjI4ZDJjYjMzMjViMDYzYmZjNjJiYmIyODg4NmZlODBmNjE3MzM1ZWFmZWViYTQ0YjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmZGQzMDNkNWYxNDRiZWVkY2ZlNWNiNzVmZjJhOWMwZTdmOTM0YjdlZDYxYzYwNGQyN2UyMjA3NTVjN2ZhODIifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L650-L775",
+          "version": "repo-lines-v1:sha256:f74d2f0a646225326ea8c213c50e4c822a0ef0069978a40f373e024ee7bfcbba:eyJzZWxlY3RlZExpbmVDb3VudCI6MTI2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI1NDhmNGQ5NzMwNjdiYjRmODNmMDNkNjY3ZjFhYmU4YzE3OTdkOTM1MDM2OWU1NmVjYTkyNTY3ODZlZGZkMDI0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzMzk3MDRmNWJhOWFmM2Y3NWVkODNiMGU1NWNjZDc3ZjA4ZDM3ZTc0ZTUzYzRiZjA5NTRjMjIwMzRmMjFmNThmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxY2UxYTEyMzI1YTgwMWYwMzkwNzJlNTJiY2YxOGNiZGQ2MWEwYTFlNGEwMzkyM2FkZGNlMjM0NTU0NTkxMjJjIn0"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L794-L805",
+          "version": "repo-lines-v1:sha256:090b3035f3488ff2c69008917e29665ee05523645004d523282ed9416721e0d0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2YThhYzA4NWFiNTQ3OTc4NjI1NGFhYWMyMmQyYTJmZTRjZDUxZjExN2M5MzMzMTFiMTQzNjkwYzRlNjg4MzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmN2U2NmYwMzA3ZWNmMTBmYzdhMTRkYTgyZDFhZjNlNzk2ZWRmZWFlMzEyZWRlODcxMjQ3YzZhMWQzYzljMjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzYjY3YTNhY2M5ZmRlOGJmN2M0ZWI0ZjNjNDkyYzEzYWI5ODRmOTIxOGU1Y2VjMzRkOTdmOGQxZThkNmFjNWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3YzQzYjIxOWE1NGRiYmYyOWRmNDM3Y2Y3YmM4M2I4NzBkMmQzOTQzYzg3NWZkZDhmNmZkYzQxYWFkMDQwYTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bf86543e7b5846e49e918a186167493e",
+      "statement": "The default CA bundle is supplied by certifi through requests.certs.where(), while compatibility code selects urllib3 version behavior and an available character-detection library.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/certs.py#L5-L17",
+          "version": "repo-lines-v1:sha256:c923684572f33d32db1c9b97a7128893994fbd78bb26090cba4fb88a326e1699:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1NGZhYTYyYTM1Y2FhNDZlMGMxMzg1YjYzMGQ5MmI0ZDA5NDQ4YjM0YmYzZTFhYWQwYmEwNDljYTljYTQ5MTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3OGJjZDMyYmNkOThjODBkYTgxODFiZWMyMjFmNGM1MDdkZTFhZmNhMjUwMTQ0MTgzNmQ3ZjMyYjdiZjUwMDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyMTUzZmYyY2I2NDYwNjBlNjk3NzU1Y2FkODljN2VhMmNkNzBiM2YzYzg2MGUyZmQwZjRiZGJlMzliYjU3ODAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/requests/compat.py#L9-L38",
+          "version": "repo-lines-v1:sha256:649b13570ba457ca427940b754b65cb4090a387ecf7ac382a92682a5ef657cf0:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlZWM1MGM5NjU0NDFlMGUxNWQ3ZjI3ZDc5M2QxZTg0NjhjY2M5MzczMWI5OGJiNDFhOWEwYzY2MDUxMDhjNWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMyODliZmViNWI0OTgxNzJiNWE2MWVlNmNhMDA1NjM1YWQxNzkyY2JkNzViNTVhZDRiY2I3Y2E1M2MwYTNlYWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyZjI1Njg5ZTUwZDlhMTlmNzg4YTY4ODgwMzJjY2Y3NTc5NDQ2ZWY1ZGI5ZGM1MjU2N2QyMTA2MGJlNTFmMzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_983b83a23e9c4a13842151c7f38e6b6e",
+      "statement": "Focused tests define adapter routing and lifecycle contracts: mounted adapters are ordered by specificity with case-insensitive prefix matching, HTTPAdapter retry policies can trigger RetryError for configured status codes, closed pools surface a connection error, and request_url trims leading path separators.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_adapters.py#L1-L8",
+          "version": "repo-lines-v1:sha256:28f88de1601bcde6a9f178b98452d6b90c55f5d1a6c9a2c15622cd760fbd4c91:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzEwMGEwNWE3ZGQxN2ZiOTEzMWVjYzRkZTRmMzdlMGMzYzY0MWI4NmYxZWMwMWZjNTlhOWY3MjZmMTJlMDhjMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODUxYjBkYmZhOTFmYTcwY2ZkMzIxMDhmYjEwZWNiZWE2MTkxOGRkNjBkMjg1ODIzMzQ2NGQyMzNmNmRhOTI0ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L1604-L1720",
+          "version": "repo-lines-v1:sha256:9082d93f0711a154ea30234e585a736c7b82659c0fea38ff27eea7732eb7066a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4M2U3ODNhMmQzZTAwM2U4NmZkOTkxOTBiZTVkNTg4ZjQ3NzBiZWVjMGMwNzQ2ZTM2NmU4MGE1Y2JhMDkxYjNjIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiZmU0MjM0MTc1ODBmYjM5NmQ2MGQwZmJkODFlNzliZDBhMWFjNTQ4MTNkODEwZGMzZTg4ZmQyYjQ3YWMzZWQxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiMGI3NGZjNTkxNGMwMTAxNzZlOGI3Nzk3MDVmODg4MjZjNzZlYzBjNDIyYjUzOWZiZTI4OTRiZTc5NTJjZTBiIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmYTdmMzY4MjQ1MWJmZWY3ZTY4MTQyNDQ2MGMzYzBlZGQyYjQ1NzgxNTc1OTIyYWQxMmQzNTVlMTA4ODFlNzIzIn0"
+        },
+        {
+          "resource": "repo://tests/test_requests.py#L2686-L2703",
+          "version": "repo-lines-v1:sha256:fceb803806fb772f0367946f0d868fb2464ada93cd3823c18b00f69fcb11611a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiZTcwZjU3YmU1ZGJjMTFlMGZkOTJiODU1ZjM4MDZkMjNjYzkzYzU4MDVmZWRlYzZmZDhlZWE5MGJmMTQ2ZWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyZmU3ODUzZDZmYmJkNjQwYmUwYTYyM2YzYzk5MDRiNWIxMGI5ZTAyYTM3ZmYyZTkwZjcyYjViOTY2N2IzNzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyNjgzNmIzZjM1Y2YzYTk2MTU0OTAzM2U2ODJhYTVlMmFjY2NjNjcwZmI2MTZmZjk3Y2FhZTI5OWM4NDk2YjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY0ZGI5YWJkMGYzNGFjZDc3NWIwN2VkZDk1MWYzYmZlODg1ODIyYmM5OTYyZDE3ZmJkZDFkYjQ3OTg4NGYwOWYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T14:27:38.275Z"
+  }
+}

@@ -6,7 +6,7 @@ This benchmark has 25 items: 20 answerable questions and 5 intentionally unanswe
 
 - **Flask checkout:** `artifacts/checkouts/flask-3.1.2`, commit `2c1b30d0503cfb064f1cb252e6614a06915a362a`.
 - **Requests checkout:** `artifacts/checkouts/requests-v2.32.5`, commit `b25c87d7cb8d6a18a37fa12442b5f883f9e41741`.
-- **Flask Web Development, 2nd ed.** Miguel Grinberg: `artifacts/books/Flask Web Development Developing Web Applications With Python, 2nd Edition (Miguel Grinberg) (z-library.sk, 1lib.sk, z-lib.sk).pdf`.
+- **Flask Web Development, 2nd ed.** Miguel Grinberg: `artifacts/books/grinberg-flask-web-development-2e.pdf` (not redistributed; see `configs/pdfs/flask.yaml`).
 - **Project paper:** `artifacts/paper/asse-paper.pdf`.
 - **RFC 9110:** `artifacts/pdfs/rfc9110.pdf`.
 - **RFC 9112:** `artifacts/pdfs/rfc9112.pdf`.

@@ -75,6 +75,10 @@ Claim correctness is the share of each question's required claims the answer sta
 
 The protocol fixed the paired differences and the better/tied/worse counts as the analysis; the tests were added afterwards. Only B − A per repository was pre-specified as primary; the C comparisons are secondary (Holm-adjusted Wilcoxon p: C − A 0.57 in both repositories, C − B 0.007 and 0.005). The sign-flip permutation test agrees with Wilcoxon except for Requests B − A, where it gives p = 0.028. Methods, all metrics and the interpretation of effect sizes are in [`2026-11-23-statistical-tests.md`](2026-11-23-statistical-tests.md).
 
+The same comparison as counts of questions (better / tied / worse), with exact sign tests:
+
+![Paired outcomes per comparison](figures/fig_paired_outcomes.png)
+
 ### Retrieval, grounding and cost (primary questions)
 
 | Metric | Flask A | Flask B | Flask C | Requests A | Requests B | Requests C |
@@ -87,6 +91,14 @@ The protocol fixed the paired differences and the better/tied/worse counts as th
 | Mean latency per question | 10.8 s | 9.9 s | 10.7 s | 14.4 s | 12.8 s | 13.3 s |
 
 - **Requests A shows two citation-support values.** It is 0.79 against B and 0.81 against C, because B's answer to `requests-pub-029` declined entirely (3 "not established" claims, nothing cited). That question therefore drops out of the A/B citation pairing.
+Recall at each stage and the resulting claim correctness, and tokens against correctness (dashed lines: equal tokens per unit of correctness):
+
+![Stage funnel](figures/fig_stage_funnel.png)
+
+![Tokens vs correctness](figures/fig_cost_vs_correctness.png)
+
+Figures: `python scripts/result_figures.py` (from the published reports and `stats/paired_stats.csv`).
+
 ### Tokens and latency
 
 All token counts are OpenAI's reported usage for each call; none of the 637 recorded stage counts had to be estimated. Latency is wall-clock time per question, from a single run of each condition, so it includes API variance. The figures below cover all questions (Flask 30, Requests 20). The primary-question figures are in the table above.
@@ -244,7 +256,7 @@ Four DeepEval rows first failed because the mini model returned invalid JSON. Th
 - **Query a lexical wiki search with identifiers, not whole questions.** Long natural-language questions dilute lexical search. Extracting symbol and file names first is a cheap fix to try, though it was not tested here.
 - **Once you have more candidates, look at the reranker and context budget.** Combining routes raised candidate recall far more than correctness. Gains are more likely from better ranking, larger budgets or deduplication than from adding more sources.
 - **A wiki route is cheaper per question, but not per correct answer.** Here B used 12–14% fewer tokens and ran about 10% faster than vector search, because it hands the reranker fewer candidates. It still needed 23–45% more tokens per unit of correctness.
-- **Budget about 10–20% more tokens for a combined route, with no extra latency.** The two routes run in parallel, and the extra cost is almost all reranking a larger pool. Wiki generation is a one-time cost of about 15 minutes per repository and must be redone when the code changes.
+- **Budget about 10–25% more tokens for a combined route, with no extra latency.** The two routes run in parallel, and the extra cost is almost all reranking a larger pool. Wiki generation is a one-time cost of about 15 minutes per repository and must be redone when the code changes.
 - **To cut cost, shrink the reranker's input.** Reranking is about half to two thirds of the tokens per question (49–64%), more than generation. The pool size sets its cost.
 - **Pinned, cited answers are auditable.** Citation support stayed around 0.8–0.9 in every configuration. Requiring a citation for every claim, and declines stated as "not established", made failures visible instead of silent.
 - **Score with a fixed, different judge, and check it.** Changing only the judge model moved the condition gap as much as the effect being measured. Pin a dated judge snapshot, keep it different from the generator, and have people check a sample of its verdicts.
@@ -259,11 +271,4 @@ Four DeepEval rows first failed because the mini model returned invalid JSON. Th
 
 ## Reproducing
 
-```sh
-dwb experiment run configs/manifests/<repo>-A.yaml --web-only           # record pass
-dwb experiment run configs/manifests/<repo>-{A,B,C}.yaml --web-mode replay
-dwb experiment evaluate runs/<repo>-A-test-001 runs/<repo>-B-test-001 --out reports/<repo>-test-AB --deepeval
-# likewise A/C and B/C
-```
-
-Judge verdicts and DeepEval rows are cached (`artifacts/judge_cache.jsonl`, `artifacts/deepeval_cache.jsonl`), so regenerating the reports from the saved traces costs nothing.
+[`../reproducing.md`](../reproducing.md) explains what is published and how to recompute the statistics and figures from the published reports (no API keys), rerun the three conditions, or regenerate the wikis.

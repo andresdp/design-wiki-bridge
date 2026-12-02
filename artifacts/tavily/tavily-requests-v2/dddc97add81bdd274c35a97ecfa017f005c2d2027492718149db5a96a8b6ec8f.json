@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_dddc97add81b_2026-11-22",
+  "captured_at": "2026-11-22T21:49:28.607062+00:00",
+  "key": "dddc97add81bdd274c35a97ecfa017f005c2d2027492718149db5a96a8b6ec8f",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "How do Requests Sessions compare cookie persistence and connection pooling when reusing state across later requests?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "How do Requests Sessions compare cookie persistence and connection pooling when reusing state across later requests?",
+    "request_id": "b7c8f7a9-caa6-484c-9070-cec5cd913c7c",
+    "response_time": 1.91,
+    "results": [
+      {
+        "content": "## Common Challenges and Misconceptions\n\nDespite its simplicity, users encounter hurdles that can lead to improper session termination. Addressing these issues is vital for maintaining a secure environment.\n\n### Persistent Login States\n\nSome users report difficulty logging out, particularly when browser settings are configured to \"Continue where you left off\" or when saved credentials in the browser override the logout action. Solutions include: [...] - Clearing cached data and cookies associated with Google domains.\n- Disabling the \"Auto Sign-in\" feature in browser settings.\n- Using incognito or private browsing modes for sensitive sessions, which automatically clear cookies upon closure.\n\n### Managing Multiple Accounts\n\nIndividuals who handle both personal and professional Gmail accounts face the challenge of switching between identities. Gmail offers a built-in solution: [...] - Session Hijacking Prevention: Although rare on modern platforms, lingering sessions could theoretically be exploited in unsecured network environments.",
+        "id": "dd0f28-00",
+        "raw_content": null,
+        "score": 0.034880888,
+        "title": "Log Out In Gmail: The Essential Guide to Securing Your Account and Managing Multiple Sessions - Associated Clinic of Psychology",
+        "url": "https://ftp.acp-mn.com/log-out-in-gmail-the-essential-guide-to-securing-your-account-and-managing-multiple-sessions"
+      },
+      {
+        "content": "both. The raw token MUST NOT appear in the record. 4. Sessions 4.1. Establishment A Personal Agent opens a Poppy Session over AGTP with ESTABLISH /session [AGTP-SESSION] and a poppy body extension: { \"model\": \"persistent\", \"scopes\": [\"poppy:conversations:\", \"poppy:operations:approve\"], \"resume_window\": 3600, \"initiator_nonce\": \"<base64url>\", \"poppy\": { \"version\": \"1.0\", \"sid\": \"<Poppy Session ID>\", \"user_id\": \"<pairwise User ID>\", \"instance_id\": \"<optional Poppy instance ID>\", \"extensions\": [...] | | per request | | +--------------------+-------------------+--------------------+ | Which Session | sid claim | Session-ID, bound | | | | in a signed | | | | session token | +--------------------+-------------------+--------------------+ | Which User | sub claim, | poppy.user_id in | | | pairwise | the session token, | Hood Expires 26 May 2027 [Page 14] Internet-Draft Poppy over AGTP November 2026 | | | pairwise | +--------------------+-------------------+--------------------+ | What the [...] The MCP scopes of that document and the Company's OAuth scopes both apply. A Company API of type openapi stays on HTTPS under Poppy 1.0. A Company MAY expose the same operations as AGTP endpoints and list them in its Capability Document; that is outside this mapping. 6.3. Website Browser join exists to give a browser the Company's own session cookie. It is an HTTPS exchange by nature and is unchanged, including the Poppy-Session header on the authorize step. A Personal Agent that holds a",
+        "id": "32cc89-01",
+        "raw_content": null,
+        "score": 0.013795364,
+        "title": "draft-hood-agentproto-poppy-over-agtp-00 - Personal Agent Protocol (Poppy) over the Agent Transfer Protocol",
+        "url": "https://datatracker.ietf.org/doc/draft-hood-agentproto-poppy-over-agtp"
+      },
+      {
+        "content": "This page provides comprehensive information about how we use cookies on our website to enhance your browsing experience, improve website performance, and deliver personalized content. Cookies are small text files that are stored on your device when you visit our site. They help us understand how visitors interact with our website, allowing us to offer a smoother and more efficient user experience. In the table below, you will find detailed information about each type of cookie we use, their [...] we use, their purpose, and how long they remain on your device. We are committed to respecting your privacy and providing transparency about the data we collect through cookies. For more information on how we handle your personal data, please see our Privacy Policy. [...] Recent News\n\nMiami County, Ohio  \n201 W Main Street  \nTroy, OH 45373\n\n(937) 440-5900\n\nGoogle Translate",
+        "id": "789522-02",
+        "raw_content": null,
+        "score": 0.0058653383,
+        "title": "Cookie Policy | Miami County Ohio",
+        "url": "https://www.miamicountyohio.gov/cookie-policy"
+      },
+      {
+        "content": "- Deadline for submission is November 22, 2026, at 23:59 (Central European Time).\n- Abstracts must be submitted electronically via the link, which will be available from October 1st. You may save the submission and return to complete it at a later time. However, the abstract must be formally submitted before the submission deadline. Once submitted, no further changes can be made. Contact abstract@ifpa-pso.com if you need assistance with your submission. [...] The portal for submitting abstracts is open between the 1st of October and the 22nd of November 2026, 23:59 CET.  \nBy submitting an abstract, the authors guarantee that the abstract describes unpublished results and that human and experimental studies have been undertaken with the appropriate ethics approval and official permission from the proper authorities.\n\n#### Abstract Categories: [...] # Abstracts\n\nShare your findings at the IFPA Conference 2027, the only global multidisciplinary scientific congress dedicated to frontline research in psoriatic disease (psoriasis, psoriatic arthritis, and related fields), bringing together experts from dermatology, rheumatology and beyond.\n\n### Abstract Submission Period\n\nOpening: October 1, 2026, 10:00 CESTClosing: November 22, 2026, 23:59 CET\n\n# Abstracts submission guidelines",
+        "id": "f0a2c0-03",
+        "raw_content": null,
+        "score": 0.003429604,
+        "title": "IFPA | Abstracts",
+        "url": "https://www.ifpa-pso.com/ifpa-conference-2027/abstracts"
+      },
+      {
+        "content": "Protected: Hospitality Listens Registration Request This content is password-protected. To view it, please enter the password below. Password:",
+        "id": "dff949-04",
+        "raw_content": null,
+        "score": 0.0024154834,
+        "title": "Hospitality Listens Registration Request | Hospitality Listens",
+        "url": "http://go.osu.edu/hlregistration"
+      }
+    ]
+  }
+}

@@ -67,7 +67,7 @@ KTD4 claims-first path: **feasible, but the section link has to be revised** (se
 
 ## 5. Remaining steps (user runs OpenWiki; then fixtures are captured)
 
-1. Install the pinned version (needs your approval per CLAUDE.md): `npm install -g openwiki@0.9.0`, or a local `package.json` pin.
+1. Install the pinned version: `npm install -g openwiki@0.9.0`, or a local `package.json` pin.
 2. For each repo, from its checkout (`artifacts/checkouts/flask-3.1.2`, `artifacts/checkouts/requests-v2.32.5`):
    ```sh
    OPENWIKI_TELEMETRY_DISABLED=1 OPENWIKI_PROVIDER=openai OPENWIKI_MODEL_ID=<pinned model> \

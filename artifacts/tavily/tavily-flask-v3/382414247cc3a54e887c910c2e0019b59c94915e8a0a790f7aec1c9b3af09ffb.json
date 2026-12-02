@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_382414247cc3_2026-11-23",
+  "captured_at": "2026-11-23T11:45:33.679922+00:00",
+  "key": "382414247cc3a54e887c910c2e0019b59c94915e8a0a790f7aec1c9b3af09ffb",
+  "request": {
+    "exclude_domains": [
+      "flask.palletsprojects.com",
+      "github.com",
+      "pypi.org",
+      "werkzeug.palletsprojects.com"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "With Flask 3.1.2's default configuration, which of the `HttpOnly`, `Secure` and `SameSite` attributes does the session cookie carry, and how will a browser treat a cookie with that combination?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "With Flask 3.1.2's default configuration, which of the `HttpOnly`, `Secure` and `SameSite` attributes does the session cookie carry, and how will a browser treat a cookie with that combination?",
+    "request_id": "b03e0725-7927-45ef-8a74-5c490e3d2790",
+    "response_time": 2.6,
+    "results": [
+      {
+        "content": "Secure tells the browser to send the cookie only over HTTPS, blocking network interception. HttpOnly hides the cookie from JavaScript (document.cookie), blocking theft through cross-site scripting (XSS). SameSite controls whether the cookie is attached to cross-site requests, blocking cross-site request forgery (CSRF). For a session cookie you normally want all three: Secure; HttpOnly; SameSite=Lax.\n\nIs SameSite=Lax the default if I do not set the attribute? [...] The two magic name prefixes let the browser enforce your intent, so a misconfiguration elsewhere in the stack fails closed instead of silently downgrading:\n\n| Prefix | Browser refuses the cookie unless\u2026 |\n --- |\n| `__Secure-` | It carries `Secure` and was set from an HTTPS page |\n| `__Host-` | It carries `Secure`, was set from HTTPS, has `Path=/`, and has no `Domain` attribute | [...] | SameSite=None | Sent on all cross-site requests; requires `Secure` or the browser drops it | None (permissive) \u2014 only for legitimate third-party contexts | `Set-Cookie: id=abc; SameSite=None; Secure` |",
+        "id": "396d2c-00",
+        "raw_content": null,
+        "score": 0.61855006,
+        "title": "What Do the Secure, HttpOnly, and SameSite Cookie Attributes Do?",
+        "url": "https://inventivehq.com/blog/what-do-secure-httponly-samesite-cookie-attributes-do"
+      },
+      {
+        "content": "- `Secure` \u2014 sent only over HTTPS. Mandatory on any cookie that carries identity. Required for `SameSite=None`.\n- `HttpOnly` \u2014 not exposed to `document.cookie`. Use on every session cookie. Skip it on cookies your JavaScript genuinely needs to read (preferences, A/B test bucket).\n- `SameSite=Lax` \u2014 sent on top-level navigations to your site but not on cross-site iframes, images, or `fetch`. Sensible default for session cookies. [...] - No `Secure`. A single HTTP request leaks the cookie.\n- No `HttpOnly` on session cookies. Any XSS becomes an account takeover.\n- `SameSite=None` without `Secure`. Modern browsers reject the cookie outright.\n- Putting `__Host-` on a cookie with `Domain` set. Browser ignores it.\n- Sharing one cookie across many subdomains by default. Set `Domain` only when you actually need it. [...] ### Cookie prefixes\n\nTwo browser-enforced prefixes raise the bar further:\n\n- `__Secure-` \u2014 the cookie name must start with `__Secure-`, and the browser only accepts the cookie if it has the `Secure` attribute.\n- `__Host-` \u2014 name starts with `__Host-`, the cookie must be `Secure`, must have `Path=/`, and must not have a `Domain` attribute. Pins the cookie to the exact host.\n\nUse `__Host-` for session cookies whenever you can. It blocks subdomain takeover from rewriting the session cookie.",
+        "id": "c32d5d-01",
+        "raw_content": null,
+        "score": 0.5810654,
+        "title": "Cookie attributes \u2014 Secure, HttpOnly, SameSite \u00b7 Website Spec",
+        "url": "https://specification.website/spec/security/cookie-attributes"
+      },
+      {
+        "content": "No `Secure`. A single HTTP request leaks the cookie.\n No `HttpOnly` on session cookies. Any XSS becomes an account takeover.\n `SameSite=None` without `Secure`. Modern browsers reject the cookie outright.\n Putting `__Host-` on a cookie with `Domain` set. Browser ignores it.\n Sharing one cookie across many subdomains by default. Set `Domain` only when you actually need it. [...] `Secure` - sent only over HTTPS. Mandatory on any cookie that carries identity. Required for `SameSite=None`.\n `HttpOnly` - not exposed to `document.cookie`. Use on every session cookie. Skip it on cookies your JavaScript genuinely needs to read (preferences, A/B test bucket).\n `SameSite=Lax` - sent on top-level navigations to your site but not on cross-site iframes, images, or `fetch`. Sensible default for session cookies. [...] ### Cookie prefixes\n\nTwo browser-enforced prefixes raise the bar further:\n\n `__Secure-` - the cookie name must start with `__Secure-`, and the browser only accepts the cookie if it has the `Secure` attribute.\n `__Host-` - name starts with `__Host-`, the cookie must be `Secure`, must have `Path=/`, and must not have a `Domain` attribute. Pins the cookie to the exact host.\n\nUse `__Host-` for session cookies whenever you can. It blocks subdomain takeover from rewriting the session cookie.",
+        "id": "0d90fe-02",
+        "raw_content": null,
+        "score": 0.57397693,
+        "title": "Cookie attributes - Secure, HttpOnly, SameSite \u00b7 WSS",
+        "url": "https://webspecification.com/spec/security/cookie-attributes"
+      },
+      {
+        "content": "### Secure\n\nThe cookie is sent only over HTTPS. Over an HTTP connection, the browser does not send the cookie\u2014this protects it from interception on unsecured networks.\n\nRecommendation: always use Secure in production.\n\n### HttpOnly\n\nThe cookie is inaccessible to JavaScript. This protects against session theft through XSS: a script cannot read document.cookie.\n\nRecommendation: use HttpOnly for session and authentication cookies.\n\n### SameSite [...] ### SameSite\n\nDetermines when a cookie is sent with cross-site requests.\n\n| Value | Description |\n---|\n| Strict | Only with requests from the same site |\n| Lax | Yes when following a link (top-level navigation); no for an iframe/XHR from another site |\n| None | Also with cross-site requests (requires Secure) |\n\nIn modern browsers, cookies without an explicit attribute default to SameSite=Lax.\n\n### Path and Domain",
+        "id": "cc6e8a-03",
+        "raw_content": null,
+        "score": 0.50213814,
+        "title": "Cookie security: Secure, HttpOnly, and SameSite attributes",
+        "url": "https://rechecker.ru/en/blog/cookie-security-guide"
+      },
+      {
+        "content": "| Situation | Value | Why |\n---\n| Session cookie for a normal web application | Lax | Users stay logged in when following a link from email or another site; cross-site POST does not carry the cookie |\n| Banking, admin consoles, high-value actions | Strict (optionally with a separate Lax \"logged-in\" indicator cookie) | No cross-site request ever carries the authority cookie; the indicator cookie gives a smooth landing page | [...] - Use the \\_\\_Host- prefix for session cookies unless the cookie genuinely must be shared across subdomains; it forces Secure, Path=/ and no Domain, and the browser enforces it.\n- Set SameSite explicitly on every cookie, because the browser default is not uniform and Lax-by-default has a two-minute POST exception; treat SameSite as CSRF defence in depth, not a replacement for tokens. [...] | `SameSite=Strict` | Sent only on same-site requests | Strongest CSRF mitigation; breaks login state when users arrive from links on other sites |\n| `SameSite=Lax` | Same-site requests plus cross-site top-level navigations with safe methods (GET); not sent on cross-site POST, iframes, images or fetch | Good default for session cookies on most sites |",
+        "id": "297502-04",
+        "raw_content": null,
+        "score": 0.47953415,
+        "title": "Cookie Security: Secure, HttpOnly, SameSite, __Host-",
+        "url": "https://nhimg.org/cookie-security-attributes-guide"
+      }
+    ]
+  }
+}

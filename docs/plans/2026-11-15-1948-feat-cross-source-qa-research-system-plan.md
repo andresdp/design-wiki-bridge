@@ -2,7 +2,7 @@
 title: Cross-Source QA Research System - Plan
 type: feat
 date: 2026-11-15
-origin: docs/journal-extension-plan.md
+origin: docs/study-design.md
 artifact_contract: ce-unified-plan/v1
 artifact_readiness: implementation-ready
 product_contract_source: legacy-requirements
@@ -13,9 +13,9 @@ execution: code
 
 ## Goal Capsule
 
-**Objective.** Build the research code for the journal extension of the 55JAIIO paper (Electronic Journal of SADIO): one LangGraph query graph with two interchangeable repository-retrieval branches (vector baseline, OpenWiki-guided), shared downstream stages, a manifest-driven batch runner, and a separate offline evaluation command.
+**Objective.** Build the research code for the extended study of the conference version: one LangGraph query graph with two interchangeable repository-retrieval branches (vector baseline, OpenWiki-guided), shared downstream stages, a manifest-driven batch runner, and a separate offline evaluation command.
 
-**Authority hierarchy.** `docs/journal-extension-plan.md` owns the study design (RQs, conditions, benchmark protocol, analysis). This plan owns the implementation decisions (KTDs below). `CLAUDE.md` owns environment and workflow rules. Where this plan and the journal plan disagree on a mechanism, this plan wins and U13 updates the journal plan's wording.
+**Authority hierarchy.** `docs/study-design.md` owns the study design (RQs, conditions, benchmark protocol, analysis). This plan owns the implementation decisions (KTDs below). `CLAUDE.md` owns environment and workflow rules. Where this plan and the study design disagree on a mechanism, this plan wins and U13 updates the study design's wording.
 
 **Stop conditions.**
 - Stop after U1 if the OpenWiki spike shows `.claims` evidence missing or not in `repo://path#Lx-Ly` form. Revise KTD4 and U8 with the user before building U7–U8.
@@ -32,11 +32,11 @@ execution: code
 
 ### Summary
 
-Implement the system described in `docs/journal-extension-plan.md` §Implementation and §LangGraph design. Settle its open mechanisms: LLM listwise reranking, OpenWiki over MCP, claims-based span resolution, item-declared Web use, Chroma plus OpenAI embeddings, and structured-claim answers. Deliver tooling for benchmark records and offline scoring. Do not deliver the curated benchmark content itself.
+Implement the system described in `docs/study-design.md` §Implementation and §LangGraph design. Settle its open mechanisms: LLM listwise reranking, OpenWiki over MCP, claims-based span resolution, item-declared Web use, Chroma plus OpenAI embeddings, and structured-claim answers. Deliver tooling for benchmark records and offline scoring. Do not deliver the curated benchmark content itself.
 
 ### Problem Frame
 
-The journal plan is a study design. It fixes conditions, controls, and evaluation, but leaves the reranker, the OpenWiki interface, span resolution, the Web trigger, the baseline stack, and the citation format open. The schedule allows three weeks (Nov 15 – Dec 5, 2026). The test set must be frozen by Nov 28. The code must be correct the first time it runs paired conditions, and every run must be replayable from saved artifacts.
+The study design document is a study design. It fixes conditions, controls, and evaluation, but leaves the reranker, the OpenWiki interface, span resolution, the Web trigger, the baseline stack, and the citation format open. The schedule allows three weeks (Nov 15 – Dec 5, 2026). The test set must be frozen by Nov 28. The code must be correct the first time it runs paired conditions, and every run must be replayable from saved artifacts.
 
 ### Requirements
 
@@ -73,7 +73,7 @@ The journal plan is a study design. It fixes conditions, controls, and evaluatio
 
 ### Scope Boundaries
 
-- Paper writing, figures, and the conference-to-journal change table are out of scope.
+- Paper writing, figures, and the change table against the conference version are out of scope.
 - The 27-question conference migration replay is out of scope (optional in the origin plan).
 - Jev and pytest as a third repository are out of scope. The pytest reserve only needs `configs/repos.yaml` to accept another entry.
 - Live-Tavily latency measurement is a flag on the runner, not a separate study.
@@ -241,7 +241,7 @@ Cut order if behind schedule, applied before touching any unit that the paired r
 1. The Jaccard sensitivity variant (KTD15).
 2. Live Tavily mode (KTD8). Record and replay stay.
 3. Judge-result caching and DeepEval diagnostics (U12).
-4. The README rewrite (U13). The CLAUDE.md commands and the journal-plan wording fixes stay.
+4. The README rewrite (U13). The CLAUDE.md commands and the study-design wording fixes stay.
 
 ---
 
@@ -261,7 +261,7 @@ Cut order if behind schedule, applied before touching any unit that the paired r
 | U10 | Context assembly, generation, validation | `src/dwb/budget.py`, `src/dwb/generate.py` | U2 |
 | U11 | Query graph and batch runner | `src/dwb/graph.py`, `src/dwb/runner.py`, `src/dwb/cli.py` | U3–U6, U9, U10 (U8 for condition B) |
 | U12 | Offline evaluation command | `src/dwb/eval/` | U4, U11 |
-| U13 | Documentation alignment | `CLAUDE.md`, `README.md`, `docs/journal-extension-plan.md` | U11 |
+| U13 | Documentation alignment | `CLAUDE.md`, `README.md`, `docs/study-design.md` | U11 |
 
 ### U1. Spike: pin revisions, verify items, inspect OpenWiki
 
@@ -631,7 +631,7 @@ Cut order if behind schedule, applied before touching any unit that the paired r
 **Files:**
 - `CLAUDE.md` (build, test, and run commands; reranker and MCP no longer undecided)
 - `README.md` (setup, commands, layout)
-- `docs/journal-extension-plan.md` (replace "cross-encoder reranker" with the LLM listwise reranker; state the item-declared Web policy and the Langflow-style baseline wording)
+- `docs/study-design.md` (replace "cross-encoder reranker" with the LLM listwise reranker; state the item-declared Web policy and the Langflow-style baseline wording)
 
 **Approach:** Edit only the mechanism wording. The study design text stays unchanged.
 
@@ -678,7 +678,7 @@ Cut order if behind schedule, applied before touching any unit that the paired r
 
 ## Sources
 
-- `docs/journal-extension-plan.md` — study design and origin of the R-IDs.
+- `docs/study-design.md` — study design and origin of the R-IDs.
 - OpenWiki README (github.com/langchain-ai/openwiki): Node CLI, stdio MCP tools `openwiki_search` and `openwiki_read`, model-free local search, Claims evidence as `repo://path#Lx-Ly`, provider pinning through `OPENWIKI_PROVIDER` and `OPENWIKI_MODEL_ID`, telemetry opt-out.
 - `langchain_classic.retrievers.document_compressors.LLMListwiseRerank` (langchain-classic 1.0.7): positional integer IDs in one structured-output call; returns the input `Document` objects reordered.
 - SWE-QA benchmark: huggingface.co/datasets/swe-qa/SWE-QA-Benchmark.

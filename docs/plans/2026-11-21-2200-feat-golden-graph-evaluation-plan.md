@@ -15,7 +15,7 @@ execution: code
 
 **User correction.** Expected source types are evaluation annotations. They must not switch graph branches on or off. In particular, a PDF-only Golden still runs through the repository branch in both conditions. The evaluator checks whether the final answer is supported by the expected PDF evidence and reports any code evidence returned or cited. The code branch may return little or no relevant content; it remains active.
 
-**Authority.** `docs/journal-extension-plan.md` owns the research comparison. The existing research-system plan owns the graph and run contracts. This plan adds a separate Golden-backed evaluation path and does not weaken the public/custom benchmark curation contract or change the frozen question set.
+**Authority.** `docs/study-design.md` owns the research comparison. The existing research-system plan owns the graph and run contracts. This plan adds a separate Golden-backed evaluation path and does not weaken the public/custom benchmark curation contract or change the frozen question set.
 
 ## Problem Frame
 

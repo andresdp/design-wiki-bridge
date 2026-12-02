@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:cd75824d0edd7f659f4faaea2c15e63bce70dd0682454ee2cbb4581028c46d69",
+  "claims": [
+    {
+      "id": "claim_7bdca004f865434489cc4a1a45cd6e8f",
+      "statement": "The installed `flask` console script invokes `flask.cli:main`, while `python -m flask` invokes the same CLI entrypoint through `src/flask/__main__.py`; the CLI is implemented as a Click `FlaskGroup` with built-in, plugin, and application command lookup.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml#L83-L86",
+          "version": "repo-lines-v1:sha256:f566772189e04a25c3a8b5afab00995df1bc50fa9a8e9920b65ab0ccea6af687:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGVhYjRlYzYzZGU1MTdkYTRjZDhlNWM4MzA3ZmIyYzc3MzdkMzkxOTBhYjY5ZjMyYTVlOWVmODFlYTQ0MTZkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDQ1Njk5NDZhYzliYmU3Y2IyY2RlYzNmOGJlY2YzNDM3NTBjNThiOWIzMjFlYzIxOTViZmJhYWIyYWE4YzRiYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzNhMDA5MTlkZGM1OTU3M2MyY2FlYmRkYjcxOTdmNGIyZDQ3NTcyZTk4NzQ4MzMyMTcyMjI0ZDg2YTFkNWMwOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjZiZjE3OTIwOTdkNWVhYjg2Mzk4MDVkZGQ2NTgyY2U1Y2RjYjJlZGM1MTg1ZGIzNWU4NDU5MWVjNGUzNWM5MiJ9"
+        },
+        {
+          "resource": "repo://src/flask/__main__.py#L1-L3",
+          "version": "repo-lines-v1:sha256:6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjljNDA0NGIwZjAzOThjNTI1ODFiMjJmODY4YzI5NzE0NGFhNTY2NzZhZjRkYmVhMmU2ZmQ0ZTUxMTM1OWVlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYThiNmM1YmE0MGQzOWQ1OWIxZjhmNTViODIzNzY1ZTA1ZmI2NzQzOTk4NmMwMmRmNmJjYWVlMjMxMGRkZjc5MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L1038-L1135",
+          "version": "repo-lines-v1:sha256:b8b51cdc407f977aae87b3c2cfa41e0baa79b30c0a710e0642a2169c21c09bad:eyJzZWxlY3RlZExpbmVDb3VudCI6OTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYjVhOTM3ZDU5ZDBmODYwYzU5NGRmMTdmOGMwZWZhNmJkNzgxM2FhYzJlNmU4YTg4ZDQ3MzA5NWY4ODg5ZDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4ZTk5MjMyY2QzYTMwOWY1MGNiZDZmNjYyMTI3ZWVhYWZjZTFmNzM2MjkyZGVmYjExM2Q5ODFhMjBjN2Q4NTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyZGZjNjQ5MTI4NWJhMjhiODFkYmE0NjExYmJkM2M4NjFjOTc0MDIzYzk0ZjgzNGE1ZmI5MDdmZDg4YjIwZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_77064ef954454b4a95d407c2e2076d1c",
+      "statement": "`FlaskGroup` processes dotenv, application, and debug options eagerly, and dotenv values are loaded with existing process-environment values taking precedence; default files are `.flaskenv` and `.env`, while `FLASK_SKIP_DOTENV` can disable default loading.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/cli.py#L470-L545",
+          "version": "repo-lines-v1:sha256:69cbbdacfee05badc77df95ffcc908b73cd08af35f7f046c2150cc9ba097c68c:eyJzZWxlY3RlZExpbmVDb3VudCI6NzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwYjdmOTE4OGMzMjRjMTFhZWYzMzU0ODExYzUxZWIwNmM0NzkxN2JhMjQ2ZmM0NTQ5YzYxMjY2YzIwYTNlNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmY2QwYmM4ODEwYTBmM2M2NGM1ZTVjYmQxMjIzOWQzZjFlNzM5NzY4YWZiMDIwYzFlYjFhYjkwYWIyZjAyOTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiY2Y3MTAyNWY0ZTM5ZDUwMTY3NmI5ZmI4ZTQ0YWFhZGUzNDQzNjUzYzVkNDM4YTczM2E1NDdjNTdmZjViNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU4MWQ3YzRkYjYwZDQyMDAwMzVjOGM4ZDFhMTVkMTM1ODY2NGI3YWRjZTUxNjZlMWQ4NDk0OTMxODEyNGQ1NTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L706-L758",
+          "version": "repo-lines-v1:sha256:5b56fdafc72e4d05cfd29ade7a7d28508916d7dfc68e98ea9b0619b079eaded8:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhN2RhOTZlMTllNThlMThhYTJmOGIxZDNkMGExYTBlZjE3ZGNiZWU4N2ZjM2JmNTFiZTBiZjE4MWI5ZDI1NzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkOGE5ZTljMzI1MjgyMGM2NWE4MTY1MjBiOGRiNDkzMjI4MDg0OWVjOGM3ZDJlYjYyNzJhZmRmZWJlMDU5YzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmZGU5MmVjOTdkMzhjOGVlZmE0OWQ5NzExNmUyNDhhZTUzOWExM2IyM2EyMzAwMjIyZmNhMTBlNDNiY2Q5N2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxYTIyMThmYWZjYzI1YWJkNDRmNzBjN2I5OTNhZjBhZDI5ODExMDc3YTg5NDNkNjYwYjYyYzcxMGVlNzU4ODcifQ"
+        },
+        {
+          "resource": "repo://src/flask/helpers.py#L36-L40",
+          "version": "repo-lines-v1:sha256:5bac10001ae43d2334ad060fc6e3df8a84c9655037e1006ca28eab8d2ad8d110:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjJiNDQ1NDlhODBkMTE0M2VjODdkOTI5YWNmNTRjYmZmODRkNmRmNjE0N2I2ODhmZmZlYzkxOTI5NjY2NTRkMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjIzMTdhYTYzNmYxZWQyMWQwM2Q2YWJlMzkzMjFlNTFiMDYzNTQzZjQyNzg2ODI1YzEyZTIwN2ZiZjMzYjM2OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzE5ODg4NjJiZjQzMGM3NzllZDY4NDEzYjk3OTgyZGJkZmEzYzA4M2QyOGY2MWY5Y2QxNWFiNjQ0NjJjOTA1NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bbfd789503be457cb9e7443ac12dffb5",
+      "statement": "`ScriptInfo` is the per-invocation application-loading state owner: it can use a supplied factory or an import path, memoizes the loaded Flask app, and applies the debug flag after discovery unless debug synchronization is disabled.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/cli.py#L289-L375",
+          "version": "repo-lines-v1:sha256:9b783ba67e7f8b743b926f389315f387045a0bab9947328029bd1918de01bfa8:eyJzZWxlY3RlZExpbmVDb3VudCI6ODcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkMzMxNzRhZDIzYTc3NzAxZTBiMmUxNWNjYTY4YWNmNDY5NjBlNWZmNmQwNTJiOGI3MTMxMDdmYzE4NjM4ZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlMzFjYTdkOTM1NjJkMGFhN2IyYWVkYTUwYzNjZDRiYTE1Mjc2MmYwZTE1ZDljNzY1MmNiYzFlYjc0YjQ2NDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyNmM4YjM0YTBmODdiZTlhMjY3ZjNjOWRiY2I1NDY3ZGNkZGM4NDI1YmVkM2IzM2NmNWQxNmNmZmFkOTY0YWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyZDQwZmFhZDE4OGU0MGJmNDE3YjU2YTI5M2M0NGFmMGMzOWQ5YzMzNTNmNzhmY2I3ZGNlY2EzMDViNDQxZTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_feead349335e4d04936e5e7f700b3d24",
+      "statement": "Filesystem application paths are converted by `prepare_import` into dotted module names while inserting the package root at the front of `sys.path`; absent an explicit path, discovery probes `wsgi.py` and then `app.py`.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/cli.py#L195-L239",
+          "version": "repo-lines-v1:sha256:d219f16e838eb85aee312c6447d8fe1fb0af3e5033da4af659fd07c70593114b:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3MWMwMTA0NDk3Nzc4ZGE1ZTJmY2FlY2NkM2JhNTYwNDBlYTNmYjBkMjgwYWIyMGMwOGI5N2UwOWRmODA4MjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyNDdmZDJkZTQ1OGM3Nzk4ODk4MDFhMzZmZDMxYjUzMTkyYjExZjQyN2QyYzFlZTEzOWRkYzc5YzM4Nzg0MjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY0ZTA5MmFjMTE4NDhmYWRlYzA3MDRmMzMxZDJmNzM0MmVhNzE3MjhlMjdjMjRiYjBlNDhjZjVkZmZmYmQ0ZTgifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L334-L358",
+          "version": "repo-lines-v1:sha256:75ff06d48a789ef510ae414d0a8e95f0481db803631be1f6196fef6082ed4655:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0NGM0ZDZmY2FlODUwOTNkMjRkODU4NzJiNzU2NjEyZTM0MWMwZGU1Y2ZjMzUwYjVjZjJlZTc5ZDg5NDU3ZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyZTA1M2VjMGYyYWRiMGFhZTJjYWIxMDdmNTViMmJjM2IwMWVlNzhjZWY5MzAxNDdkMmU3MzdmZWQ1ZjkwNGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiMTcwNzI2Mzk5MGUwYzk2NTViZTc5NGZmZjdjODAxY2JlMTM5Y2FhMWQyMDc5OGI2Y2RkYTQzMzJiNDE4OWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3NTg5Y2Q3MDQxMjA1M2Q1MWUxZDFkNTY3YzQ1MTMzYmNmODY1NDdjODRhYjMxMDAyY2RhMjQ3NTJmMDNmYzQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7b6f98e9e221432fa45188b2a242320f",
+      "statement": "Application discovery first recognizes `app` or `application`, then a sole other Flask instance, then zero-argument `create_app` or `make_app`; explicit app expressions may select a simple attribute or call a named factory with literal arguments.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/cli.py#L122-L193",
+          "version": "repo-lines-v1:sha256:463c169747ef3d661267db1027bc173015d7d6795f370f699342a0f5b0ddabea:eyJzZWxlY3RlZExpbmVDb3VudCI6NzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxNDMxNzFiMGQzMGZjMzAzY2I3MTE5OTNiY2FlN2QzMmEyNTlmY2JhNWY0NmRhOWYxYjQyOGVlZTA0YTY5NWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5MGFkNzUyY2NlZDIzNGJkMTZjMjE5ZjY5ZTJhNDg1ODE3NWU1MDRlOTIxNmI2NzMzMTMyYjI0Y2FkNGFjZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5ODczZjNiZmY3OWIwNGQ1ZGMwM2FmOWZjYmQ0NDRjODE5MDExZTI0YTgzMDliM2Y5NTAxODhjZWMwODg5N2YifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L37-L94",
+          "version": "repo-lines-v1:sha256:917b852e8c943344f5c3054b35de59b57d471f26e2e9cd028eadbe6181cdb40b:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0NjNkNTljNDRhNmE3MGM0Nzc5YWE3YmI5YTAxMTBiODBiYTFkZDM5OTcxZTZjODQwNjU5OWQwZWE4YzhiOWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjOTY4NTkxNGFlMWIwZWVkZjZhMjQ0YmNjMmY1OTM5N2U4NDE2ODdmNTE2ZjZlOGY0YmY3MTZiYzA3ZmFhZTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1NjI3YWUyODcyMjA4M2M5OGNlM2ZiZWFjMDAwNDIxMmYzY2E2YWQxMWYxYjZlNmY2NjJmMTc3Y2MzY2Q1ZGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNjYTBjMzE1OTc0YTQ3MDA0ZDk1OTI5NDZmMjI5NGVlMDQ4MjZiMTM0MWM1ODUyYWEwZmQzZjIzOTg1MDQyNzkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d7d7b7bde73a4c9394fdbc74c13d7afb",
+      "statement": "`NoAppException` represents expected application-discovery failures, including missing or invalid modules and attributes, ambiguous applications, factories that cannot be called with the supplied arguments, and modules without a Flask app; import errors originating inside an imported module are distinguished from a missing module.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/cli.py#L241-L266",
+          "version": "repo-lines-v1:sha256:16b2aaf3631521fe4b0f7b1d4d1e3adc41842f97f899ba35dfde67f43549e84c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkZjg2OTVmZGVlMzI5YmZlYzJjMjIyNmU3MTk5ZmFiYmJjOTEzNTMxNWQzYjQwM2Q3MmIyZTRiMDkzZmNkOGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4OWVhYTMzOWM1ZTE0NzZmMDdmZjg3MzRmNWI1OTI1ZjFlOTA4MzNjODhiODNkY2MxNzZiMmFhNzYyYWQ5YmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA0OThhYjQ2ODA3YjczNDYxZGNmMGY0NDUyNzE0ZWUxMmFlMTIzMjQyZGY3ZmFkY2FmYWEwMjAwMTk1NTFkZGIifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L25-L35",
+          "version": "repo-lines-v1:sha256:05b8b180ceffd2afd51e43beb401936c70f3eefd052635fcc273a6542d521ddf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3YTc1M2IxNjlkZmQ4N2Q4ZTIyZTQ5OGM3OTkxNzA5Y2FiN2RiMjY0MjgwNTAxM2NlOWZmMmE0OThhY2NkNDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzMzBiOTkzM2UwZDliYTQzZmNmNjg4YTJhY2RmMzI0Y2NlOWRmNTYwNzM2YmM2M2Y1MWIwOGFmMWJlZTRhNzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyNDk5YmY5MjUwMzFjZTYyN2JiN2MyOWI0YzZmYWZhNmU3M2NhMTc2Y2MyMzE2MDAxZmU2NzhhNGY0Nzk3OTUifQ"
+        },
+        {
+          "resource": "repo://tests/test_cli.py#L188-L229",
+          "version": "repo-lines-v1:sha256:d30c0a2e312639cb4e4d2a84970a6918b106e9500e6461b1e7d15c39795a4c20:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhZjFjYjNmZGM5YzQzZWJlZWM5NWJkZTkwNzM5ZTYyZmNlOTA3MDM2ZGE5MDgwM2YwMjQxNTg0YTU5YTNiMzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUyYTQ5OTliODlmZGUwZDMyNWRjM2RjNGU2OTZlOTdhZWE0MGYyZjAxNDMwZjg5ZmM2ZGQ2MzZjNWUxNGU2MDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3OGEyOTZhNWEwMTFkY2VjNTY5MjlhNDFiNDM0OGI4ZjU3NTJhYzdhODlkNjhhMmJjOTFkZmMwMmY3ODQ3N2YifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9c31a260d1ca473bb2f67087f04bc1d3",
+      "statement": "`with_appcontext` creates and registers an application context on demand, `AppGroup` applies it by default to command callbacks and nested groups, and `FlaskGroup` also pushes the loaded app context while resolving application commands so parameter callbacks can use `current_app`.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/cli.py#L380-L444",
+          "version": "repo-lines-v1:sha256:998953a3cabb7b5cd12844343babfbefaffe00c88c0b492b661f03ba0a2ec16a:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1MGNkMzhhYjk4MTdhODYwNDAwNTI3ODM5ZGVkMzY0MmRjMjdmY2NjYjU5N2UzY2U4N2UzOTc5ZWExZWEzZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmYmU0YTk3ZmVhNmFkYzdhNDZlNGVkNTMwMTEzNWIwMThiZTc2ZDkzNDZjMTU3MGE5MDZiNzIxNzkxOGEyYjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjZjI0NTRkYmY2ZmVlMDUxNTlmYzJjZDdmOTgyMTg3MDNlYmJiNzc1MDUxMDU4NWI4YWE3YmYxODlkNGQ5NGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhYWI1Nzg4MzE1M2RlMTFlNTc3NGNlYTY4ZGMxODI2NmY5ZDM5OTcwYzcyNzk0ODU3ZTQ1YzFhNDk4ZmIwNjkifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L612-L654",
+          "version": "repo-lines-v1:sha256:ebe844b4ac14276dfdfd86c90b5521035e4687340651f2dee3f59c15a2e715ef:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3MzU5NzRkMzY4MDBmNmExZDllYjEwNGEyZTY1MzY1MzgyZDg2OWZmY2RlYzQ5OTg0Nzk2NjlmNTJhZTUxOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllMmU4MzRlYmQ0ZjkxNWEyMmE0MDg3ZGVjMTA0MzhmMzQ0MGVkNTUwOWJjMTg3MWJiZWIzMmE2MzU2Y2I3OTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU3MjYxMGY5ZDgyZjA0OWI2M2NjY2E0ZDIwMjIxOWQzYWJkZDU1NzdlYzRhZWU3Nzg5YThlYTQzMjgxYzgxOWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxZWZkZDEwZmM1YjI1NzUwMTg5YmRjMzM0MjMzYTA1ZjhhZDBkNzdkZGZjMzk2ZDRjMTY0NjQ2ZTA2Yzc2ODMifQ"
+        },
+        {
+          "resource": "repo://tests/test_cli.py#L280-L331",
+          "version": "repo-lines-v1:sha256:3b9e6fff480d6585fe8d440f1de94bebd7783ae408f15ae50a5c253448b43e47:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiMWIzOTlkODRjYjA3NGY2MzA4N2FkOThlNDFhZmRmYWIyZjlmNmFlYzk0MDEzZDAzN2MyYTAzMjc2YWUzM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwNjJlNThlYTBiMGZkMTk1YmEwNzY2MTNiNjMwZDU5ZTY3YmQ0NzBiYjE5ZTk3YTIwYzkwMjM2NmU1YmEwZTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFjNWZjMmJlYzFlODJjNTA1ZjA3OWUyZmMzOTNkZjc1ZTc3OTYxNWIxMDhmOTA5ZmZmNjFmNmIzNmJjMGFhYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiNmE0MzliNTUzZjA2OTBiMmU2MzIyNjgzODdhZWM2ZjRmNTU3YjY1NWE1N2ZhMjRhMWU2NTJkNjgyMWUwYzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2928b3351ba44042a75ef488fda05cff",
+      "statement": "Blueprint CLI commands are attached during blueprint registration: `cli_group=None` merges commands into the app group, while the default or explicit group name registers a nested command group; an empty blueprint CLI group is not registered.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/blueprints.py#L25-L43",
+          "version": "repo-lines-v1:sha256:999483e934c4d2fe1d90dcbbdd788536a2d92acb86451e14090ebb7ed707ea71:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyNTNhODI0ZThhOGUwNWI1NmJhM2ViNjc5M2VmMGZiN2RmYWExOGQ5NWNkM2Y0ZTViM2ExZmMyNTE0MzcxNjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5MDlhNTNhNjE4ZDAyOGUxZDMwMDBjMGE3YWJjZWVjYmU1ZmIzN2Y0ZTUxMWVmZTQ2NjQzZmFkNmU2Njg3MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxYzlmOGFiMjM2YWI3YzhkOTFkMDgzYTM4Y2UwODRlYTZiYjg0ZTY3YTJiNTg1ZGVlZDRjMTRiNmYyZjk1MzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlNDlmZTU5MzYyNzk5NGJkNGIxZjhmMGJjNjNmZmEyNGE3OGJiYTJkZDZhMTJiZmMwZDIwNjM1ODBmNTVjYTgifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/blueprints.py#L337-L350",
+          "version": "repo-lines-v1:sha256:e31d9a69733e637fcdb2bb63001c60b9a122760bb528951d207ef10c2822c965:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMmM1MTQyZGM0NjkyYzM1MzI0N2I5MzYwZWRkYWM2NmU4MTg2YzFhY2JjNDFkMmQ3MzdkOTUyZGM1MjRlZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxZGM1NTRmMzU2OTIwYzljMzZkNWYyMGVhMjAxMzQ1YzgxNWJmOTJjYmUxYjViYjMxMzVmMTRmYjc4ZWY5ZTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ1M2IyMmM2NDViNmMwM2Q1MTA5ZTkxMjVjYzQ0MzdmM2RjNGQ1YzQwYWQzMGIyN2NjOTkwY2I0Njg2MjQ4ODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM4ZjBmZWVhNGI4YTlmMzNjMjE0NWFkZWU5YzRhMDdhYjQ1OGYxYWQ2Mzg5YjY4NDU4OGYxNjA3MzRkYWNkN2UifQ"
+        },
+        {
+          "resource": "repo://tests/test_cli.py#L642-L702",
+          "version": "repo-lines-v1:sha256:ffd75e57c3ea09733a2f0ffbccf97b33ace24423bb2f45e329badb557271a86d:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4ZjMxMGEzYTBjM2RlMjg1YmQ0Yzg1ZTMwODZhMzY5MjI0ZTQ5ZTc1YmM4NzU0NTkxOTVkNTQ4ZjNjOWEwNjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0YTY3NWExNWM4MDFiMjY3YmUzZDM4NGVjYTExNzBjMWViZTkzMGNmMTQ2YzU3ZmM1M2Y4NGI5MTQxNDc3YzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU3NGJjNmU3Nzg4NDZhYjZlYzRkOTE4Yjc0NDA3OGU2ZDdiNzY5OGFlYmI2NzYxYTFlZmMyNTc0ZjA0NGM1YmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_61a05bc799b0471ea27f71ae4690305d",
+      "statement": "`flask run` is a development-only wrapper around Werkzeug `run_simple`; reload and debugger default to the debug state, and reloader-time application errors are deferred behind a WSGI app while initial non-reloader failures are raised immediately.",
+      "evidence": [
+        {
+          "resource": "repo://docs/server.rst#L7-L25",
+          "version": "repo-lines-v1:sha256:7b0eb896287274f5de6ee9ea2068c6da4cfaf51d189b5fd32116354a3d3464a2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5ZGQxMGEwYmFhYjFiZTlkZWU4OWFiOTNjMjFhOGQ0YTUzYzMyYWZhOWFjY2VjM2NjZjE3MGNhNWUyNmRhMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5MDcxYjdjZmRmMTNmNjM3YmMyYjAzZmZiMzczODI0MTRjYzQ2OTk1Nzk2YjUzZTk5ZDJmYTRmMDZiNjdjNjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRkOGYxZDM3MDAzMTFmZGU3NTE1Mzg0YzgwMzRjNWQxMzIzYTAyOTdlODI5YTdkYmJjNzU2ODA2MTE1OWE1MWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyMDUwYWQyNWEyNDMyZDc3NTZmYjY2YjIyZGIzZjc5NWY1Nzk1NjMwZDU3MGQzMTlmNTVjZmI0ZDMxZDlmZDAifQ"
+        },
+        {
+          "resource": "repo://docs/server.rst#L78-L92",
+          "version": "repo-lines-v1:sha256:6d8c2762cf25bb6390006790b9d4dcd666f7f0449d2d0c9e030adc9d48396b9c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkY2FlMmE2ZmJiZGMyMGFkY2YxODQ2NWJiYWVjZWIxNjljYzUyNzI2MjdlZThmYTNhOGU0NzUyZWE5M2Q4ZTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzNzY2M2VjY2Y4ZjgxYTAxM2Y2ODQ1YjUwMGY4MDAyYzFmNjQ1Y2Y4N2YxMmY2NjQ4ZmZhMDE4MTY0ZDg3NTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmNzc2ZmNlNWE2NWM1YmFmMmJhYTRiOGUzMjlkNWM2MDI1NjkwMTZkYTczYmY2MmNmZWMzNGU5NzkzNzMxNTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3NGEwZWM4NmY4MDE2MjAzNGJiYTg4YTkwYjBiMjZhN2I5ZjUxMDE5NDQ1YWExMWI0Y2Y5MmFiOGU4MDllZTIifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L866-L946",
+          "version": "repo-lines-v1:sha256:d7f02ba0a3c040464249f5ae7fa76b2e8b4969e98b02d3dca334cf3f45ca8328:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5YzllYmFmYWZkMjhjMjg4YmVmZjg3MmRkYmI3ZmJkNGQxMWVlMzRkYWVjNmE1NDI5ZTc3NGZmYmZmZmQxYWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZDNmNWUzYmMyZmQ4MjU0ZDkyOTJlZjZjMTgzMGYxNDJjZTg0NTBmNGI4ZDBjODc1NzUwNTA4NDY2OWQ5ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkY2E2YjAzY2Q3MDZjMmU3NzBiMGFjYzUwYWI4YzVhYmQwOTM4ZTA3YmNlMzBiYzJjZWYyMjVkZjU5YjM0NzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzZGYyMTRlZDA3NzNkNjNiMjk1NGJkOGVmZTRkY2ViMWI2Y2QyMWEwY2EyYzRjMTViZTMwZjYzYTJmMDhlMjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_178ff617815c43f18556a4320c1d2f99",
+      "statement": "`FlaskGroup.make_context` sets `FLASK_RUN_FROM_CLI=true`, and `Flask.run` honors that marker by skipping a nested server start, preventing an unguarded `app.run()` during CLI import from blocking the CLI command.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L606-L625",
+          "version": "repo-lines-v1:sha256:ce24aac9f7b741ed302cace22cc376632adb39c27e0558582bed352f669b85b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1YTc1MGUyOGRmMjY3MmFjOTQ1OTlmNzE4ZDAwM2FhZTM1NDYwOGFlMTUzMzY4YTRkZDg3ZDY1M2E4M2IxNjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA4Mjc2NGE2NWMyMjhmMmU1YzU2MWMzYmFlM2I1NmFmNGIxN2IzMDJjMWFiZjE2MzFlNTJkNjk1Y2VlODgwZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwZWI4MmE5NWFlMjc5N2Y2NTcxNTBhYTVmZjU1MDcxMmI0ZjBhMzAyNDQ1Y2EzNTIzYTY0ZTBlZTJiMmNlNTkifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L666-L688",
+          "version": "repo-lines-v1:sha256:3d6aa270cb9d5c52ed9fb6ce937c8cdb0ec6c54df07345f1f76f15da5fa677aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1YThlNDMyOWU0MTAxYjRiNDljNmQyZjg3MzI2Mjc0OTY0NTdiMzY1NTRkNDFkYTI2ZjI1MGVjM2NhOGIwZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiOWRhZTJjYTJjMDk0NjkwYWFiOGRkZjQyM2I2YThkYzEzMWQ3YjBkNjY5MDg0YjRjY2MwZDNjMDgwOTU0YTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNiMjRjYjgzZWRkYjM0YWRhMTllMGFhNThiNjE2MGQ0NGVlOTBmMzk1ODJiODJlNWMyNjk1NWYzYzFjNTQ3ZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwMGNlZGNlMTkzMmRlZWJiMzIxNjA2MmM3YzZlNjIyYjZlYWMxNDllNzg3MDI3OTI4Yzk1MDBmMTQxZjhmY2QifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T13:38:32.140Z"
+  }
+}

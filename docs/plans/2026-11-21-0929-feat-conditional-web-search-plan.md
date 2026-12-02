@@ -27,7 +27,7 @@ Frame the workflow as a narrow search that extends to the web only when needed. 
 
 ### Problem Frame
 
-The current web step is a policy gate, not a fallback: `route_after_join` sends every web-eligible question to Tavily, however good the local evidence is (`src/dwb/graph.py`, KTD7 in the original plan). The study design asks for "Web fallback needed and enabled?" (`docs/journal-extension-plan.md`), and the paper wants to describe a narrow-then-wider search. KTD7 rejected coverage-, score- and LLM-based triggers in favor of a rule that is identical across conditions by construction, noting that scores are not comparable between the vector and wiki branches. This plan reverses the LLM-trigger rejection: one judge with the same pinned model, prompt and evidence budget applies in both conditions, which keeps the rule identical by construction even though its verdicts may differ per condition.
+The current web step is a policy gate, not a fallback: `route_after_join` sends every web-eligible question to Tavily, however good the local evidence is (`src/dwb/graph.py`, KTD7 in the original plan). The study design asks for "Web fallback needed and enabled?" (`docs/study-design.md`), and the paper wants to describe a narrow-then-wider search. KTD7 rejected coverage-, score- and LLM-based triggers in favor of a rule that is identical across conditions by construction, noting that scores are not comparable between the vector and wiki branches. This plan reverses the LLM-trigger rejection: one judge with the same pinned model, prompt and evidence budget applies in both conditions, which keeps the rule identical by construction even though its verdicts may differ per condition.
 
 ### Requirements
 
@@ -243,5 +243,5 @@ U1 → U2 → U3 → U4 → U5. U2 and U1 are independent and may land in either
 
 - Conversation of 2026-11-19 to 2026-11-21 (graph figures, deep-research framing, decision to gate web on insufficient local evidence).
 - `docs/plans/2026-11-15-1948-feat-cross-source-qa-research-system-plan.md` (KTD7, KTD10, KTD14, R5).
-- `docs/journal-extension-plan.md` ("Web fallback needed and enabled?").
+- `docs/study-design.md` ("Web fallback needed and enabled?").
 - Related work for framing only: H. Wandabwa, "Building a multi-agent deep research" (Substack, 2026-05-27), shallow-to-deep escalation on a weak answer.

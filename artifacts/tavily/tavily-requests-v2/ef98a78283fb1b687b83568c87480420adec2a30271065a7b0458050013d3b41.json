@@ -1,0 +1,36 @@
+{
+  "capture_id": "cap_ef98a78283fb_2026-11-23",
+  "captured_at": "2026-11-23T11:46:03.133544+00:00",
+  "key": "ef98a78283fb1b687b83568c87480420adec2a30271065a7b0458050013d3b41",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "When Requests 2.32.5 follows a redirect, when does it drop the `Authorization` header, and is its rule the same as a strict cross-origin rule (scheme, host, port)? What does it do with the `Cookie` header?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "When Requests 2.32.5 follows a redirect, when does it drop the `Authorization` header, and is its rule the same as a strict cross-origin rule (scheme, host, port)? What does it do with the `Cookie` header?",
+    "request_id": "463c5cfe-3230-47a7-b4c7-69700e413af5",
+    "response_time": 2.18,
+    "results": [
+      {
+        "content": "> it('openai-compatible: a strict server that rejects the reasoning field is retried without it', async () => {\n \u6e90\u7801\u8bc1\u636e\uff1asrc/services/worker/streamed-chat-completion.ts\n  > failedBeforeOutput: true,\n \u6e90\u7801\u8bc1\u636e\uff1asrc/services/worker/OpenAICompatProvider.ts\n  > const send = (withReasoning: boolean) => sendChatCompletion({\n \u6e90\u7801\u8bc1\u636e\uff1asrc/services/worker/OpenAICompatProvider.ts [...] \u8303\u56f4\u4e0e\u9650\u5236\uff1a\u4ec5\u9759\u6001\u6838\u9a8c\u6ce8\u518c\u8868\u3001\u8bf7\u6c42\u6d88\u8d39\u8def\u5f84\u3001\u6587\u6863\u53ca\u5408\u6210\u6d4b\u8bd5\u6e90\u7801\uff1b\u672a\u8fd0\u884c\u7b2c\u4e09\u65b9\u4ee3\u7801\u6216\u8c03\u7528API\u3002\u5171\u7528reasoning\u5b57\u6bb5\u4e0e\u8865\u507f\u903b\u8f91\u662f\u5426\u88abSpark\u7aef\u70b9\u63a5\u53d7\u3001\u7ebf\u4e0a\u884c\u4e3a\u548c\u8d39\u7528\u672a\u5b9e\u6d4b\u3002\u6587\u6863\u533a\u5206\u6309\u91cf\u4e0eToken Plan\u7aef\u70b9\uff0c\u4e0d\u80fd\u636e\u6e90\u7801\u63a8\u65ad\u5f53\u524d\u5957\u9910\u53ef\u7528\u6027\u3001\u8c03\u7528\u6027\u80fd\u6216\u771f\u5b9e\u7528\u6237\u6548\u679c\uff1b\u4e0d\u636e\u6b64\u767b\u8bb0Spark-X2.6\u652f\u6301\u3002\u662f\u5426\u4f7f\u7528\u6d41\u5f0f\u53d6\u51b3\u4e8e\u7aef\u70b9\u80fd\u529b\u548c\u5df2\u6709\u62d2\u7edd\u6d41\u5f0f\u8bb0\u5f55\uff1b\u672c\u8f6e\u672a\u8c03\u7528Spark\u7aef\u70b9\uff0c\u672a\u9a8c\u8bc1\u91cd\u8bd5\u5728\u771f\u5b9e\u670d\u52a1\u4e2d\u7684\u6548\u679c\u6216\u8d39\u7528\u3002\n\nStars\uff1a109348 \u00b7 \u8bb8\u53ef\u8bc1\uff1aApache-2.0 \u00b7 \u72ec\u7acb\u4ed3\u5e93 \u00b7 \u672a\u5f52\u6863 \u00b7 \u8fd0\u884c\u9a8c\u8bc1\uff1a\u672a\u6267\u884c\n\n\u67e5\u770b\u6e90\u7801\u8bc1\u636e\uff0810 \u9879\uff09\n\n\u6838\u9a8c\u63d0\u4ea4\uff1ac239a048a8a0 \u00b7 \u4ed3\u5e93\u66f4\u65b0\u65f6\u95f4\uff1a2026-11-02T01:45:11Z [...] SparkLLM \u793e\u533a\u53cd\u54cd\n\nSparkLLM \u7ec4\u7ec7 \u00b7 XHToken / SparkLLM \u00b7 \u5386\u53f2\u7248\u672c Spark-X2.5 \u53d1\u5e03 8/31 \u2192 11/14 \u00b7 \u6570\u636e\u622a\u81f3 2026-11-14\n\n# SparkLLM \u793e\u533a\u53cd\u54cd\n\n## \u7ed3\u8bba\n\n### Spark-X2.5\n\n#### \u4e0b\u8f7d\u4e0e\u5206\u53d1\n\n\u4e0b\u8f7d\u6570\u636e\u622a\u81f3 2026-11-14\uff1b\u8fd1 7 \u65e5\u7a97\u53e3\u4e3a 2026-11-08\uff5e2026-11-14\u3002\u5b98\u65b9 HF \u8ddf\u8e2a\u8303\u56f4\u4e3a XHToken \u4e0e iFlytekOpenSource \u7684\u6a21\u578b\u53ca\u6570\u636e\u96c6\u3002",
+        "id": "44b61d-00",
+        "raw_content": null,
+        "score": 0.0046636546,
+        "title": "SparkLLM \u793e\u533a\u53cd\u54cd",
+        "url": "https://spark-x25-community-report.vercel.app"
+      }
+    ]
+  }
+}

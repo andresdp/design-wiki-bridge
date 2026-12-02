@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_78c77cda91a2_2026-11-23",
+  "captured_at": "2026-11-23T11:46:00.763790+00:00",
+  "key": "78c77cda91a23660b3e5d2cc429666f3d5c70b9a61810173a8daac97554a3b0e",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "How does Requests 2.32.5 frame a request body whose length it cannot determine (for example a generator), and how does it frame a POST with no body? Do both choices meet HTTP's framing requirements?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "How does Requests 2.32.5 frame a request body whose length it cannot determine (for example a generator), and how does it frame a POST with no body? Do both choices meet HTTP's framing requirements?",
+    "request_id": "674fcdb9-a2bd-4e3f-b29b-99937825523e",
+    "response_time": 5.36,
+    "results": [
+      {
+        "content": "| Missing Length for Request | If a request method that typically carries a body (like `POST` or `PUT`) is sent without `Content-Length` and without `Transfer-Encoding: chunked`, the server might not know when to stop reading. | The server will often respond with `411 Length Required`. The client should add one of the framing headers. | [...] This is the standard alternative when the message body length is not known at the start of the transmission (e.g., when streaming a large file or generating dynamic content).\n\nAllows true streaming of data; no need to buffer the entire body.\n\nEnables sending optional Trailer Fields (though this is less common).\n\nMore complex to implement on a low-level socket.\n\nOlder or non-compliant servers/proxies might not handle it correctly (though this is rare for HTTP/1.1-compliant systems). [...] RFC 9112 also states that the message body of a response can be determined by the server closing the connection. This is the fallback for when no length is specified, but it cannot be used for requests because the server needs to send a response back on the connection!\n\nWhen receiving a message, a parser determines the body length in this order\n\nNo Body  \nIf the status is 1xx, 204, 304, or the method is `HEAD`.",
+        "id": "c51da1-00",
+        "raw_content": null,
+        "score": 0.35164496,
+        "title": "Mastering HTTP/1.1 Message Body Framing (RFC 9112 Sec 6)",
+        "url": "https://runebook.dev/en/docs/http/rfc9112/section-6"
+      },
+      {
+        "content": "Requests \u2014 a body is present if `Content-Length` or `Transfer-Encoding` is set. `GET`, `HEAD`, `DELETE`, and `OPTIONS` typically have no body (though the spec doesn't forbid it).\n Responses \u2014 all responses to `HEAD` requests and all `1xx`, `204`, and `304` responses have no body. Everything else may have a body.\n\n## Content-Length\n\nThe `Content-Length` header declares the exact size of the body in bytes as a decimal integer: [...] A parser that uses Transfer-Encoding sees a zero-length chunk \u2192 body ends immediately. The remaining bytes (`GPOST`) are the start of the next request.\n A parser that uses Content-Length reads 6 bytes (`0\\r\\n\\r\\nG`) as the body. `POST` becomes part of the next request with a different method.\n\nIf a front-end proxy uses one interpretation and a back-end server uses another, the attacker controls where one request ends and the next begins. This can: [...] When the total body size is unknown at the time headers are sent (streaming, server-generated content, compression), HTTP/1.1 uses chunked transfer encoding.\n\n### Format\n\n```\nchunk-size (hex) CRLF chunk-data CRLF ... 0 CRLF [ trailer-section ] CRLF \n```\n\nEach chunk starts with the chunk size in hexadecimal, followed by CRLF, then exactly that many bytes of data, followed by CRLF. A zero-length chunk signals the end of the body.\n\n### Full Example",
+        "id": "470344-01",
+        "raw_content": null,
+        "score": 0.2858701,
+        "title": "Body and Framing \u00b7 Http11Probe",
+        "url": "https://www.http-probe.com/docs/http-overview/body-and-framing.html"
+      },
+      {
+        "content": "The payload snapshot prevents a caller from mutating the byte slice between attempts. Set the correct content length only when it is known. Have the factory return -1 so the request uses an unknown length and normal transfer framing when a fresh stream does not have a cheap, reliable size. A known zero-length body is normalized to `http.NoBody` because Go otherwise treats a zero content length with a non-nil body as unknown. [...] Gopackage retryhttp import ( \"bytes\" \"context\" \"fmt\" \"io\" \"net/http\" \"os\" ) // BodyFactory returns a fresh reader for the same bytes. The length is -1 // when unknown, and the body is nil when err is non-nil. type BodyFactory func() (io.ReadCloser, int64, error) func normalizeBody(body io.ReadCloser, length int64) (io.ReadCloser, error) { if length != 0 { return body, nil } if err := body.Close(); err != nil { return nil, err } return http.NoBody, nil } func BytesBody(payload []byte)",
+        "id": "e32c57-02",
+        "raw_content": null,
+        "score": 0.2737685,
+        "title": "Replay an HTTP Request Body Safely on Every Retry",
+        "url": "https://oneuptime.com/blog/post/2026-08-14-replay-http-request-body-safely/view"
+      },
+      {
+        "content": "### `Content-Length` vs. Chunked Encoding\\#\n\nIf the body size is unknown in advance (e.g., dynamically generated content like streaming APIs), servers use chunked encoding instead of `Content-Length`. With chunked encoding (`Transfer-Encoding: chunked`), the body is split into chunks, each prefixed with its size. This avoids the need to calculate a total length upfront.\n\n## 2. Common Causes of `Content-Length` Mismatches\\# [...] Here, `Content-Length: 13` tells the client to expect exactly 13 bytes of data. The body `\"Hello, World!\"` is 13 bytes (including the space and exclamation mark).\n\n### When is `Content-Length` Used?\\#\n\n- Fixed-size bodies: It\u2019s mandatory for responses with a known, fixed-length body (e.g., static files like images or CSS).\n- Client requests: Clients may include it in `POST/PUT` requests to indicate the size of the data being sent (e.g., form submissions or file uploads). [...] Avoid manually setting `Content-Length`! Most modern servers (Nginx, Apache, Node.js) automatically calculate it if you omit the header.\n\n- Static files: Servers like Nginx auto-set `Content-Length` for files (e.g., `index.html`).\n- Dynamic content: If you\u2019re generating content (e.g., APIs), let the server compute the length. For example, in Express.js:\n\n### 4.3 Use Chunked Encoding for Dynamic Content\\#",
+        "id": "afe083-03",
+        "raw_content": null,
+        "score": 0.1584346,
+        "title": "What to Do When HTTP Content-Length Doesn\u2019t Match Actual Body Size? \u2014 codestudy.net",
+        "url": "https://www.codestudy.net/blog/what-to-do-if-http-content-length-differs-from-actual-body-size"
+      },
+      {
+        "content": "You will clearly see in the NETWORK tab of the DEVELOPER TOOLS that we ARE sending a content-length header when we randomly get a 411 (missing content-length) from the server. This started the first week in January (presumably when Cloudflare started pushing out their changes)\n\n  \n\n### Solved\n\nImage 8srobertsMar 2025\n\n \u200b \n\n> Hey folks,\n> \n> \n> This should now be fixed. Thanks for reporting.\n\nread more\n\nImage 9: +1 8 \n\n \u200b \n\n \u200b \n\n   411 - Length Required error - continued [...] Image 16: +1 6 \n\n \u200b \n\n \u200b \n\n## post by stellamundus on Mar 12, 2025\n\nImage 17\n\nstellamundus\n\nMar 2025\n\nI\u2019m glad to see I\u2019m not the only one running into this issue. In the meantime, I updated my reverse proxy (nginx) to add to the proxied request headers content-length 0 if missing.\n\n  \n\nImage 18: +1 1 \n\n \u200b \n\n \u200b \n\n## post by ivan.sharpdev on Mar 12, 2025\n\nImage 19\n\nivan.sharpdev\n\nMar 2025 [...] After spending a considerable amount of time investigating the matter, we have reached the same conclusion as James: Cloudflare, in a low but not insignificant percentage of cases, removes the \u201cContent-Length\u201d header.\n\nLike James, we have modified everything we could to work around the issue, but in the case of third-party services, there is nothing we can do.\n\nObviously, this causes disruptions for us and our customers.\n\nA solution as soon as possible would be greatly appreciated.",
+        "id": "930ab6-04",
+        "raw_content": null,
+        "score": 0.08740792,
+        "title": "Cloudflare randomly stripping content-length header on POST if body=<empty> - Application Performance - Cloudflare Community",
+        "url": "https://community.cloudflare.com/t/cloudflare-randomly-stripping-content-length-header-on-post-if-body-empty/776089"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_c80b628a79ed_2026-11-23",
+  "captured_at": "2026-11-23T11:45:55.187801+00:00",
+  "key": "c80b628a79ed0947b6f2494bdce5232767fa26bd928a16667c9d0b2e3a1ab0bc",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "Requests 2.32.5 requests `http://example.org/a#frag` and gets a 301 whose `Location` has no fragment. What URL does Requests request next, and what HTTP rule does this follow?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "Requests 2.32.5 requests `http://example.org/a#frag` and gets a 301 whose `Location` has no fragment. What URL does Requests request next, and what HTTP rule does this follow?",
+    "request_id": "9c7759be-efe4-4a0f-8dd6-b636e80be3c7",
+    "response_time": 5.77,
+    "results": [
+      {
+        "content": "Notably, this redirect entirely discards the fragment portion from the URL. By triggering this rewrite rule, a client has already demonstrated that its incapable of properly handling URL fragments.\n\nI\u2019ve had no luck constructing a similar redirect rule for Nginx. It seems Nginx, understandably, refuses to believe a client would ever submit the fragment portion of an URL as part of a request and just refuse to match against it.\n\n### Working around the problem using a different URL pattern [...] The fragment part of an URL, that\u2019s everything after the first `#` character, should be omitted when forming a valid request target in HTTP. The request target is the page address that a HTTP client requests from a web server. However, going through my server logs I found a noticeable number of syndication feed readers and bots that have either percent-encoded the fragment portion of URLs or even sent it as-is in their `GET` requests. [...] The following Apache web server configuration example finds the first literal or URL-escaped # character, drops it and anything after it from the URL, and finally redirects the client to the corrected address with the fragment removed.\n\n```\nRewriteEngine On RewriteCond %{REQUEST_URI} \"(.?)(#|\\%23)\" RewriteRule \"(.)\" \"%1\" [last,redirect=302]\n```",
+        "id": "db9023-00",
+        "raw_content": null,
+        "score": 0.2487166,
+        "title": "Recover from HTTP clients that include URL #fragments in requests",
+        "url": "https://www.ctrl.blog/entry/recover-url-fragment-requests.html"
+      },
+      {
+        "content": "- Normalize HTTP method after native string conversion\n- Add max\\_response\\_size to cap response body reads\n- improve grammar in Quickstart introduction\n- builtin\\_str(method) incorrectly converts binary method names\n- Fix: Correct Content-Length for StringIO with multi-byte characters\n- Add IPv6 CIDR support to no\\_proxy handling\n- Clarifying path\\_url property docstring\n- Request for clarification: URL parsing behavior in Requests (RFC 3986 vs WHATWG) [...] Kenneth Reitz\n\nLicense\n\nApache-2.0\n\nHomepage\n\nPyPi:\n\nDocumentation:\n\nGitHub Repo:\n\n## Classifiers\n\n- Internet/WWW/HTTP\n- Software Development/Libraries\n\n## Related Packages\n\n## Errors\n\nA list of common requests errors.\n\n## Code Examples\n\nHere are some `requests` code examples and snippets.\n\n## GitHub Issues\n\nThe requests package has 303 open issues on GitHub [...] - docs: Upgrade docs links to HTTPS in contributing guide\n- Improve README wording for clarity\n- Docs: clarify Session safety in multi-process environments\n- Add timeout best practices to documentation\n- Fix: Preserve custom CookiePolicy in Session.prepare\\_request\n- Persist CookiePolicy at session level\n- Fix: Preserve custom CookiePolicy in Session.prepare\\_request",
+        "id": "31ff5b-01",
+        "raw_content": null,
+        "score": 0.16411418,
+        "title": "requests 2.32.5 - Python HTTP for Humans. - PythonFix.com",
+        "url": "https://pythonfix.com/pkg/r/requests"
+      },
+      {
+        "content": "python3-requests: elegant and simple HTTP library for Python3, built for human beings\n:   Requests allow you to send HTTP/1.1 requests. You can add headers, form data,  \n      multipart files, and parameters with simple Python dictionaries, and access  \n      the response data in the same way. It's powered by httplib and urllib3, but  \n      it does all the hard work and crazy hacks for you.  \n      .  \n      Features  \n      .  \n        - International Domains and URLs [...] python-requests-doc: elegant and simple HTTP library for Python (Documentation)\n:   Requests allow you to send HTTP/1.1 requests. You can add headers, form data,  \n      multipart files, and parameters with simple Python dictionaries, and access  \n      the response data in the same way. It's powered by httplib and urllib3, but  \n      it does all the hard work and crazy hacks for you.  \n      .  \n      Features  \n      .  \n        - International Domains and URLs [...] - Keep-Alive & Connection Pooling  \n        - Sessions with Cookie Persistence  \n        - Browser-style SSL Verification  \n        - Basic/Digest Authentication  \n        - Elegant Key/Value Cookies  \n        - Automatic Decompression  \n        - Unicode Response Bodies  \n        - Multipart File Uploads  \n        - Connection Timeouts  \n      .  \n      This package contains the documentation.",
+        "id": "b50fd2-02",
+        "raw_content": null,
+        "score": 0.16304526,
+        "title": "2.32.5+dfsg-1ubuntu1 : requests package : Ubuntu",
+        "url": "https://launchpad.net/ubuntu/+source/requests/2.32.5+dfsg-1ubuntu1"
+      },
+      {
+        "content": "Requests allows you to send HTTP/1.1 requests extremely easily. There\u2019s no need to manually add query strings to your URLs, or to form-encode your POST data. Keep-alive and HTTP connection pooling are 100% automatic, thanks to urllib3.\n\n## Beloved Features\u00b6\n\nRequests is ready for today\u2019s web. [...] Keep-Alive & Connection Pooling\n International Domains and URLs\n Sessions with Cookie Persistence\n Browser-style SSL Verification\n Automatic Content Decoding\n Basic/Digest Authentication\n Elegant Key/Value Cookies\n Automatic Decompression\n Unicode Response Bodies\n HTTP(S) Proxy Support\n Multipart File Uploads\n Streaming Downloads\n Connection Timeouts\n Chunked Requests\n `.netrc` Support\n\nRequests officially supports Python 3.10+, and runs great on PyPy.\n\n## The User Guide\u00b6 [...] Installation of Requests\n  + $ python -m pip install requests\n  + Get the Source Code\n Quickstart\n  + Make a Request\n  + Passing Parameters In URLs\n  + Response Content\n  + Binary Response Content\n  + JSON Response Content\n  + Raw Response Content\n  + Custom Headers\n  + More complicated POST requests\n  + POST a Multipart-Encoded File\n  + Response Status Codes\n  + Response Headers\n  + Cookies\n  + Redirection and History\n  + Timeouts\n  + Errors and Exceptions\n Advanced Usage\n  + Session Objects",
+        "id": "bd084a-03",
+        "raw_content": null,
+        "score": 0.08079154,
+        "title": "Requests: HTTP for Humans\u2122 \u2014 Requests 2.34.2 documentation",
+        "url": "http://requests.readthedocs.org"
+      },
+      {
+        "content": "# SAP Resource Requests (NL)\nID: dyr5wTGZseXI\nWebsite: www.soapeople.com/nl/\nHeadquarters: Nieuwegein, Netherlands\nLinkedIn: www.linkedin.com/company/soapeople-nl-sap-resource-requests \u00b7 391 followers\nIndustry: Information Services\nCompany type: Public Company\nBusiness model: B2B\nSaaS: no\nSocial profiles: www.facebook.com/soapeoplenederland, www.twitter.com/soa_people_nl, www.youtube.com/channel/ucf-sn6l0cfnhauzxbal2saq [...] Products: SAP S/4HANA Migration Services, SAP Implementation Services, SAP Support and Maintenance Services, Asset Management Platform, Credit Management Platform, Value Management Platform, AI Solutions for SAP, Robotic Process Automation for SAP, Internet of Things Solutions for SAP, Analytics Solutions for SAP, Human Experience Platform Implementation [...] ## Products and services\nBusiness areas: SAP Consulting and Implementation, Enterprise Resource Planning, Digital Transformation Services, Business Process Optimization",
+        "id": "f98a19-04",
+        "raw_content": null,
+        "score": 0.007695647,
+        "title": "SAP Resource Requests (NL)",
+        "url": "https://tavily.com/knowledge/company/dyr5wTGZseXI"
+      }
+    ]
+  }
+}

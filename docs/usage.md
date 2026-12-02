@@ -51,17 +51,14 @@ A pinned checkout under `artifacts/checkouts/` is a normal git repository, so it
 Both modes use the same installation:
 
 ```sh
-conda activate taxonomy                  # Python 3.11 environment with the dependencies
-pip install --no-deps -e <path-to>/design-wiki-bridge     # installs the `dwb` command
+git clone https://github.com/andresdp/design-wiki-bridge.git
+cd design-wiki-bridge
+python3.11 -m venv .venv && source .venv/bin/activate   # Python 3.11 or later
+pip install -e '.[analysis]'                            # the `dwb` command, plus the analysis extras
+npm install -g openwiki@0.9.0                           # only for wiki sources (conditions B and C)
 ```
 
-Run `dwb` in your own terminal with the environment activated. To run it through conda without activating, add `--no-capture-output`:
-
-```sh
-conda run --no-capture-output -n taxonomy dwb chat
-```
-
-Plain `conda run -n taxonomy dwb ...` pipes the output and does not pass keyboard input through. `dwb` then behaves as if piped: JSON instead of tables, no progress bars, and no prompts (`dwb init` needs `--yes`). That is fine for scripts, not for `init`, `chat`, or watching an index build.
+Conda works too: create a Python 3.11 environment, activate it, and run the same `pip install`. Run `dwb` in your own terminal with the environment activated. If you run it through `conda run`, add `--no-capture-output`: plain `conda run -n <env> dwb ...` pipes the output and does not pass keyboard input through, so `dwb` behaves as if piped (JSON instead of tables, no progress bars, no prompts; `dwb init` needs `--yes`). That is fine for scripts, not for `init`, `chat`, or watching an index build.
 
 API keys: `OPENAI_API_KEY` is required, and `TAVILY_API_KEY` is needed only for web search. Keys exported in your shell always take precedence. Beyond that, the modes read keys from different places:
 
@@ -223,8 +220,8 @@ After editing it, run `dwb index` again. Changing the embedding model or the cod
 For the experimenter: the paired study of conditions A, B and C on pinned repositories. Run every research command from the `design-wiki-bridge` folder: configuration (`configs/`), artifacts (`artifacts/`), and `.env` are resolved relative to it. Repositories are pinned in `configs/repos.yaml`, and their checkouts live in `artifacts/checkouts/`.
 
 ```sh
-cd ~/Documents/GitHub/design-wiki-bridge
-conda activate taxonomy
+cd design-wiki-bridge
+source .venv/bin/activate
 dwb status                  # every research repository and which sources are ready
 ```
 
@@ -423,7 +420,7 @@ Long commands say at the start what Ctrl-C does (for example `Ctrl-C stops; fini
 
 | Mode | Message | Fix |
 |---|---|---|
-| Both | I get JSON instead of tables, or no progress and no prompts | Output is piped, `--json` is set, or you ran plain `conda run`. Activate the env, or use `conda run --no-capture-output -n taxonomy dwb ...`. |
+| Both | I get JSON instead of tables, or no progress and no prompts | Output is piped, `--json` is set, or you ran plain `conda run`. Activate the environment, or use `conda run --no-capture-output -n <env> dwb ...`. |
 | Both | `Unexpected error: …` | The traceback is in `~/.cache/dwb/last-error.log`; rerun with `-v` to print it, and include it in a bug report. |
 | Both | `this folder is not a dwb project` | User mode: `dwb init` inside the repository. Research mode: run from design-wiki-bridge with `--repo <name>`. |
 | User | `… has not been indexed yet` | `dwb index`. |

@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_9abe0e590043_2026-11-23",
+  "captured_at": "2026-11-23T11:45:40.844406+00:00",
+  "key": "9abe0e5900432287deb29873ff00a8a8057f45323d6dd4ddaf601963d97c9d21",
+  "request": {
+    "exclude_domains": [
+      "docs.python-requests.org",
+      "github.com",
+      "pypi.org",
+      "requests.readthedocs.io"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "HTTP/1.1 defines four request-target forms. Which form does Requests 2.32.5 put on the request line for (a) a direct request and (b) a plain-`http` request sent through an HTTP proxy? Can Requests produce the asterisk-form at all?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "HTTP/1.1 defines four request-target forms. Which form does Requests 2.32.5 put on the request line for (a) a direct request and (b) a plain-`http` request sent through an HTTP proxy? Can Requests produce the asterisk-form at all?",
+    "request_id": "ef40e596-a94c-4bcf-a919-4af8327f0182",
+    "response_time": 2.39,
+    "results": [
+      {
+        "content": "If a proxy receives a request without any path in the request-target and the method specified is capable of supporting the asterisk form of request-target, then the last proxy on the request chain MUST forward the request with \"\\\" as the final request-target.\n\nFor example, the request\n\n```\nOPTIONS  HTTP/1.1 \n```\n\nwould be forwarded by the proxy as\n\n```\nOPTIONS  HTTP/1.1 Host: www.example.org:8001 \n```\n\nafter connecting to port 8001 of host \"www.example.org\". [...] |  |\n\n| TOC |\n\n### 4.1.2.  request-target\n\nThe request-target identifies the resource upon which to apply the request.\n\n```\nrequest-target = \"\" / absolute-URI / ( path-absolute [ \"?\" query ] ) / authority \n```\n\nThe four options for request-target are dependent on the nature of the request. [...] If the request-target is an absolute-URI, then the effective request URI is the request-target.\n\nIf the request-target uses the path-absolute (plus optional query) syntax or if it is just the asterisk \"\\\", then the effective request URI is constructed by concatenating",
+        "id": "fd801d-00",
+        "raw_content": null,
+        "score": 0.47504216,
+        "title": "HTTP/1.1, part 1: URIs, Connections, and Message Parsing",
+        "url": "https://www.ietf.org/archive/id/draft-ietf-httpbis-p1-messaging-11.html"
+      },
+      {
+        "content": "The asterisk-form of request-target is only used for a server-wide OPTIONS request (Section 9.3.7 of (#HTTP)).\n\nWhen a client wishes to request OPTIONS for the server as a whole, as opposed to a specific named resource of that server, the client MUST send only \"\\\" (%x2A) as the request-target. For example,\n\n```\nOPTIONS  HTTP/1.1 \n``` [...] If the request-target is in authority-form or asterisk-form, the target URI's combined path and query component is empty. Otherwise, the target URI's combined path and query component is the request-target.\n The components of a reconstructed target URI, once determined as above, can be recombined into absolute-URI form by concatenating the scheme, \"://\", authority, and combined path and query component. [...] method = token obs-fold = OWS CRLF RWS obs-text = [HTTP], Section 5.6.4> origin-form = absolute-path [ \"?\" query ] port = [URI], Section 3.2.3> query = [URI], Section 3.4> quoted-string = [HTTP], Section 5.6.4> reason-phrase = 1( HTAB / SP / VCHAR / obs-text ) request-line = method SP request-target SP HTTP-version request-target = origin-form / absolute-form / authority-form / asterisk-form start-line = request-line / status-line status-code = 3DIGIT status-line = HTTP-version SP status-code",
+        "id": "36be58-01",
+        "raw_content": null,
+        "score": 0.46104708,
+        "title": "RFC 9112 - HTTP/1.1",
+        "url": "https://httpwg.org/specs/rfc9112.html"
+      },
+      {
+        "content": "The request target takes one of four forms depending on the method and the type of request:\n\nOrigin-form: the path and optional query string. Used for most requests to origin servers. When the path is empty, the client sends `/`.\n\n```\nGET /about HTTP/1.1 POST /api/users?notify=true HTTP/1.1 \n```\n\nAbsolute-form: the complete URL including scheme and authority. Used for HTTP requests through forward proxies.\n\n```\nGET  HTTP/1.1 \n``` [...] Authority-form: the host and port. Used exclusively with the CONNECT method for establishing tunnels.\n\n```\nCONNECT www.example.re:443 HTTP/1.1 \n```\n\nAsterisk-form: a single ``. Used with OPTIONS to query server-wide capabilities rather than a specific resource.\n\n```\nOPTIONS  HTTP/1.1 \n```\n\n## Methods\n\nThe method in the request line tells the server what action to perform. Nine core methods fill the table below, joined by a tenth, QUERY, standardized alongside them. [...] ```\nGET /api/products?page=2 HTTP/1.1 \n```\n\n Method (`GET`): the action to perform\n Request target (`/api/products?page=2`): the resource path and query string\n HTTP version (`HTTP/1.1`): the message syntax version\n\nThe method is case-sensitive. The request target contains no whitespace. Servers are recommended to support request lines of at least 8000 bytes. Servers return 414 when the request target exceeds their capacity.\n\n### Request target forms",
+        "id": "5cbcc4-02",
+        "raw_content": null,
+        "score": 0.39717826,
+        "title": "HTTP Request explained",
+        "url": "https://http.dev/request"
+      },
+      {
+        "content": "http\n\n   ```\n   CONNECT developer.mozilla.org:443 HTTP/1.1 \n   ```\n4. The asterisk form is only used with `OPTIONS` when you want to represent the server as a whole (``) as opposed to a named resource:\n\n   http\n\n   ```\n   OPTIONS  HTTP/1.1 \n   ```\n\n### Request headers\n\nHeaders are metadata sent with a request after the start line and before the body. In the form submission example above, they are the following lines of the message:\n\nhttp [...] ### Request targets\n\nThere are a few ways of describing a request target, but by far the most common is the \"origin form\". Here's a list of the types of targets and when they are used:\n\n1. In origin form, the recipient combines an absolute path with the information in the `Host` header. A query string can be appended to the path for additional information (usually in `key=value` format). This is used with `GET`, `POST`, `HEAD`, and `OPTIONS` methods:\n\n   http [...] :   The request target is usually an absolute or relative URL, and is characterized by the context of the request. The format of the request target depends on the HTTP method used and the request context. It is described in more detail in the Request targets section below.",
+        "id": "16a19a-03",
+        "raw_content": null,
+        "score": 0.309128,
+        "title": "HTTP messages - HTTP | MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages"
+      },
+      {
+        "content": "The absoluteURI form is REQUIRED when the request is being made to a\nproxy. The proxy is requested to forward the request or service it\nfrom a valid cache, and return the response. Note that the proxy MAY\nforward the request on to another proxy or directly to the server\n\nspecified by the absoluteURI. In order to avoid request loops, a\nproxy MUST be able to recognize all of its server names, including\nany aliases, local variations, and the numeric IP address. An example\nRequest-Line would be: [...] ### 5.1.2 Request-URI\n\nThe Request-URI is a Uniform Resource Identifier (section 3.2) and\nidentifies the resource upon which to apply the request.\n\nThe four options for Request-URI are dependent on the nature of the\nrequest. The asterisk \"\\\" means that the request does not apply to a\nparticular resource, but to the server itself, and is only allowed\nwhen the method used does not necessarily apply to a resource. One\nexample would be [...] To allow for transition to absoluteURIs in all requests in future\nversions of HTTP, all HTTP/1.1 servers MUST accept the absoluteURI\nform in requests, even though HTTP/1.1 clients will only generate\nthem in requests to proxies.\n\nThe authority form is only used by the CONNECT method (section 9.9).",
+        "id": "d1e0a8-04",
+        "raw_content": null,
+        "score": 0.2043419,
+        "title": "HTTP/1.1: Request",
+        "url": "https://www.w3.org/Protocols/rfc2616/rfc2616-sec5.html"
+      }
+    ]
+  }
+}

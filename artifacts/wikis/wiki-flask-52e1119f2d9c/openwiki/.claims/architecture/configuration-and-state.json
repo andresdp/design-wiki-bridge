@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:5fb3531e4709310f9b569db28424e723ea82ef8da22664fed81907884a5954fa",
+  "claims": [
+    {
+      "id": "claim_63e2b50492af48408ee3fcaa35226d7d",
+      "statement": "Flask's application configuration is a mutable Config mapping initialized from built-in defaults and supports explicit loading from objects, Python files, arbitrary-format files, environment-selected files, and prefixed environment variables; uppercase object/file attributes are loaded, prefixed values are JSON-decoded when possible, and double underscores create nested dictionaries.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/config.py#L178-L260",
+          "version": "repo-lines-v1:sha256:529d263eb9b433f47eaee13c8e557b0b188a83e102b2a6df2b3a509d21c6406f:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhYzJmY2U3MTZlYTQxZTUyNDQ3YTcwZWIwZjliMDgwN2FiZjRkOTljOTc0YTMyNDNmY2Q3ZTA4YWY3YjVhNzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiN2QyYWEyNzgwOGE5ZjkzOWM0Y2RhZGUyY2ViZTJiMjcxNGY1MzVmYWIxNTA4YjU4ZDAyMzRkMjJmYjRjZjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjY2Q2OWZmYTVmMGJjNmJkNzIyMzE2OGFlZTBhNzI3NmY5MWI0MzIwZmJiNmVmMmYyYTFjZWNiNDY0ZmM3ZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQzZWYwZTNmZDFlNWI1MDY5MTY1MjZkYjExZTQ3YTUwYmQ4OTlhMjBiYzEwOGJlZjI5YWQ0YTNjYzY4MWFmNDIifQ"
+        },
+        {
+          "resource": "repo://src/flask/config.py#L42-L176",
+          "version": "repo-lines-v1:sha256:4a018937e2eeba2d39f2181e688629afa099ceb236874b5fc312ea6f80035b7f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJkZjM0ZjRkMzhkNjZiZTk4MDE1Y2U1YjkyZDU3ZTljMzYzNGFiYWYwMWI3NWU1YWVkNTUyMjAxMzZkY2Y3NDQzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJmOTQ2YWE4MGEwMDhkZDZjYThkZmI4ODE2MDk4YzliMzYyM2RkYTFjNGM2Y2JhOWU3NzEyYWVjOGE0OTU2ZTgwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0MWQ4Y2I5MTZmNmY5YzYyMzkzOWQ5NGMxZjgzNmRiMzUyZTZiZTQ1ZDlhNjM4NTcxZjUzNGQyMzIzOWU1NDY2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxMzkwNGYzNDY4NzViNTFhODIzOWQ0NGVjZDZkNjNhNzViMjg0MzUxOWRmNzdjODgyYTAyMmVmNTU5OTExM2I3In0"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L470-L504",
+          "version": "repo-lines-v1:sha256:3e51402d37c2d17c144df8d2badb6dad25cbc8a0afaaaa8f099edbaabe7bb7e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllMGJhOGY2OGNhMzBkMWRjYmQxNDQxNWJiZTA1MWY5MTZiZmNlNGZjMDIwYWQ0ZTZiNGU0MjlmMWVlZGM0YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhMTA4NTMxZTg1YWE0ZDE4ODdkZGQ3NzhlNTg3ZDU2OGI0MzZjNmJhMTM0ODA1ZDkyNjIxOGFiMjBjYTBlYWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2Nzg0Nzk5ZjhhYmVkNDE2NjAyNWI2ODkxZjM2YzFkY2E2MzQ2YzE2ZDFhYTc3M2VmZjIxNzJhMWJkYWRiMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxMWZiMjkyNTliMmNhYzM2MGQ3MTU3MjJlYjE4ZWM5NWFmYzIyM2RlOWNmODkxOTU3YjlhZDUxMWEzMjhiMzUifQ"
+        },
+        {
+          "resource": "repo://tests/test_config.py#L21-L110",
+          "version": "repo-lines-v1:sha256:169b07d9bbedc76030b211480e284de218f906ad317e40d03d5c7691750522e1:eyJzZWxlY3RlZExpbmVDb3VudCI6OTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhNDg3ZGI1MDE3Y2U3ZWY2OTk3ZjQ3MmFmZmY2ZDg1M2Q5ZWExMWJiNTYyODI0ZDEyODMwZjZjNGU3NDUzYzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzODdiNTljNDg5NTQ0MTA5NmQzMzgyNjUyYTk2MWE1OTlkODliMTg0ZjZjZDUyNTVhMThkOGY4MjQxNTVlZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlZjk4MjQxMjgwNGJiZjNkYmJjYTY1OTJjYjUzYmNjMjg2NWRhZTE0NGRjOWUyYjAyM2FhZjlkNmI2OGQ5M2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjZDJiODMxODdhMDgzMmJhZDZlYjk1ZWMzNTg1MTg4YTM3YjY2MmY4MDI4OGYzN2YyMWZkMGI3Mjk1ZWVjNzMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c5d6d7e77a3b494c9a085d2b80f76de1",
+      "statement": "Flask's configuration defaults leave SECRET_KEY unset, use a 31-day permanent-session lifetime, and default the session cookie to HttpOnly with no Domain, Secure, or SameSite restriction; SECRET_KEY_FALLBACKS supports temporary key rotation for the built-in secure-cookie session.",
+      "evidence": [
+        {
+          "resource": "repo://docs/config.rst#L76-L181",
+          "version": "repo-lines-v1:sha256:7d702ff7b82da4232e0becd5e17f3b345d63e7552039ed24539f52918f92a8a6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJjMTRkODhmODgyMmU2NTVhMTdjZjQ5ZmEyYTk5ZjNlZGUzNGJlYjU2ZWFlNzU2NWNkZTYzMDgxZTc5N2RlZjc1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmMTUyYzFjOTUxMjc4MmVkZTc2ODQ3MDUyYzAwYTA5ZmVkZjhlYTY4ZGI3Y2M3NGM2ZWZhOWU1YzI4YmIwNmYxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyMWU4ZDg3MTQ4YWM1Yzk2NWEyYmZmY2U4OGFjMDFiNzJlY2Y3YjMyMTk5OTA0NmJhZTVlNmE5YWMzOWNhNTA0In0"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L168-L201",
+          "version": "repo-lines-v1:sha256:4c2cf81d05b897074ca458b64d2a9ee23fd1951519ac12c2bfa18946ac8c938d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzYzdiMWNjNjM5MDI1OTU2OWJkOWEwZTdiMTlhNTg2MGI2N2U1OWY0YTVlZWM2MDk3YjMwNjA1OTUyYTI3YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2NGU4MjE3NDdiOGUwYmU2ZDUyNGI5YmU2MGRkMWU1YTQ4YjIzNzQ0ZWQxMTYxOTEyMWYyYTY3N2I5NzU5M2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg4OGVlNmM3MzA2NmFiZGNkNGJkYjJkOGJjNTM2OTM5ZjcxY2M3NGNmZWMwYWRkOWQ1MzdhOTQ1YzIyNmEwOTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY0ODEzMWFjZmFiYWJkYzJiMzdkZGRhYmFiMWMzM2Q1ZDg3Y2UyNTk1ZWI3MTU1OTgzMGExZGM1MjAzNmIwYjAifQ"
+        },
+        {
+          "resource": "repo://src/flask/sessions.py#L314-L336",
+          "version": "repo-lines-v1:sha256:8d2b60733e49438a8dd9d08e7d4936633b5d952c750306fb7999ff820714dba6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmOTVmZGVlMzhiZWYwYTIyZjIyMDY1NDU4MWYxMmNlNjJhNTY5NWU0NTM3MDQzMDA1NTM3MTIzNzRmYzQ5YWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2MTM3YTRhMTAwNmYxYmYzMDgxMmUyNjI3NTYwODFlMDk5OTg1ODBkOTc1ODU5MDgxYzNkODEzZDY0YTU2YTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxNjg2OWI5NDY4YjEzOGEzNTVmODhlMDJjZDExYmQ5ZmNkYjZhMDk0NWZiMmJkYjlkZTEzMzZiZmE5ZDhhMTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9aa8c5cbc2db49d0a38bd0f9fa7a7ecc",
+      "statement": "DEBUG must be established early rather than changed after setup, and production deployments must not enable Flask's interactive debugger.",
+      "evidence": [
+        {
+          "resource": "repo://docs/config.rst#L37-L58",
+          "version": "repo-lines-v1:sha256:d720726eacc6335d840333b37e794f91a05d37eb7742f99cb8e78abf94a171a8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzYzE4NWJkMDcyZDI0YTdiNDJhMjA3Y2UzNTJhZTlhNDgwNWIyNzg0MWY4YjNmNGNmNGU4OTEyZTg4ZTE1YjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4NjRjNzM2MjU2MzAyNzhhYzUzMTgzYTVhNzljNDE4MjZiOWE4YjNmOWUzYTczZWFiMTQ0Yjk3YWM5MGQ5ZTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5YzBhMzdlMjM3OTZhOGVlMWE4NGZhZDY5NjVhMGY2MTJjZGUzMTM3YjBjYWJmMTEzNzRkOTU5NzRkYzUzYzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhOWI2ZDVlNGI0ZTk4OGM3ZDdkNGU3MTdiMjdiMjFjOWY1ZGVhYWZmYTlkYTU5M2RiODE3YThmZWY4OWYwM2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_04f5d99c7fc748f7abf3ef3ede22aeab",
+      "statement": "Flask separates application-root resources from instance resources: the default instance directory is discovered beside the package or module, an explicit instance path must be absolute, instance_relative_config makes relative config filenames use that directory, and open_instance_resource permits writing while open_resource is for application-root resources.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L361-L391",
+          "version": "repo-lines-v1:sha256:00f71580a71772bcca486bd756ebce5f0c04a676f8ca00b98c21bae29a2aa255:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyM2M4N2ZiMGNhOGIzMTk0OGZkYTVlZWU0OTJlZGU5M2VkMTc0OTEwNjExZTlmODMyOWNjM2Q3ZDhhNGMzOWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0MjhiZGUzZTIxZjZlN2EyMjQwZWIzMjc2N2QyYzdhMzZmZjI2NmUxMGQ0ZDA4ZTg1ODkyNGFlM2UzOTYzYTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyZTE2M2UzMzg5OTMxMWFiMjM2YWQwYWQ5NWJkNDNkMWQ0NThhN2NiYzczNDY0MmUzYTcwNDE2ZGQ0NmZjZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjOTBjNTMwZDExNjVmZjRjOTlhMjJhZDRkNTA2ZTgzM2MwN2MzYTdlYWRmYzYwYzkxZmFiNTdhMmYzMDMxZTcifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L300-L325",
+          "version": "repo-lines-v1:sha256:813bc16068a6ff5d3a6d552a5dca29b579dba2a76d6a3a3652955ad70a62c6df:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2ZjljMzcyMzM0MjhjMDU3Zjc3MTI3YjgwMDkxN2U1NzBlN2I2ZTJhYTJiM2EyM2M3ZDZkN2M4NGRiNDA1MjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmOGIzZTlmYTE2ZDRkYjQxZjY1NGVjNzE1ZWJlOWUyZTk0NjE5NTkwYWU5MjMzOWQyNGUyODdjMzczZjE0ZTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmNjU0Y2E3YjgwMTJjZjRjNWNjYjJhNzlhZmViZTMyZjdkNTdiMTEyOWE0MjQ0NTQyMjkwZWE5ZjY3MDNmYTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3YmNlYjQ0YjNiMjk2OWE1ZmRkNmM5ODVmZWI2NTVjMjE2NWIxYjkzOTAwODkwMjRjZmM1NzljNGYxZGI2OTEifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L470-L504",
+          "version": "repo-lines-v1:sha256:3e51402d37c2d17c144df8d2badb6dad25cbc8a0afaaaa8f099edbaabe7bb7e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllMGJhOGY2OGNhMzBkMWRjYmQxNDQxNWJiZTA1MWY5MTZiZmNlNGZjMDIwYWQ0ZTZiNGU0MjlmMWVlZGM0YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhMTA4NTMxZTg1YWE0ZDE4ODdkZGQ3NzhlNTg3ZDU2OGI0MzZjNmJhMTM0ODA1ZDkyNjIxOGFiMjBjYTBlYWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2Nzg0Nzk5ZjhhYmVkNDE2NjAyNWI2ODkxZjM2YzFkY2E2MzQ2YzE2ZDFhYTc3M2VmZjIxNzJhMWJkYWRiMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxMWZiMjkyNTliMmNhYzM2MGQ3MTU3MjJlYjE4ZWM5NWFmYzIyM2RlOWNmODkxOTU3YjlhZDUxMWEzMjhiMzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5092c8d19723410987d3c6d27cc2b6de",
+      "statement": "The SessionInterface contract opens a dictionary-like SessionMixin session at request start and saves it after response generation; returning None selects a NullSession, and custom backends must account for concurrent requests without relying on open/save ordering.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sessions.py#L101-L156",
+          "version": "repo-lines-v1:sha256:56419c9737e1553cc4bb4eb3bf62cb0124de041abb2265a2b8ce43647c69cb9d:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2YTcxNTI1NzJlZTg0ZjEwOTA2Yzc0YjlmMmE5MjQzNGRkYWIwZTNjNDI4MTNiMDRlNTk3ZWZjZWM5NTFiMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyY2MyNTA1ZDVlM2M1OTBmNWQ5MGFmNWY5YjM3N2Q4NGFiZWI3Y2YyMjRmZmU3MzNkMzZiNmU1NDIyOWJkZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiZDM2ZGIwYWZjOWU2NGViMzVmMzVmMDQyMzI3ODMxODlmOTZjOWE1YjUwZjU1YjVhZWFjM2Y5NjBiNWM3NTgifQ"
+        },
+        {
+          "resource": "repo://src/flask/sessions.py#L181-L279",
+          "version": "repo-lines-v1:sha256:5e105f51a63bd40371c2f9d6e900e7df2e8c7ec5c50e632cf7a4070a08270681:eyJzZWxlY3RlZExpbmVDb3VudCI6OTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzNmRkMTlkYWQ2YmZmN2FhNTQxZTYwZWM3YWU3YTVjMWZmZmNiNTJiMzMxNDY2MmVjYTUzZTAzYTExYjAxYTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0MTNlOWUzM2I3OGFlMTcxODZlMDNhMDFmNDEwNGMxZjRjMzg5MjQ0ZGM0MjRjZjgwM2NiOGUzZWZjMTVmZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlZTZhNGQ1NWNiODNkMzVmYmYyMDM0MTJmZTZiMjNlNDViZmJkOTNiOGQ0NjFmZDlkOTRmZTg3ZjMxNTA2Y2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhOTNjMzMyOWEzZmM1M2VkNDBkZDQ2YWY5YTc1ZjE4MTI0NDZmMWYwYTMyMGI4YTI0MzY2OTI3ZTQyNGVlZDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_55a59486d81745a4bc2f425093976b40",
+      "statement": "The default SecureCookieSessionInterface stores a tagged-JSON session in a browser cookie signed by itsdangerous with SECRET_KEY and optional fallback keys; absent keys produce a read-only NullSession, and invalid signatures produce a fresh session rather than trusted data.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sessions.py#L310-L363",
+          "version": "repo-lines-v1:sha256:2b457d6669764b0fd2dbfe25aaa9f26d39da0b78ecc44a1ae5c18230f67a7f17:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2M2YwZjU0NDZhY2M3NjI5OGNmMDU4MjVhMjI1NDExMTExMjIwZjRmNjQ0YTVhOWNjZDliMzJkZjY5M2E3YjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMmZmODA5NTA5ZGZhNTQ5MzkyN2FlNDc5YjE2YTQwNjczNjMwMjAyYjhlNDhlYWQ3NmM0MjFmNTY1MzU0OTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFjM2JlOGJmNGFlN2RlMTg1YzFmZjE2OTc5ZWY2MjVmY2JiZWVmMmRlNzBjNjBlMzQ4ZDI5MzNiMjYyZmRkNGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJlODNmZTc0YmJkOGI1MmEzMTk3MGU2ZmQ3MWY5MzkwMGIxMDJlOWM4OTY5ZjdjZWI0MzEyNzdjYmM0MTIyMWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f820e33a645b468eaf17228a2eac048b",
+      "statement": "SecureCookieSession tracks access and top-level mutation, adds Vary: Cookie when accessed, writes changed or refreshed sessions, deletes changed empty sessions, and does not automatically detect nested mutable changes.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/sessions.py#L236-L255",
+          "version": "repo-lines-v1:sha256:b5664a6dca65e9865b70019e8a4dc99be5c19eea04ca03f95f5f424e218ee4c4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNiZGQ5OTE2MjNkYzcyYzJjMTVjMmYzZjAwNmFlMjJjMjgxN2RiYTgyNGQ2ZjhhZGJiYjVjNWE5NWQ3NmRhMzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3NGQ0Mjg2ZTk3NDhiNjE3NGY0Yjk0YzBhZWI0ODYyZjA2YzY3YjQ5NjJiOWU2MjAyYzNiZGEyMTc5ZTU2YjgifQ"
+        },
+        {
+          "resource": "repo://src/flask/sessions.py#L364-L399",
+          "version": "repo-lines-v1:sha256:d712af5cb57a35209860f7900f45a20f8f8a0f3a1fde8d1217d43acee287c97f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMDdiYTM2YzJhYTgzNjkxMzYyYmM2MmVkMzUzZmNkMGQwMmRkYjZlZjU4NWE4OWY3ZjM2ODYyZmE1MWIyYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZjBjZjg2NGNmYmRiMjk2NzBkOTQ2NmY0OGYwMWY3ZmMwYTM3OGFkYWIzMGIxMGM3N2RiNTJiZTk2YmQwZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkNWMxYWQ1ZDQyYzFmOGYzYzc0YzUzMGM3NmQ5N2EzNDY1ZWEzMmJlMzAzMjM4NWM4ZWQ1Y2FjNWMxNGU4MTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/sessions.py#L40-L98",
+          "version": "repo-lines-v1:sha256:bb093c77df9bc0c38791531a51ecb1dda5c0034d06e8f5074f639adfa8554c88:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3NDQzZDhhNDMwN2UwNzMzNzEwY2RiMDRkMzIwOGU1NGUzYjk1NjJiOWU3MGQ4NjExOGFjZDU4OWRkNDM4ZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY0YjE2ZDdhNmI4NzZkZmYwNTM0NjdjNzQwZGY3MDAwNjBlMmRkYzdlM2Q3ZjNmOGE1ZjNhZWI1ODQyZmQ0MWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMjBlNDU5ZTEzOGE5Yjg4ZDQ0ODNmOTBkMTBkNzJmOWQ1NWEyNmRiNjRkYjdhYmFiZDQ5NWU3ZjI1ZWFmNTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a7103a771ab44e52af76ef253dc8239c",
+      "statement": "Flask's Jinja environment uses a dispatching loader that searches the application and registered blueprint loaders, installs Flask globals, applies context processors while preserving explicit view values, and keeps request context during streamed template generation.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L410-L445",
+          "version": "repo-lines-v1:sha256:26078bdc8a2ce6f6285640626d42e4d47cc2afd6f0879624041512fdae180e3a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5ZDM2N2I0MzIwYjU5OTc0NjYxYjBjNjYwN2RmZDY2ZWRiMzdjYjE5NTU4OTBiMjk4ZmZhNjdiMWE0NGUwMjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllZjM0MzU4YTg3MjdlMTFjNTk0NDFiM2Q1MjJjYTFmMzEyNDM2MDA2M2E0Njk5MmZhNmY3NGYwM2FlNTc2NjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0OTIzOTcxM2ViODQzMjk0YzQ1YzlmMmI2Yzc5MmE4OTk4MWE5ZDAzZTRiZTJlMGVlZTRkYWI4NmFkYjJkZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzOWMyOWYyMDg1NjUzOWYwN2EyMjExYTZjYTM2Njc0MGMyMTU2ZGVmYzg0OTUzMmRlMjJhMjc1N2E2ZWQ2ZDkifQ"
+        },
+        {
+          "resource": "repo://src/flask/app.py#L520-L549",
+          "version": "repo-lines-v1:sha256:2fac9572686defa7d1c17104959429105948918a3d1a39c8d5eea146aef543f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlNGZiNzM2MmE1YzEzNTJlM2Q3MTZhZDg0MWMwYjNiZGMxY2M5MmY1ZWUxODRmM2I3MDU4NWY5MmEyNjlkODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjZDkwNTEzZThlY2I5NTE2NjBmYTdkMzExNTg0ZGYwZjNmNDAxN2Q1MDM1NzBjOWIwNWM1YjUxMTA3NWJmYzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVmNDFiMzFmMzc2NTRkOTM2ODg3MTY1MjYzNzNjNjFhOTIxN2MxY2FiMmU4NWU5YzRmZDAzMWQ2NjE0YmY0MWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4OWM2YmJlMjI2MzA2NTE3ODk5NDFjYWExNzFiYmE4YzFlODc3NDlkN2QxMzFiOTQyNDk4OTM2ZGRkMzAxYTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/templating.py#L125-L219",
+          "version": "repo-lines-v1:sha256:9a4f44b3a7eef90875755e2042999bb522fa9ed38e4bba08b70c1a2ea913e78d:eyJzZWxlY3RlZExpbmVDb3VudCI6OTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2M2NiYzEzYTQ4NjFkOGIxNzhlNjJhNTE1MDE3MWNlNWEzYzhmYzdlMWNhODEwMmUwNzUyNTMxZDY2Mzk5NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlkZTM3OWZjNGUxM2MxODc3OWU5YWJjOWY1YmY1NmViMWM4OTVhMmMxYzM2NGVlZmMxNGVkY2Y2OWUzNzRlYTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/templating.py#L31-L119",
+          "version": "repo-lines-v1:sha256:d91a65aa3235211b7c6ee58139ec1217fde43d545784a0ce779befc620517bae:eyJzZWxlY3RlZExpbmVDb3VudCI6ODksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNDdkMzY0ZTEyZGU1MWU1MjdiNzZkMDY2ZmQwNmVmYWZjODMxN2RkYzNhNDJkYWY3MTgwYmRjOGY5NTZlNTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlNzI4MTE0NTllNmZkZDk3OWQ0NTAzNGNhMWFiYzVlNmZjYzVkMTI2NjQ1NmYyN2RhZjUwZDRmOWI2ODI2NjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmZjc1ZTc0Y2NlN2MwNDExMmMzZTBjMTMyYzc1MGEzMWE4ZTJlMjQyNjM3N2VhOWJiOTg4NWRiODAwMmM5MzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1YjlkMTNjNTAzZWU2MWViNGFkOTk1MWJmNDcxOTQ3NTYyNTE5YWE5YzEzNTc1NmJiZDk2NTg5YWY5NDhiOGEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_68b6984ba42e456a9b306988437e3f3d",
+      "statement": "Flask's default Jinja autoescape policy covers HTML, XML, XHTML, and SVG filename extensions and enables autoescape for string templates without a filename; disabling or bypassing escaping must be treated as a security-sensitive operation.",
+      "evidence": [
+        {
+          "resource": "repo://docs/templating.rst#L18-L30",
+          "version": "repo-lines-v1:sha256:cb49b2ba2e38d28f8b09b85e457f5968694651f5b74ff215933bcf92ea42cb0b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkMTU5N2ZlMDEwZTMxMzIxMWJhYWUzYWUwOTY2OTdiYTg3ZTVjYjExMjJiODM1OGEzNWM5MTM1OGJlZGRmZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjOThkNzVlNTQxMjc0MmQzNGEwMzg5N2RjODBiNTU4NWE1NTIyNjRkYTQyMWVmMWFkOTMxMWZhYjI0NTljMjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhMWU3YmEwNjhjYTlmMDQ4MGI1NjY2MzU3YjgwYzUxZDM2MGEwZGRiYTk0N2VjMDc2NTM3ODg0NTc1ODE3ZmMifQ"
+        },
+        {
+          "resource": "repo://docs/templating.rst#L94-L135",
+          "version": "repo-lines-v1:sha256:9d3ea9a9cf4f4722bbd3d02beab03c287ab60d3e5b8cea4c291fa120cb561d5e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxNWVjNGZiYWJjZTUzNDBjYjg4NDZmZjdmNWNmMWFhMTdkZmFmMGI3ZmExNGZlMjM0OWI0NzE2MTI2Y2UxMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMGZmZTIxY2Y0OTEyNDA0ZWU3MWYwNWNjZWRjYzExNDlhNmRiNzllNjZhZDZlOGJjMzBjMDcwNDcxODEwMDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4OWRmMDMwNDA4OTM5ZjExMTczM2I3Njk3NzhiN2UxMmRkMGNjNjQzMTM4ZTBlOGZlMGNiNjA5YTkwM2YzYzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlYjIwMGMwODA2MmEzM2UxNDliOTlmMzNlYjBjYzk2N2NkNmQ3ZDA5OGQwMDBkNWE2OWNmNmEyMzY2ZjlkNmUifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L536-L549",
+          "version": "repo-lines-v1:sha256:6052f9102c175aba4305398833561fc64ecfcde2f70ec18770e202bae5030029:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhMjczNjhjMDcxMjFhMTkxOTAwZTk4YTM2YWZmZDE1OGEzZmY4NDIxZTkxNTc5ZWJjNzhiNjQ3MzkyMmUxMjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzZDAwY2YyNzA5NjRkNDRhMTNkZmFjODc1MmIwOWZjYzQzNWIwZjE5YjMxNmFiY2Y4MWE3YWE2NGJiMTIyZDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlZThkOWMzZWNjNDk0MDIzOGM0MWViOWUzNzllZDAwYWIxYWM5MDQyZTMwNGY3ZTNiZGM2YmFjNGQ2MmYwOWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkY2NjOTBiNzhlYjBkMzZlNzI1MzQxM2YyNGM3MDJmY2EzYmM5YjMxODQzOGE0YTgxOWIyYmIxM2NhZGE4MTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3468892d8f1c4f98a0bf12bea22b6efd",
+      "statement": "Each Flask application creates app.json from json_provider_class, and flask.json convenience functions plus jsonify delegate to that provider inside an application context while falling back to Python's json functions outside one.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/json/__init__.py#L6-L170",
+          "version": "repo-lines-v1:sha256:e755e0a40623fae74797d9708d1fef4b4a370b73c6bda5582b2985046c7a72f4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTY1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIxYTY5YjgyNGI0NDJiYjk5NTJiNTUxNTRlZTRjZmJiMGUxMTM4YzQ3YWU3YTIxM2M0MjZiMWM1MTIzYjYwODM3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIyYmI4MzQxNGEwZjUwYTg2ZWMxYjNiODczMTEyN2Y1YTgwY2Q4OWNkNjY0NmY2ZTE1ZWNiYWRlMzhiNDkxNzhlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlOWQxMmI1MjQzMjBhNTZhMjc0MjhiYTFhYjU2YTZmOGE0ZDJlNzRmZGUwY2U3MzFmNWQ4NWU5MWM3ODkwOTlhIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        },
+        {
+          "resource": "repo://src/flask/json/provider.py#L15-L113",
+          "version": "repo-lines-v1:sha256:49c96b40b97660b02f578116270b109186b6d709eccff8de257ee32ebf0d96cb:eyJzZWxlY3RlZExpbmVDb3VudCI6OTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyOThkZmIxYTEzYmI3N2NhYjA3YTM2MDM4NjI0N2FlOTc1YjIwNDVhOGFjNGNlNDc2MDg4NTI5YTI2M2E4ODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkNTk0NDk0NWEwOWE4ZDI1OGNlMjcyODMwMTAxMGFiOGRkNGQ2ZWNmZjY0MjlhYzk4ZWRmMjliNjdkMWZkNTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhMDFmYTIyYTNmYTBhZDMwYjNkMmFlYzM1ODdkYjdmZjRkMTY0MmVmYTFlNDczYTA4ZGZjYzg1NWFjZTgxZWEifQ"
+        },
+        {
+          "resource": "repo://src/flask/sansio/app.py#L325-L342",
+          "version": "repo-lines-v1:sha256:058fa1b44ccc2068e5f75cb7b83f406ec37aa2d124b85b730b8d0afbd4b674a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmOGIzZTlmYTE2ZDRkYjQxZjY1NGVjNzE1ZWJlOWUyZTk0NjE5NTkwYWU5MjMzOWQyNGUyODdjMzczZjE0ZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllODNiZGM1NDE1MGY0MmQ5YzMwOWM4MzVkODllMzRkODAwMDhjY2NkZTAyMDViMmRhYzEzNTE5YTAzNWJkZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU5OWUyMTBmZjBmNDFhMTE4NWU4ZTM3YTcwMzM0ZGM2MWMyZDBiNTcxNGIxMzdhZmI5ODFlYWUyZTY3NjRiOGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVlZmQ1MjFkOWIzZTNhMTUzNjY3NTFkYmQ4ZGQwMzYwODNiZTVmZDliNGZkNmQ4NWVlYzAwNTgzNTY1NTk4ZTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_06a0ba5ae4a54627a2a5976928af8127",
+      "statement": "DefaultJSONProvider uses Python's JSON library while adding conversion for dates and datetimes, UUIDs, decimals, dataclasses, and __html__ objects; its response method emits application/json and controls compact versus debug-formatted output.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/json/provider.py#L116-L215",
+          "version": "repo-lines-v1:sha256:e4fb3f6f8b8fdbfe3fd14b632d86ad81733ddadac3a858986cf08e66e6bc998c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlOTdkZjA1MWEwN2Y5MjJkNzQ2MDliZmUzYjY2MTg2NTg5NjlhYjAxNWVkMzE3NDBjOGIxMTZlOTBkZWQ2NDlmIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI1OTA5YTUzYTYxOGQwMjhlMWQzMDAwYzBhN2FiY2VlY2JlNWZiMzdmNGU1MTFlZmU0NjY0M2ZhZDZlNjY4NzJmIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzODc3YWU5NGVmMTNkNTBkYzkxNWMwYzQ0NTBmNmRjMTAyN2U2NmJhNWY4NjE2MjI5MjZlNTI2NDlkOTZjZTlmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        },
+        {
+          "resource": "repo://tests/test_json.py#L100-L184",
+          "version": "repo-lines-v1:sha256:3a82a76ba147899bb26efad16b6daabf954b1dbcafc42685fc55dd1f5b64ffef:eyJzZWxlY3RlZExpbmVDb3VudCI6ODUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxYTI0NDFjNzI1NjYyMDBlY2Q3YzkyN2FhZjViNDA1YjY0YTBkMzE4ODJiYzcwM2Y0OTViNmYyNjAzYTNmZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJkOTRmN2YwNjNjODk2MjNiN2E3ZGQ5NzVmNjUxY2RlMTAzOWFlY2E2YTAzOTAxZjQ4ZTVlNDEyNWMwNjY3YTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhNDdiNmZmOTBhYjAzYzY3ZjA5NjMxNmI4YzZhNDYxYmUzMTYwMDgzZTM5YzhlNjdiNmEwMTljYWZkNjk4OWIifQ"
+        },
+        {
+          "resource": "repo://tests/test_json.py#L39-L57",
+          "version": "repo-lines-v1:sha256:23dfd0da1091f4261f2273cac7c7e3a450a429f9d9f8975380616ea90c2ca832:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzOGQzMjVmOTZjMjMxMDg5MDEzZWNlOGIwZDRhNjhkNzJhOWNkODI1NGNiOWM0ZmI2YjIwZDAwZjRmYzU2YTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmZGMyMDg1ZTY2MWRjYTJjNzY2NjViMjc3MWNlNDZmZDNkMWZkZDcwNmMwNmJjZGNkOTU1YjA5N2Y1ZWJmY2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyZjlhNjYwN2Y1NGQ1YmRjMThlOWY1ZTQzNDE2NmM0MjM5YWI2MGRjNTdjMzUzMzgyODYwYmZhZTRkNWFkYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ1YWEzMWI2MWM5Nzk4Y2Q0YjUyNzVhMTJmZTJhMjg0NDQyMDIzNDdmNGM0ZDdiZjY5ZDU1MThlNjI5MjliN2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9aad610c8b4d452095b0347276ed30a4",
+      "statement": "JSON behavior is replaceable by subclassing JSONProvider with dumps and loads implementations, setting Flask.json_provider_class, or assigning an app.json instance; the provider is also installed as Jinja's tojson serialization function.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L410-L435",
+          "version": "repo-lines-v1:sha256:0e5cfd1ed957920a5b2e7d5900bcb58459f59f8c9f9eee1a31615a264d27213b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5ZDM2N2I0MzIwYjU5OTc0NjYxYjBjNjYwN2RmZDY2ZWRiMzdjYjE5NTU4OTBiMjk4ZmZhNjdiMWE0NGUwMjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxNDcwODhmMDEzYThiMmExYTZmMTJlYjg2NThkMGM4ZThiOGIxMDIwZTAwYmFmNTI2MzU3ZjFlYjkzMTdmZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0OTIzOTcxM2ViODQzMjk0YzQ1YzlmMmI2Yzc5MmE4OTk4MWE5ZDAzZTRiZTJlMGVlZTRkYWI4NmFkYjJkZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlhM2RiYmU5NTQzYTYzZTZkNWIwMTY0MGNlMDQ4YzUyMzhjNmFmZTAyNDgyMmQ1ZGZjNjJjYzAwZGY3OTc1M2MifQ"
+        },
+        {
+          "resource": "repo://src/flask/json/provider.py#L15-L31",
+          "version": "repo-lines-v1:sha256:fff3dc084b809005304515c63bf52c23df027303857ae583152584b157000191:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkNTk0NDk0NWEwOWE4ZDI1OGNlMjcyODMwMTAxMGFiOGRkNGQ2ZWNmZjY0MjlhYzk4ZWRmMjliNjdkMWZkNTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMxOGFiMWRhZTBhMjNkNzBkZTQ3MmVjZDViOWZlYTMzZGI4ZmM4NWU5ZmRkMDBkNjMwYjZkNGI3Yjg3ODhjMWQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T13:38:32.140Z"
+  }
+}

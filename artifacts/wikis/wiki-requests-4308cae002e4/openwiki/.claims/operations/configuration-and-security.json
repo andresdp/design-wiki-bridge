@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:23d7a60ec091d8efbc5999eef500e088218a1f8bee36b76e7f3c3fbccc3fbb53",
+  "claims": [
+    {
+      "id": "claim_11710f0ea78d4b72a3a3534045ef6574",
+      "statement": "Requests requires Python 3.9 or newer and declares runtime dependency ranges for charset_normalizer, idna, urllib3, and certifi; the optional chardet extra is constrained separately in setup.py.",
+      "evidence": [
+        {
+          "resource": "repo://setup.py#L65-L97",
+          "version": "repo-lines-v1:sha256:6055a57c85b733241dc11c87eae898ef4138af4b3142bd224bb6e77e88a521c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjMzRiZWEwYmE3YjAyOWZkYzhhZTYxMzZkZjhkNTRhYTExYmUzNjVlZjE2OTY4NGI5MjczMDQwYWUwYjU3YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNmM1YTNiYWVjYzY3NTE5MzQxM2YxYTg2ZWJiZDlmOGJjMzViMTY2MGRlM2UzNjNiMzA4M2FhNWU0Y2VjOTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5YmJiZTFjZTIyNmM1ODc1OTVhNmQzOWE0NjAyNmRmMzcyOWVlOTVhYzlhZmUxNTAzYmUzNzA0YjQzYWI2ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3ZWYxMzUyYTk3NDJhZjlmMDAzODZkMjVmN2VkM2FhMzljM2Q5N2FkODgzMzQ5M2QwZTg0YTA3OWU0MDkxMTcifQ"
+        },
+        {
+          "resource": "repo://setup.py#L7-L44",
+          "version": "repo-lines-v1:sha256:90d3e63973c502b94809fe80616179e04fd3e53d1286b700c6bb73ec9e06ac01:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxOGJkNjE2N2VhNGZlZWU2YTRhZGZjZWM4ZWVkNTNiYTg0NTdjZjU1YTQ0ZmYzYTkzYTZlZTc3YTE1YTdkMmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMDYxYWU5YTEzYTQ5ODIzZGNhODYyMzkwNDE3ZDFhYzIzMGMzMWI4MDA3MGMyYThiNWZlY2ZlY2NmMjk2NzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwYzE2ZDA0YmMxZWRmMTJkNWM3MDkyNjNhZmIzMzQ3MDhiMGVmYjQxZmNhNmFmMTEyMmMxNTI3MzE2NDY2MmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8bbd323f800b4b028bfe2eeb3d933566",
+      "statement": "At import time Requests checks urllib3 and character-detection dependency compatibility, emits RequestsDependencyWarning for unsupported or missing combinations, attempts a PyOpenSSL SNI fallback when needed, warns about old cryptography, silences urllib3 DependencyWarning, and installs a NullHandler for its logger.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/__init__.py#L177-L184",
+          "version": "repo-lines-v1:sha256:ecc5301ea07a07ddf98d4b8bd622b3f0b2a36f92f5ba941236e17e67977acc8a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDIzNTE5MDdhY2Q1NzRlN2NhMDVmODkwODhjM2Q4NWIzOWM3YzVjZDk2NWM1ODE5MjUzOGY1ODRjZjcwN2YxNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzZhZWU5M2YzNDA5OTYzMjczNGI4Zjk4ZDM2OWI4MDJhMmE1NTBhMDE5MjE0YjI4ZjczMDMyZWNlODhjNjMwNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGFmZDViNjYyNTY5YTlkYjkzNDhmNjQ3OGZiZjE2NDk3MTFhYTg5YjcyNzIxOTY5ZmZhNWE4YjYwZGYxNzlkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://src/requests/__init__.py#L38-L151",
+          "version": "repo-lines-v1:sha256:4e7b6d8813450309eb41e9d2b57790925631954b13b1b59c95e5fded57d8455b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJkZTkxYjU5NDYzMzA0OGY2ZmE5ZjdlMTQ2ZGEzNzk1MWExOTI1ZTA3YjliY2Q4ODM1ZDNjZTM2MmM5MmMzMmJiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlZTljNTk2YTNkYWViOWMzOTkyNzViODcwMjBjNjkzOTVmOTQ2ZmFmYjM2ODc3OTU4ZjcyOTczODhmNjcyODFhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiMzdiODAxMTQ2OTEwNmRhZDUzMzU5NTc5ZDc2ZGM3YjJmMjYxMGVkMzcyMGEyYWJhODlhYjEyM2Q1MTQ4MzQzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0NThjZDA1NDU2YjZiNjU5MDk4OTdhNzdkZTdiY2JlMjAwMDY5MTQyMDc0ZGEyY2JkYzU2MWZlOTNmMzQ2YjU5In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_5d491f96fc6947e08bb027ffe4dfc8ef",
+      "statement": "Session.trust_env defaults to True and causes request preparation and environment merging to consult ambient netrc, proxy, and CA-bundle configuration; setting it to False disables those environment-derived integrations.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/authentication.rst#L39-L54",
+          "version": "repo-lines-v1:sha256:248c09886bf7f1944d1fda7f1957bc0b66abcce347e1e95825c5b4838ff7577b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkYjE0NzAzZWI0M2Y2OTVlYWIzY2U0NzJhMDEzMDY2OTQzOGRlZDcyMGFjZTEzNDMwYzQzNDczNzVjYTVlZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4ZjMwZTFhNDMzYmY0ZmE4MmI0YzExMjM2YzU4YzQwMGU0NDM1ZjlkNWY1ODk4ZDgyNTAxZGU5NDc4MTlkOTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1YTY0ZmIyMmU1NDViMWJjNGNhZjg3MDVlYjIwZTFhMDExNGU0ZjE4MjA3MzU2NDY1MTg2MmI0NmZhNzk0ZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2NGEzYzE5MzhmMWY1MmJhNWU3MzdiNmIxODQyNGI4Yjg1MmZkMTg1ZDEzYjU3OTkwZTZjY2NkMDBlYzJhY2EifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L431-L447",
+          "version": "repo-lines-v1:sha256:5f8564edc6db309976c4f23df2f4d02de1bf16098609c494761a1bddb61aeda1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiZTcxYTIyMGEyODkzZWFmYzFlMGQzMTQ1ZDk3MDFhYTJiMmE2NTgwMmNkYzA2MWJlMTRiZTUyOGFmYWFhYmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxYjc4ZjIyZDY5MWFjMjU0YThhZTAzMjZkZGUzMDIwNmU1NzA4YzY3YzlkMTFhNWZjYTA5M2VhNWM3MmIzNjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0ZDc0ZjJmMzcxYjVmNTQyZWNmMzM1ZGQ0ZmFlOGJjZTEyNjFiNDg5MGRhYjAyZTBmZWViN2E5MzIzN2U0YjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhNWY0ZjA4NzcyMWRiMGNmYjk2YzQxMDhlN2FkOGQ3NTYxZjM1ZWE3YzdmMWE4NTMzNzE2OWU0Y2ZjYTVhY2MifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L467-L489",
+          "version": "repo-lines-v1:sha256:d9f0f1ad6c94ced7f9c8129be8cd489c88cbcaf33d85530ff5be0b3790cbff93:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3NzViMGRmZmMzYWQ4NjBkZGY2NjcxMjM5OWY1NzljMDA0YjIwYzA5MmEzMmM0MGRiN2FhMTIxZGZlYmQ2MzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1MzBkYWI0M2FjZDU5YTViYzUxODA3N2VlMDM5MDQ2ZWEyZmM0ZmJiZjdjMzZjZmY5ZmQyNTVlYzBkM2IxNGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3OGMwNTc2OGEwZTg1YjcwYmU2YmMzNThiNzg2ZTNjMTJhMjI4ODcwZTIyMWMxMGY3NTM2MWYyN2FmNThlMzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyODBkZjRjNDAyY2MyMTUyNDQxNDJiMmI2MzYxYTQ3MTAxM2IxMTU4N2Y4OWYyNGIzNjBlMDQ4MTkwMzdiN2UifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L750-L782",
+          "version": "repo-lines-v1:sha256:9a13ccd80d5f878cb2088a98977f4297967c15a52cb1c4a15fbda18ddeefea01:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2ZDE2NjBjNDNjODJjZGM0NDkyYTgxYTk5ODM0OGI2M2MyNjRmMmY3OTFmNjBmMThlN2Y5ZTE2OTI5NzQ0YmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1MGIwYjU3MGEwZjNmNDdkYzY1ODJhZWQyZWY4MjA1ZTA4NzM5MDM2ZDUyOGM3ZmViYjM3ODhhNTNmZGJmODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzYzAwMWY4M2ZkZTY0NGZkNDdiNTM3ZGVkNTJiYjM1MGI5ZmExNTM5Y2Q3MGQ5M2ExYjZiMGFkZDM0ZjI3YTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fd8325b829024d3485a944c7ee7ad605",
+      "statement": "With environment trust enabled, REQUESTS_CA_BUNDLE takes precedence over CURL_CA_BUNDLE when verify remains True or None, while proxy settings are merged subject to no_proxy/NO_PROXY bypass behavior and explicit settings.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/sessions.py#L750-L782",
+          "version": "repo-lines-v1:sha256:9a13ccd80d5f878cb2088a98977f4297967c15a52cb1c4a15fbda18ddeefea01:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2ZDE2NjBjNDNjODJjZGM0NDkyYTgxYTk5ODM0OGI2M2MyNjRmMmY3OTFmNjBmMThlN2Y5ZTE2OTI5NzQ0YmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZGUyNTg3MTk2MTQ5MjYwNzFjOGZiMTlmZDg2NjE1MDU1NWYxYjAxMzU0ZjhjZDE2MDNhMTA5YTdkZGFlNDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1MGIwYjU3MGEwZjNmNDdkYzY1ODJhZWQyZWY4MjA1ZTA4NzM5MDM2ZDUyOGM3ZmViYjM3ODhhNTNmZGJmODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzYzAwMWY4M2ZkZTY0NGZkNDdiNTM3ZGVkNTJiYjM1MGI5ZmExNTM5Y2Q3MGQ5M2ExYjZiMGFkZDM0ZjI3YTAifQ"
+        },
+        {
+          "resource": "repo://src/requests/utils.py#L816-L856",
+          "version": "repo-lines-v1:sha256:e23e79dd48ea3813d86988e2f30698bfb30703eaca96607e10e103e6cf0f2f84:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5MzBmNjljZmQ4NTU0NGU2Yzg2ZjM3Yzk5NmU4ZTc3YTJkZGVlNTZkN2M0N2Q0M2Q1Zjk3YzE5YmU1YzZiNzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjMWI3MzY4ZjdlYmEyNmRlMDQ2MjZjODY5ZWQ1NWY5Mzk5ZWIyZmQ4ZTdiZGYyNjRlY2Q5NWE1ZjhhOWFlMzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUwYjIxYmY4OTVmYWUyZDczOTIwZDkzMTc4Y2ZkNTg0MWNkZjhmOTUyNDUxNmM4YTU2NTg0MzZhNGFjNDhmM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZlNWQ3OTQyNTVmODhmMDBmMGQ1NGM1YzI5YjU3ODg4OTkyY2JiMTM5YzIyYjQ3YzhkMzk3MTUxMDg0OTdjZmYifQ"
+        },
+        {
+          "resource": "repo://src/requests/utils.py#L856-L884",
+          "version": "repo-lines-v1:sha256:dad367f6ef7a5f9e7f374aa16a9d86013402f91b88270f012144a89bce484052:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjMWI3MzY4ZjdlYmEyNmRlMDQ2MjZjODY5ZWQ1NWY5Mzk5ZWIyZmQ4ZTdiZGYyNjRlY2Q5NWE1ZjhhOWFlMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZhNWE3NTBkZDkzM2NiMjUxMTA5ODNkNmU3NWNhMmM1YTE3OWNhYjUwYWIyZWMyZGY3OTI4MGQxMzJhMGY4ZTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg4ODBmMGE3YTgwYzcyYmJlYzg5MDc1NDAzNzk0NGQ0ZTliNzBmNGE3Yzc4ZjlhOTkzNWExODgyNjZhMThlN2YifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_abe19ccf5a6c4bb8b6cbb5a3e75ce728",
+      "statement": "TLS verification is enabled by default, uses the certifi CA bundle when no explicit bundle is supplied, accepts a bundle file or rehashed certificate directory, and raises OSError for missing CA or client-certificate paths.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/adapters.py#L280-L331",
+          "version": "repo-lines-v1:sha256:90879732c1036164ee5b9c34db3e3c9c27fbcc9547b1b94c988ce0af24fa8735:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2OTA2ZjMzOTJkNWJkYmYzM2NlZmY2YWQwM2VlODBhZjdhYzE1NTdhMTU4MjQzYmMzNzA3OTdiYjk3Yjc0MTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkZTk4N2NjZjQ2OTVmZDg3NTQyOWI1NTVlYTQ1MWZjZTgyZTEyNWU2NGEyOGE3OTg3NTE4YWZjNjc1NzY3MGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE2NjM2ZTU3YjI1Zjk2MmI2YjU5MDA2ZTlmNTgwZDdiYzI3Nzg1ZjM2Mjc2YmQxODVkZmI4NzA0MzY2MzE1MjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmMzBhMjZjYWY4OTE1ZDY2YTU0OWExNTdhNjNjZjdkZDcyYTdmNDhhMDg4ZWZlYjFmMDRmYmIyYmEyZjE3ZDAifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L331-L347",
+          "version": "repo-lines-v1:sha256:c2a104d0327dc717c7a29ecce6a6839ab8cd7da7e9d718e6ece101458d0055b7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkZTk4N2NjZjQ2OTVmZDg3NTQyOWI1NTVlYTQ1MWZjZTgyZTEyNWU2NGEyOGE3OTg3NTE4YWZjNjc1NzY3MGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU2NjE3MzhmN2I2MTFlMDI2MWU4NmRkZGFmNmZhYjJmZThjMjE5Y2Y0MTg4OWFkZmVmNGMwNTU5OGNlNTI1NzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwZDc0YjA0MjJkYzliNmVhYTg2MDZlM2M1M2VlZTFlYzkyMGJjMjc2YWI1N2UzNGI5N2QwZmZjZmE4ZWJmZDEifQ"
+        },
+        {
+          "resource": "repo://src/requests/certs.py#L6-L17",
+          "version": "repo-lines-v1:sha256:f675cea628e8b072b0e9854b2cd279d89010d21433487c3dd64f917db9c4b802:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3OGJjZDMyYmNkOThjODBkYTgxODFiZWMyMjFmNGM1MDdkZTFhZmNhMjUwMTQ0MTgzNmQ3ZjMyYjdiZjUwMDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlkYWYzMmFmNDQ2MDJmMmM4OTQ1MTFjOTFjNTcxNmUxMmE3ZWYyODE5ODE4YmUyZjhhMmU3OTBjYmJmMjY3ZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/requests/utils.py#L64-L75",
+          "version": "repo-lines-v1:sha256:5ee75ce774ccfc62d634524f00abcebb8d33065b880f34a30ff4f55f4c39f294:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3NTYzZWM2NzlmOWJlOGNlZGFhM2Q1YTRhZTEyZDhiZTg5NmE0NDA1YTUwYzQ2OWU4NjhlODlkNGNhM2Q5OWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4OTgyMWQ5YjMyYThlOWIwMjQ4NDc2ODhlZTE3YmMyODRjYWNlYTdkNTMxODkzNmM2NjcxZDYyZmRiMDM0YjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE1YmU4ZDYwZDUyMzY5OGY2MTdlZjIzNmQ3YzkxMTdhYWNhZDc0ZWYwMjc5ZGJmMDM1YWI4MzZiMmQwNmU1Y2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdjNzdmYmU4NmFkN2RmMjIzZTI0ODgxYTI4OTEwNTE3ZjlkNzYxNWQ2ZjFjYjQ3ZWYwZDU3MDZhM2FjMWNhOGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_075c97a863ac454390d5b5902dc88b57",
+      "statement": "Setting verify=False explicitly disables TLS certificate and hostname/expiration verification by configuring CERT_NONE, creating a man-in-the-middle exposure; an explicit verify path or Session.verify provides the safer persistent alternative.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/advanced.rst#L226-L253",
+          "version": "repo-lines-v1:sha256:e3e6c96201386fb0cee0b3cd17eeaf78e2b04830477be2453aac7b7638af2bbc:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0OWFjNzkzMzY4YmE1M2M4ZTM4NTU0YWZmMjFmOGY4Y2I2Njg0ZmYwZjYzOGM0YzRhZTZmNmIwOGE1NDRhNWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjNjkzOWNjZDc4OGZjY2E4Y2RjYTc1MGFhZTExZWIxODI3ZGU2ZDBjMWIzYjA5ZDA1Y2VhYzRmYjY5NTdhNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkODRhM2MxZDgzNTNiOTE4NzgwMWRiMmQ5ZDY0YzAwNDZkYjYyZjk3ZWExNjkwYTg4ZWY0OWY0MjIxOWRjYTkifQ"
+        },
+        {
+          "resource": "repo://src/requests/adapters.py#L280-L320",
+          "version": "repo-lines-v1:sha256:ee1761fa4dfed13a68325c76ee63d5dd87c5de40536a8f23a181d3c7930e8fa8:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2OTA2ZjMzOTJkNWJkYmYzM2NlZmY2YWQwM2VlODBhZjdhYzE1NTdhMTU4MjQzYmMzNzA3OTdiYjk3Yjc0MTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwMjJhNmFjYTg5NDBkZGJjOGVmMGJlMTRlMzMzNjQzMjM0YTEzMWY2ZTIwYWQ0YWExMDNhOGM2NzhhODExYmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE2NjM2ZTU3YjI1Zjk2MmI2YjU5MDA2ZTlmNTgwZDdiYzI3Nzg1ZjM2Mjc2YmQxODVkZmI4NzA0MzY2MzE1MjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5OGM2Yzc0ZjY2YjllMWE0NjkyYWQ4ZmNjNDNiZWI4OGE1NTgyMTY5MGM2YzZlNDM2ZDYxYTVhYWVlMjliNzEifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L513-L534",
+          "version": "repo-lines-v1:sha256:3a03352edc861276d1b8552aaf4b61b094819655fff03ed4201c2c5324999da2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhNGZlMWI5Zjk3MWVlZTdmOWQwYzY4NDkwYWNlMDkyN2QyMGVlMDY5ODg5YzMyNTUwYWVjOGE1ODk4MmNiZjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2NzQyMWNjNTYwZmVmMTVmYzQxMGMyMDM3OWYxY2IzZWNjN2M4MDg2Y2EyMDBhZWM4MzEzODRjNTg5OWM1MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUwNGZiZTY5MDViODA4YjI3MjkzZjRjMjViNzQzM2U1M2Y5YTJkZjYxNjI2YzZmOGMzMDc5MDgwMmQ4Njk0ZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5MjRhYTk0MDJjNDU5YTg3Yzg4NWNkNjY4YTI3ZTMxNGNkMmQ5ZmU0OWJiY2Q1ZGYxNTU1ZjlmZWI2NzMxMzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c56dcb1d8f8b4a3eb946dfc0cdc909f5",
+      "statement": "When no explicit authentication is supplied and trust_env is enabled, Requests resolves Basic Auth credentials from NETRC or ~/.netrc and ~/._netrc-style locations, and matching netrc credentials override an Authorization header supplied through headers.",
+      "evidence": [
+        {
+          "resource": "repo://docs/user/authentication.rst#L39-L54",
+          "version": "repo-lines-v1:sha256:248c09886bf7f1944d1fda7f1957bc0b66abcce347e1e95825c5b4838ff7577b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkYjE0NzAzZWI0M2Y2OTVlYWIzY2U0NzJhMDEzMDY2OTQzOGRlZDcyMGFjZTEzNDMwYzQzNDczNzVjYTVlZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4ZjMwZTFhNDMzYmY0ZmE4MmI0YzExMjM2YzU4YzQwMGU0NDM1ZjlkNWY1ODk4ZDgyNTAxZGU5NDc4MTlkOTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1YTY0ZmIyMmU1NDViMWJjNGNhZjg3MDVlYjIwZTFhMDExNGU0ZjE4MjA3MzU2NDY1MTg2MmI0NmZhNzk0ZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2NGEzYzE5MzhmMWY1MmJhNWU3MzdiNmIxODQyNGI4Yjg1MmZkMTg1ZDEzYjU3OTkwZTZjY2NkMDBlYzJhY2EifQ"
+        },
+        {
+          "resource": "repo://docs/user/quickstart.rst#L226-L233",
+          "version": "repo-lines-v1:sha256:97b074d19e8591a0b39736a967d91158ad380a2407e982eb09301825dad40280:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmJlNjQ3NzliZGJjOWY2Nzk0MzQzMDE0OTM0NDJmY2U4NzhjZGZjNTE5OGExNjFkMDUzNmUxNDNmYWYyY2FjOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODQ2YjhjMDFkOWNhMzRmZDhjYTMxYzdlYzZjZDRiYzdiODJiZjllYTA2MzYzMjZhMWI2ZWYwMDM2NGRiZDZjNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWY3YzJiNzRjZGY1OGIyN2I3YzBmYmY1MTU2NGEzOWVmYzUxMDM5NzA4NmFhMDIyZDNmMmQ0NTYzZDViYmZmNCJ9"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L467-L489",
+          "version": "repo-lines-v1:sha256:d9f0f1ad6c94ced7f9c8129be8cd489c88cbcaf33d85530ff5be0b3790cbff93:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3NzViMGRmZmMzYWQ4NjBkZGY2NjcxMjM5OWY1NzljMDA0YjIwYzA5MmEzMmM0MGRiN2FhMTIxZGZlYmQ2MzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1MzBkYWI0M2FjZDU5YTViYzUxODA3N2VlMDM5MDQ2ZWEyZmM0ZmJiZjdjMzZjZmY5ZmQyNTVlYzBkM2IxNGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3OGMwNTc2OGEwZTg1YjcwYmU2YmMzNThiNzg2ZTNjMTJhMjI4ODcwZTIyMWMxMGY3NTM2MWYyN2FmNThlMzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyODBkZjRjNDAyY2MyMTUyNDQxNDJiMmI2MzYxYTQ3MTAxM2IxMTU4N2Y4OWYyNGIzNjBlMDQ4MTkwMzdiN2UifQ"
+        },
+        {
+          "resource": "repo://src/requests/utils.py#L207-L246",
+          "version": "repo-lines-v1:sha256:a3cee82ccb4cc42e3274c60e59ca161e8784a0170d4bc3762a76dfc26ead7de4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwOGE3MmYyZGZmZWJiMmYzMDliYTUyOGNhNzk4MDk2ZThkMjk1M2MzMGVhYWQ3ZGU3NGNkOTFkM2NiMjZmNjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwMWQ3YTYxODVmNzJmNWEzNDc3NWExZTkzOGU1ZTIxZWZiZDY0NDczYjg3NmVhNWIxMGYxZTk2YTM5OGVmOWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI5NmE2NTIwNTYxNTYxMWViZTkzZTE4YTQ0NzBhNzA1Zjg1NDM0NGVhN2VjYTI4YzVhM2M3ZGIzMzc0NTAzY2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkNWZhNmExMDVmYWRjNzg4MTRlNmNmMDMxN2JiYWE1NjhkYjEyNTg2MzViZmM3MWFjY2VmMmQ4YWZmN2MxNjgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d50a1df5929c47b098839a60efd1cf77",
+      "statement": "Redirect handling removes Authorization when host, scheme, or meaningful port changes, may reapply netrc credentials for the destination, rebuilds proxy configuration and proxy authorization, and raises TooManyRedirects after the session's default limit of 30.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/models.py#L75-L79",
+          "version": "repo-lines-v1:sha256:a65f747527a20c0b146c23453850711a981833da0041fc24d59a29f16b176b60:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjQyZThkMTdmMDRkZDE3ODQ1ZWZiMjQ0ZjE2ZTRjOWY0OTlhNTE5NWNlMjRiZjU5ZjcyM2Q4NWM5ZGE1OWVkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg3OTNhMWE2ZWMzZmI5NTljMTAzMDNjZmVmOTRjMDYwZjNiZmFhNWEzZmQyNGE3NDhkODE3ZjdjNzQzNjJhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTlkZTk0MWM5MzRmOTA4Zjk1YzUwNzhkZmJmYTU0MTM1YWQwMmQ3ZDhiMzkxOTJlMGU0NGM2YzNkODczNmNkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGYzMTQ3NmU2NzNmMTBkYmU5ZmQyYTQ2MzcwZTFkZDhlOTk3ODdjNjUyMjhlNDBiYzEzOTkzZTZlN2U0NGE5ZCJ9"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L123-L154",
+          "version": "repo-lines-v1:sha256:ca292c6632d0c2e11224903f4effbaaab1d70149f8183d3b9cb8702420efc7b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllY2NmNTU0OWQxOWE4ZTI1OGU1ZmE4ZWU5MTk0Y2U0N2VkMDMzODE5YmRjZDJmNjBmZDk4MWQyMDJjNWVjNTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmMTFlYTExZWYwMWUyZTk2OWU1ZjRjNjI3MmYzZGI2NmRlNWY4ZTU0ZDFjYWFhNGFmZWYyZDIwYmJhMmVmMjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVlYjUwOTliYTVlMGEzYTA3OTRhMGJkNDZlNmE1MGRkYzkyYWQ2NWJiMDM2YWI4MzIwOGI2NTY2NTg4ZmYyYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdkNDdlYjRjYTg0MmM1N2YwY2ZiNjI2ZmM0NDQyMzAyNzlhMGJiMGY5NWYzNTczODYyZGFkYjU5Mzg3ZDFmNzgifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L216-L246",
+          "version": "repo-lines-v1:sha256:b862209e277413eab6ad9ddb5488092d823421b104ef28b7769eb7d62526302d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1N2QyYmZkYWI1ZjI1ZTc5ZTIzZWI0MjlhMjg1N2EwYTcxOTc3NTM3NDA0N2ZiNjViZGM1MDU0ODkzMzQyMDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjOGM2MTQwYjMxYWQ1MmMzYmUzMDE5NmFiOWMxMmFjNzIyM2QwNjg4ZjJiM2YyY2U5Y2M0ZjEyMGMxM2MyNDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlNGQ5N2VhODBhNzdlNjJmZjRkNDBkMTllNjAxZWE1MzMxNjJiMWY1ZGI3MzM5M2I5YzQ5YTNlMWMwZjM5YWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhY2Q0NGM5MTdhMjQ2MDJiZjQ1Nzg3MTA1N2Y3MGUwMWYzNzQ5ZDU0NWRjMmUwNjk4ZmMwNzk3YTZkMzVlN2UifQ"
+        },
+        {
+          "resource": "repo://src/requests/sessions.py#L282-L330",
+          "version": "repo-lines-v1:sha256:e570c74cc04db0b00decd8c3633ea2af738e714f4c473a515ded460770bece22:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwYmNjYjI4NjJjNDU4NTQ2YmQ0ZDQ2ZTNkYTM2MWE1NTBmYjQ5NmFhMzk1ZDE3Y2Y2N2UwMWM4YzQ2ZDUxZjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjExNWE0NTUyMjFhZDVhYzc1OGFlN2IzZjhjZjVkZWVhYjc2ZmUyMzk5ODEyNzM4ZjJmN2Y0N2JmNzQ2MDA0OGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4YTUwNGE5OWQ1MDMwYjdmZDY3ZjQzYmY2NzUwYjRlMzJmMTgwNWNkNzhiMDdjMWNmM2U0YjBmN2E5MzgwYTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_35353ab2232b4b169876d068a73856d5",
+      "statement": "Requests exposes a structured exception hierarchy rooted at RequestException: HTTP, connection, proxy, TLS, timeout, URL, redirect, decoding, streaming, and retry/body errors have distinct subclasses, and exceptions retain related request and response objects when available.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/exceptions.py#L9-L151",
+          "version": "repo-lines-v1:sha256:0ff253f74cfa9e24bc1077ba6f0fef0187bde6491ab8d3639f2a1aca206af2a0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyYmJkOGMyZGQ0NTIyOTJhNTZiOGIwY2I2MmMyMWYyYWU1ODNmOTg1Yzg1ZWUxYzJhY2M3ZWI5MWE4ZDY4MmQ3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiYzNiZmZhNjkwYWM2MDVhOGJmOTM1OWYyZTRjN2U5MTVmNWNhMWY0NWQ4MjQ2NGE2NzVhNWQ0NDMzNDc4NWVjIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkOTM4MGVlNjY3M2FkM2JkNTVmNWM0N2U3MmNmYWFmOWI0MTMwNDNiMzJlYzNkN2E5NjMyMTk0ZGJmNmYzNjdmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_52f762c191184dd889c16a50d44e81e8",
+      "statement": "Requests uses RequestsWarning as the warning base, with FileModeWarning for text-mode file length inference and RequestsDependencyWarning for unsupported dependency versions; FileModeWarning is enabled with default warning behavior at import.",
+      "evidence": [
+        {
+          "resource": "repo://src/requests/__init__.py#L177-L184",
+          "version": "repo-lines-v1:sha256:ecc5301ea07a07ddf98d4b8bd622b3f0b2a36f92f5ba941236e17e67977acc8a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDIzNTE5MDdhY2Q1NzRlN2NhMDVmODkwODhjM2Q4NWIzOWM3YzVjZDk2NWM1ODE5MjUzOGY1ODRjZjcwN2YxNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzZhZWU5M2YzNDA5OTYzMjczNGI4Zjk4ZDM2OWI4MDJhMmE1NTBhMDE5MjE0YjI4ZjczMDMyZWNlODhjNjMwNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGFmZDViNjYyNTY5YTlkYjkzNDhmNjQ3OGZiZjE2NDk3MTFhYTg5YjcyNzIxOTY5ZmZhNWE4YjYwZGYxNzlkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://src/requests/exceptions.py#L130-L151",
+          "version": "repo-lines-v1:sha256:ccbe4a659b3cacac51d9ed374e26c7ebe0944725639099308c494668c59abd24:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjM2JmZmE2OTBhYzYwNWE4YmY5MzU5ZjJlNGM3ZTkxNWY1Y2ExZjQ1ZDgyNDY0YTY3NWE1ZDQ0MzM0Nzg1ZWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM3ZDkxYTg3MzlkZDJiYmYzZjNiNWI2MTEwODA0YTM1ZTVmMTgyMTZmYTY4MTdiOWQ3MzBhYTI4NGM2MzFjNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T14:27:38.275Z"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:dfdfd04d5d786387931cffa4d519a143d3c90cd78536eac88ef08278e6a6e8ad",
+  "claims": [
+    {
+      "id": "claim_3ab47060a82f41b5b5c076af3ed06696",
+      "statement": "The documented contributor loop is to run the existing tests, add a failing regression or feature test, implement the change, rerun the full suite, and open a pull request against the main branch; contributions require code review and maintainers make the final suitability decision.",
+      "evidence": [
+        {
+          "resource": "repo://docs/dev/contributing.rst#L44-L93",
+          "version": "repo-lines-v1:sha256:61cf1ce83da43fc0a5092cdfbb18ce5d26d13f40fe8c771b15dcc61c83b954e3:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZjNhN2Q5NTA3MjkzOGY1MDRiZjdjYWNmMTllMzJiYmE1ZjE3ZWJiZmUwNWVlNmE5NjQyMjg2OTJmOGMzYzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1NjQyMjgzYWJiNTk1MGM4MTM5MTNmZDg3MzA0OGI4MjU4ODdmZTEzOTUzNTJlZWE1OWY1MmJkN2EwMmRhNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5NGE3Y2RmNTY2YWZjOTliY2U4Nzg5ODBlODY4YWMzYzY0NDFmMjQyMzM2MmNjODI3Njk5NTk2NzRjOTU0NzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e451028595fb4a92b79655d451817e60",
+      "statement": "The root test commands are `make test` for `python -m pytest tests`, `make ci` for the same suite with `--junitxml=report.xml`, and `make coverage` for verbose pytest coverage of `src/requests` with terminal and XML reports.",
+      "evidence": [
+        {
+          "resource": "repo://Makefile#L3-L15",
+          "version": "repo-lines-v1:sha256:ea4377e72cef7909217a08a52afd813ed012473769431c24e57bcab87f76a01c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzNjk0NzRjZThmNjUxZGIxYTJiY2I5ZWUzOTNhMDNhYmQ3ZmViYjMyMzYzMGQwZmMzNzNmOTYzMGQxNTQzMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxYjhjNDZjOTBkYjBjZTcwMzI0YjY0ZDM1MDU2YjkyODdmNTIxMzlhY2VmNTY2ODliMDliYTRiNDMxNzE4MTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjNGU5MjQ3NzRkZTYyZjJmNjNkMWVlMTc2OWFkZDEyMDliYjkzNzQ2ODJmMjEzYTY1ZTJkZmEzYmM3NTgxNzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ecc75f9f5e4b4409a73072661caf6cc1",
+      "statement": "Pytest is configured to use `tests` as its test path, require pytest 6.2 or newer, run doctests through `--doctest-modules`, and normalize whitespace and ellipses in doctest output.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml#L6-L10",
+          "version": "repo-lines-v1:sha256:ba1a1b0542fef5d334168e43fd802e9ea0cafdfa1cbe12dd57093d8c15f53dff:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODY3NmU2NDE0NjVhNjU1MWU5ZTljZmZkN2ZhYTFlNmE0MmY5YjcyNDgwOTgxM2M5MDNkN2VkY2I1MmYzMDA2ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDEwODVhZDA5MDQyNTcxMWFkYjRmMTVmMjhlMjVjMTcxMDc5MmMxZDQ1ZGE3Mzk0ZWU5MTJlMDM4MTkwNDU5MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWZkYjQyYjIyM2ZiZjU1NDE0ZGVlZGYwMWYzZDg4N2U3ZTFkNTVhYzk0MWE2MmU1NDI1MmE1NGJhZTdkZmIxNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_15f52a1947104b9cba8d63646f225ca9",
+      "statement": "The tox matrix covers Python 3.9 through 3.14 with default and `use_chardet_on_py3` environments; each environment installs the development requirements and security and socks extras before running pytest.",
+      "evidence": [
+        {
+          "resource": "repo://tox.ini#L1-L18",
+          "version": "repo-lines-v1:sha256:c68cee48d51a07b5274deb623c01e895248820f050d094708221331fbaea2f68:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwYWI3NjVkOWU2MGJmN2U3MGQ1ZDU4NzU4NDNiZjdmZjMxMWIwOGYyZjBmNzZiOTc0ODc3NzQxZTc0MDJiZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljNDZmNzAxYmZiNTU1OGI1MjhhMDhmZWQ0ZGFhYWE2YmFkYzdjMDY3ZTczYzdjNzEyYzhhOTYyYzc4NDQ3YTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bcef0b18506745549f1dcbdaae9f1d68",
+      "statement": "The pre-commit configuration runs YAML, debug-statement, end-of-file, trailing-whitespace, isort, Black, pyupgrade, and flake8 hooks, while excluding `docs/` and `ext/`; the lint workflow runs pre-commit on pushes and pull requests.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/lint.yml#L1-L20",
+          "version": "repo-lines-v1:sha256:2a03496b283f3273f4d1a397bb2804bc46b979bbe52191f6990a60487c811712:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5OThkNjRkZGE0N2Q5YWNkZjFjNDUwNDNhYjg1ZWFkZjczZTBjYzUxZmQ0YTVkYWRlZTNiMjQ4M2EzNDlhMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5N2Y2YWZmYmU2NWMyOGZlZjllOTJlN2FiZGNhOWI4NWExODJlODIxYTYzOWJmNDUxNzgzN2I1Nzg5OTJhYWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://.pre-commit-config.yaml#L1-L28",
+          "version": "repo-lines-v1:sha256:73802ffd0ef1b78ca604b72c188c61f08805a1de7d18da753cbb7791bde8edfa:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2NGRlZThjNzc0Y2YyNTFhMTk0NjhhOWU1NDM3YjM5Nzk1MTViODFhMWU2NWYzY2NmZTU0ODM1NzU5ZjdlZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkZDQ2NGQwZjlkNmFhYjZhZmE3NzA1MDY3ZjFkNTNlNGFhZGUxYzQ3MDVlZjc4Nzc4Y2QwMTNkMjNlNGU2ZmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_259b7a98c27347da962c495f40d03828",
+      "statement": "The test workflow exercises supported CPython and PyPy versions across Ubuntu, macOS, and Windows, and adds compatibility jobs that remove character-detection packages and install `urllib3<2`.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/run-tests.yml#L12-L75",
+          "version": "repo-lines-v1:sha256:dbc2cb5c31772664ae84fd1e84e140cb7bc65abad63f2eba4d33f019a9b2aa31:eyJzZWxlY3RlZExpbmVDb3VudCI6NjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhMTNmYzNjNGY4YjNlYzk5ZGIzNzVjYmE1YjhmMTU1ZjNjOTRiZDZhNzkxYjEwYTEwYTI2ODA4ODBiNDY1NTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MTFjZDE0YjQ2ZTIwNGI0ZGUzYjZhZTkwZWYzZjhjNmY3OTA1ZjE1NmU2YWZiZTg5MGM5ZTVjMzliZjFmNGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxODVhMjNjZDMwNGFhZTYzYzNmMmUxNDI0NzY5ODc0YmRlZTVhNTJmY2NiYjQxOTQ4ZWQ2Yzg5MDI0OTQxMDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c90e448eef83418ea01363ed527b553d",
+      "statement": "The root documentation target runs `cd docs && make html` and produces HTML under `docs/_build/html`; Sphinx uses `docs/index.rst` as master document and enables autodoc, intersphinx, todo, and viewcode.",
+      "evidence": [
+        {
+          "resource": "repo://Makefile#L26-L27",
+          "version": "repo-lines-v1:sha256:2aecc8cebe13366da7dc1800fd19c3683811a4fd69a7ab2d39d09fba950d73e8:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTU3YmJmMTMxMTI3YTQ5OWQ4ZWEwYzE3MjgwODI1NGI4ZDI1Y2RiMGZjNDNhODU0NjUyM2I3YmNiMzM1ODliNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2I1N2U5NzhjOTI2ZjAyYzUyZTcyZWFmOTFhYTMyYzY2ZmMyMWJiZmU5OTM0YWQzMGM2NTJhYWU3YWJhNzM5ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjI3YzU1NWE5OTg3Yzc1MWNjZDBlZmE0MGZhZTg1YzNhZjBkNDc2ZTc1MjRkNmE1MGVlMzYwMmZhOTYwY2YwZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://docs/conf.py#L28-L57",
+          "version": "repo-lines-v1:sha256:fc7dec74af45c9efa5acfee34fb8a79d62893e5d3f70fa433369d4f76a04ad90:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1Yzg5YTM0NjYxMWZiNmI5YTQ1MGUzMGQzNWZjNjE5YTYyMTYxMTc1YTY0YjU2NTA0MzI5NDM0MWViYzE3ZDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVmYjIyZjg2MTI3MjM3MDUyODViMWViNWQyNjM1NWMyZjVkNjY4OWY2OGM2ZmJjYjg0NjQ5MTkyMzM4NTJjMjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJiMDQ1YTA4NjNmNmFlMTFkODQxYjIyZDQxOTc5ZDFjMGNhNzdjZGQxNTE1ZDdiNDg1YjUxYTI5NjRiMTc5MWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ab65c30361af4fbbb17d19f4c16415fd",
+      "statement": "Read the Docs builds from `docs/conf.py` with Python 3.12 and the `dirhtml` builder, installs the repository and pinned `Sphinx==7.2.6`, and requests PDF and EPUB formats.",
+      "evidence": [
+        {
+          "resource": "repo://.readthedocs.yaml#L7-L29",
+          "version": "repo-lines-v1:sha256:0573b88e6a1f5ff105ac95562397a2be4256fda1f2670cf675f50ffe627fde64:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmMDlmN2EzZmI1ZjE3NjUzZjFiMDZlMzVjMzQ2MTNhNjU0NzZkMjcxN2UxODZlMmRlMDkxN2FiY2ZhNzFmMmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4OTVjZjEzM2Y4ZDMzMmZmMDUwY2NhOTFmYzg3MGZlYTNhNjg1Zjg5MjQxYWY0ZDYyZWRhNGM1YWIzYTBhMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQzZDM3ZDQ1NGFkYzlmYjBkM2Y1YzY1MjJiMTE5ZjRmYmM2ZjIxNzkwZjRjODkxNWNlZWNlMzdlZGU1NWIxYzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://docs/requirements.txt#L1-L3",
+          "version": "repo-lines-v1:sha256:5a7725baff849507d224e35c1b0c7324e4594ce79fc042df276c97eab96a5ffc:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzJkMWI5OGU1NjQ5MDFiYjM0N2JlZTE1NTNiNzBiZmMwZTQxZDk5ZDQ1Y2VhYjhlYzljNjcxZWQzNmRlNTFmNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTgzOTFkZDc2ZGI4MzBlZDQ2YjlkZWY5MGY4ZWFkOGYwNjlhNGQyMmM2NDEyMTZiZTQ1NDAxMDg4ZWU5ODBmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f88dd60d198c46f6a47cb84920432eb9",
+      "statement": "`setup.py` derives package identity and version from `src/requests/__version__.py`, packages `requests` from `src/`, requires Python 3.9 or newer, and declares the runtime dependencies and socks and chardet extras documented on the page.",
+      "evidence": [
+        {
+          "resource": "repo://setup.py#L58-L106",
+          "version": "repo-lines-v1:sha256:02e373fb63e2de92a0b0a05ff24ea884a4ac4696550f3a02bbe910b7e4c36bad:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiYWY1Zjk2Y2ZkMDY3NjA0NzYxZWIzMGY2MmQ0ODdlY2M4Njg3OTY5OWU1NGJkYWZjMGFhOWRkNmE5ZDk4MjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgifQ"
+        },
+        {
+          "resource": "repo://setup.py#L7-L27",
+          "version": "repo-lines-v1:sha256:bad3bbdbd804b3e499aababc6b844e4c02d1443a871acbb9ea3f2770863ac0fa:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiMzcwMDY4YWRiNjg5NjZkNmUxYTdjMDVmMzAyMTI3MTJiOWM5ZTNiY2JlODM2MTlmY2U1MzVkMzA0N2FjZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMDYxYWU5YTEzYTQ5ODIzZGNhODYyMzkwNDE3ZDFhYzIzMGMzMWI4MDA3MGMyYThiNWZlY2ZlY2NmMjk2NzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4M2ZiZjAwMmUzNjkzNzExMWVkNWE2OTkwZDU3ODVkYzIxMDJhYjY4NjQzZTc5ODI1YTIwN2MwMGQ4ZjBiOTQifQ"
+        },
+        {
+          "resource": "repo://src/requests/__version__.py#L7-L14",
+          "version": "repo-lines-v1:sha256:e60e3b3b041cda16c5d54f5208b52c5bb37b06d9ad95fb307cf2924150fbfb38:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFlNzUxNjljNTk5ODA3OGZhMzM5YjI1MDkyNjBkOTlmZjRiNzZhNmRmOTI0NWFiNGM1ZGVhYWUyZjdhM2I1OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWZlMjUzZWM1NzM1Mzg3ZjQxYTY2NzM3OTE3YTZhZDg1Nzc1ZGM0ZWZjYmVhMWUwOGE4OTA3NjVhNDczNDM3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWMxMGVmYzY4ZDZkNzg4ZjcyMzY3MmJhNmIwNmM4NTg1ZWI1ODIzNDVlNTJkZjA1ODcxMDdlNGEzZGMyZDEyYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_22806d4c74124ab4b3bf2f768837423d",
+      "statement": "`MANIFEST.in` includes the README, license, notice, history, development requirements, and test Python and certificate files in source distributions.",
+      "evidence": [
+        {
+          "resource": "repo://MANIFEST.in#L1-L3",
+          "version": "repo-lines-v1:sha256:e44e033d6fb54718d34926991771eef6e0eadcddd36ce9e2ad06a1533cbbc517:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzE4MGYyZWIwYjI2MGRjZDcxMTRjZmFiOWFmN2YzNjlhYmI4MDE4MjFhNGQzZTFkNDIzMTAzMTUxYmZhZmI4NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjljMTk4N2M5ZDIyNzI2OWM4NDM1YTM0ZTY4MzgwY2M1OGQ4ZjAxNDMwZDNkNGZjY2ZiNTNlOTlkZmU3MjE2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5e47ef5019d9467abce091a1eb298f95",
+      "statement": "The Makefile publish target creates `.publishenv`, installs `twine>=1.5.0` and `build`, builds distributions, uploads `dist/*` with Twine while skipping existing files, and removes build artifacts afterward.",
+      "evidence": [
+        {
+          "resource": "repo://Makefile#L17-L23",
+          "version": "repo-lines-v1:sha256:745427464e2a1fc64755e6142fb11530ee290cd2bbc7c5d612896aaf6f4f0c45:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQ5MDBiZjI1ZWFlOWQ4Y2ZiZWI0NjA3ZTU0ZjIyOTU3ODAyMTcxZTI1YmZhOTliNWNkNjY2YzlmNTE3Njc1MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTA3N2QyOGVjZDllMmI1ZDUyOTVmZmEzODZjMmJkNGNjZmFhZGVmYjhiYzM4ZTBmNjkyNWJhYWQxNTIxNGQzMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWVlMzBhOTk1MDNiNjYxMzliN2YyN2I1NWE1ZDA5NTA2ZGQyYjU0NzJhN2I3MTEyY2YxYWRjOTUxMjA1OWM1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmM3NjQ4NjMyZmFhNjQzMzU1YzNjNmZmM2M4ZGJiYjY1MjA0YmY0YTJmODdiM2JiYjI4MTdhZDYxZDU5MGQ2ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4edb07f2f8634c2789ac51628c269241",
+      "statement": "The automated PyPI publication path triggers on `v*` tags, builds distributions, generates hashes and SLSA provenance, then publishes the downloaded artifacts with `pypa/gh-action-pypi-publish`; the publish job depends on build and provenance.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/publish.yml#L1-L18",
+          "version": "repo-lines-v1:sha256:4e09c01baa84351e8b0e9eda9ed291a3f767e533420d3d4039da462e47f7910f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkNTRkOWFiM2NmNGQyYTQ2NDJmM2U5NWUwNTMyOTJmOTFkZmNkYTg0OWViZjUwZjE0NzdiOTZlYjNiYmVlZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiZDMxNGI1YmFmZTI0YTY1YmQxMTcyNTkzNGU2OTBiOTgyYWQzOWFhMmEwNzFmNDlkMTllNmExNDM4NzBmOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg2YjU1NzgwZGQ2ZDBmODZlNzIyOWU1MGFmYTA0MDY4ZWJlNWJmZWM0NGQwYWY4NjM3YjhlNjFhN2ZkNWRjODIifQ"
+        },
+        {
+          "resource": "repo://.github/workflows/publish.yml#L34-L93",
+          "version": "repo-lines-v1:sha256:073c93806d273a3aa3b6a35e98c7deecf482e2c90579059c9c71f0f035a840e5:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMzJiOTg3MjYzZGYyMTYzZTcyNmQ0OGI5MmY2Zjk2NTE0OGNiNmI2ZDI4MzE3OTE1MTRjOTM5ZjgzN2ExNDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlMjNmNzA4MGQyNjljYmY3NjM2ZWZmYmNjOTY2NTZkNDJlMTBhMzJjMjQ0NWEyMDQzYzMzMTIzNzIxZTExZjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1N2JkYTczZDkwYTU0MmNhZjhlNzY4NmUxM2FkZDc1OTU5YWY5ZDNjNzQwOWQ0MTkzYTBhYmYxOWJjMTlkZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d426154914a149e5b080deaa9f396828",
+      "statement": "The release policy distinguishes major `vX.0.0` releases that may break compatibility, backward-compatible minor releases, and bug-fix-only patch releases; hotfixes do not upgrade vendored dependencies under the documented rules.",
+      "evidence": [
+        {
+          "resource": "repo://docs/community/release-process.rst#L11-L53",
+          "version": "repo-lines-v1:sha256:4879a9a5e1cadc30f56cfbb2acb7fbbe87d88055bc3714f418b327f894a2e372:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwOGIyOTIxZGM3MzAxNmU5MDljOGZjYWViZDY4Njc0Yzc1NzQyNDAwZjdhNzBjMTczYzE2YzY1ZDRkY2FmZmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5YTE0ZDA5NzE4NTFlNDQ0MTVjNzI1NjMwYjNiOGYzN2JjYmZjZmI0MzUyZDIzMjMzODY3YzdhZTRlOWJjNzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_11c1c028a3ab491d8aa83151adcdcb1c",
+      "statement": "Security disclosures use a draft GitHub Security Advisory rather than a public issue; the documented process targets an initial response within two days, a fix within two weeks, coordinated weekday release preparation, downstream notification, and public PyPI release communication.",
+      "evidence": [
+        {
+          "resource": "repo://.github/SECURITY.md#L1-L8",
+          "version": "repo-lines-v1:sha256:ffce63eb192bec46066b150ae772b8d6e5ea9eb27f910cf6ca1fb8cfdbcaefaf:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU0YmRhOGRhOTg2YjA5NmE3YmZhZDliNmZjZjBhYmRlODJhNGVhZGEyMWVjMzZhYWJlY2ZmMDljNTExZjAzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWM3MzQ3MDhjMWU4Y2NhNGI5YWI5YzQyZDdmOTdkNDFlNjMxNjMzMGViZjU4YmQ4MGUxNWEzNDQ1M2JmNDExOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2U0NjQ5YmFhOTRjYjAyMTdkZjZkMzRkYzI5ZTFhNzc5OGJjZjk5YzZhZGM3OTcwNTMyMzVlNDU1OTFkOTk0OSJ9"
+        },
+        {
+          "resource": "repo://.github/SECURITY.md#L31-L84",
+          "version": "repo-lines-v1:sha256:356b13d4f0551f8360d3ceb2a51e25fb09ea3545558db93cc5d13b9aa494dc0d:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5MWE1Zjc5ZjhkMzFmNDZiZGY3YWU2NDc4MzRiOGZmMzJmNmMxNDZmYjQ4MWI3MmY4Y2VjNTQzMzg4ODMxY2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViMDJlZmRhMDA4ZDdhMzI1MTIyNjVmNzQxYjUxZDA4MzU5MTgzOGI5MTE5ZjNiYmU1NGE0OGI1OGY0YTYxOGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmMTEwYmI2OGEwNzBjNzE5MTcwOWMxNmExYzc2YmQyMGQ2MmRjNWZiZDM4ZjMxODIyMDNiYWIyMjk1ODczNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T14:27:38.275Z"
+  }
+}

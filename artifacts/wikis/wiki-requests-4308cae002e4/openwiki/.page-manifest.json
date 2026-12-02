@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/request-lifecycle.md": {
+      "pageVersion": "sha256:eb57fb0d27b24590daadcf0624f5ea71c3ea2395806e7657a2962df568492ba4",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/architecture/session-transport.md": {
+      "pageVersion": "sha256:6192119b78b061072950372a6c3a8cff9cf1954edd1df40ed2582eb2da398813",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/concepts/request-response-model.md": {
+      "pageVersion": "sha256:7ef504a665f7fccb1658ff68a608cf939be9de883907a3fee6a9d04c4e31db34",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/concepts/session-state-and-cookies.md": {
+      "pageVersion": "sha256:29997df7b9351a85cfa7d0ef1e681f0a5fa26747a0fd4de2c5c3180f78eef521",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/integrations/urllib3-tls-and-proxies.md": {
+      "pageVersion": "sha256:e20de96d766c6cef4f0125f651a5002e6dd47e3e5c3c05f3465687228d4f533c",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/operations/configuration-and-security.md": {
+      "pageVersion": "sha256:23d7a60ec091d8efbc5999eef500e088218a1f8bee36b76e7f3c3fbccc3fbb53",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/operations/contributing-and-release.md": {
+      "pageVersion": "sha256:dfdfd04d5d786387931cffa4d519a143d3c90cd78536eac88ef08278e6a6e8ad",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:25e3edea9e57b7abf72aab9daa743c1de87ecff9de7046b2be50a41d8e7229b7",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/testing/behavior-and-test-harness.md": {
+      "pageVersion": "sha256:32da17586b10b82016cc89cfcb6ddc40995772e384d32ed7fa5e67341cfc2843",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/workflows/redirects-and-auth.md": {
+      "pageVersion": "sha256:96ec1b75ba43b3bd327ce72d56c022871961b66c32d038e392510c64c218ecf0",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    },
+    "/openwiki/workflows/streaming-and-encoding.md": {
+      "pageVersion": "sha256:9db0dc4ef38e405f9ea54771e6ecb74e3b8661e2a0c0f81450e3fa321be13c7f",
+      "completedBy": "openwiki/0.9.0",
+      "completedRunId": "6a6d3e3d-a094-4b92-b6b8-bef294cef7dd",
+      "gitHead": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+      "sourceFingerprint": "sha256:6ff252146a199211c39e92fe274abe843af63bac27452c5208a79a29921ca5e7"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "paired": 20,
+  "missing_from_one_side": [],
+  "judge_calls": 161,
+  "judge_cache_hits": 156,
+  "web_gate": {
+    "n_gated": 7,
+    "both_sufficient": 0,
+    "both_insufficient": 6,
+    "discordant": 1,
+    "escalation_rate_A": 1.0,
+    "escalation_rate_C": 0.857143,
+    "web_reference_judged_sufficient_A": 0,
+    "web_reference_judged_sufficient_C": 1
+  },
+  "wiki_coverage": {
+    "C": {
+      "evidence_spans": {
+        "n": 18,
+        "mean": 0.441667,
+        "n_none_reached": 7
+      },
+      "reference_answer_files": {
+        "n": 0,
+        "mean": null,
+        "n_none_reached": 0
+      }
+    }
+  }
+}

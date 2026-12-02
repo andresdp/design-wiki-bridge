@@ -1,0 +1,49 @@
+run_id: flask-C-test-001
+condition: C
+repo: flask
+repo_sha: 2c1b30d0503cfb064f1cb252e6614a06915a362a
+checkout: artifacts/checkouts/flask-3.1.2
+question_set:
+  id: flask-test
+  path: data/questions/test/flask.jsonl
+  hash: 6e37606701bd5169284186693101d889684c8799d4efa4d4aa7090cac5428119
+indexes:
+  code_index_id: code-flask-d8133bc0499d
+  pdf_index_id: pdf-flask-books-v1-5b41dac5d845
+  wiki_snapshot_id: wiki-flask-52e1119f2d9c
+pdf_enabled: true
+models:
+  generator: gpt-5.6-luna
+  reranker: gpt-5.6-luna
+  embedding: text-embedding-3-large
+  temperature: 0.0
+prompts:
+  generate:
+    path: src/dwb/prompt_files/generate_v2.md
+    sha256: cd2fe96b7d718863265b22553ea91cc4219338c7b8593dc1b94b8fecff92763b
+  sufficiency:
+    path: src/dwb/prompt_files/sufficiency_v1.md
+    sha256: 6a2b8b50559cb0a717ebbd69d1b8b63b298e746fcc554feaa50fa778ec2b95fb
+budgets:
+  code_top_k: 40
+  wiki_search_k: 10
+  wiki_read_sections: 5
+  wiki_max_spans: 20
+  max_span_tokens: 1500
+  pdf_top_k: 10
+  rerank_pool: 40
+  rerank_top_n: 40
+  context_tokens: 8000
+web:
+  enabled: true
+  mode: replay
+  store_id: tavily-flask-v3
+  max_results: 5
+  search_depth: basic
+  exclude_domains:
+  - flask.palletsprojects.com
+  - werkzeug.palletsprojects.com
+  - github.com
+  - pypi.org
+  conditional_web_search: true
+notes: ''

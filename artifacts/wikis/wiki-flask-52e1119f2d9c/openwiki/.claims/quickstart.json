@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:e8b5d0ca0e4e7fa82dc688ab1714d68e4f52f30d0f50c8127dc2c04770ac9812",
+  "claims": [
+    {
+      "id": "claim_d593a858c7354d4687249df698653051",
+      "statement": "Flask's public package surface re-exports the primary application, blueprint, configuration, request/response, context-proxy, helper, template, JSON, and signal APIs from `flask.__init__`.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/__init__.py#L5-L39",
+          "version": "repo-lines-v1:sha256:316fc7a1ecff6a25fc90d7742552c5bb54b7fe825e1e2feddf2fe1f6a00222aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0ZmM2YTI4YTY4NTc5MDQxNzQ5MDMxZWJiNTA5YzQxY2MyZmVkNDE5NzcxMTI5OTkwYzBkZGEzZDE3Y2QxZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzN2Q0NzZjMzE4NjI4M2FiM2JjYjIxN2U5NWFjNTE2MjU2ZjdiOWZhY2I0ODY4MmJlODJkYWRmZDI0MjIzMGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5N2M2ZTg3ODc0ZTYwMjkyODM5ODRlYmJkYThkOWVhOThkZDQxYzYyMDMxZDk5ZGFjNDJlZTBkNjZiZDJhNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlMmJiNzZhMGFiYTU4MWIxOWE0MjY3ZDA4ZTQ4YThlMWI5NWRlNDM0ZGI2YWI2MzY3YTMxODU0NTQ2Y2U5OTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_af3811c86a0342229f2f7307282edd7b",
+      "statement": "The concrete `Flask` object is the WSGI callable: `__call__` delegates to `wsgi_app`, which creates and pushes a request context, performs full dispatch, converts the result into the WSGI response, and pops the context in `finally`; middleware can wrap `app.wsgi_app` while retaining the original app object.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1479-L1536",
+          "version": "repo-lines-v1:sha256:e91433274c82bc162494245467ea6e5c3895c0e67613ed721f9e5950e84145a0:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzZWE1ZWYxNmY4N2Y5MzJmYTllNTZlN2NjNjUyNjcxMmRmYzFlMTBiN2U4YmNiMWI2ODMxMTlmMmUwZDg0NzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmYWFlYTM4NzBjNjhkY2FlYmYxODA0M2I4MjBlZDBkNDU5MDM4OTZkODJhYWJlOTczNDZjNzk3ODkyZjVkMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkNTIwMjlmODJhMmI1YzNiNzJhNmE0YzI4MTUyZTI2NDJjYzY4N2I2YmZlYmNmY2YwZDE0YTA4ZDM5MmEyYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_be33b7b99ca54ef4873bd68e78a9d319",
+      "statement": "Flask request dispatch separates preprocessing and exception handling from endpoint dispatch: `full_dispatch_request` sends the request-started signal, runs preprocessors, dispatches or handles the user exception, and finalizes the response; `dispatch_request` handles routing exceptions, automatic OPTIONS, and invokes the selected view through `ensure_sync`.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L871-L935",
+          "version": "repo-lines-v1:sha256:fc794aa6ac3e93e6d54cf8676584d8b9b1b56fea7911ddfcdba616579b3df9b1:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjNWQ4MzRlMzk5ZjVkOGY4MGY5MTQ0NTUxZDY1MzJkODg5NWIxMjg1YzY4MzZjYjMzZDZiMTE4MDUzMGMwNjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmM2ViN2RmNWExZmU3ZjE0Y2U2MGYxMmZiZjNmNjUwMjg5MGMyZDcwMjhiYWMxNzFmODljNmE4ODkyODljMTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5MWZiYTcyYTJiMmZkN2UyZThlMjgxOWIzYWZjZjRjZjYwMDI4NGY1ZjRmNDJiMTRiMDJkNTgyNzc3ZmJhZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRjNjdiYzdlYzZhZTM0MWU4NjJiZDQ3NzE2OGRlMzM5YmFiYzhjOGMwZDE3NWI1MDM3N2YyNzc5MmU4ZWQwMjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8784df56a4e544acae27a313d8bfd83f",
+      "statement": "Application contexts are created explicitly with `app.app_context()` or automatically by request-context handling and CLI commands, and request contexts provide the request proxy during WSGI handling; `test_request_context` creates a context without dispatching a full request.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/app.py#L1386-L1451",
+          "version": "repo-lines-v1:sha256:ae029b9cf58873bb027fce0b90e3696dcb52f132bc3d0795f654288a0f0c5c8a:eyJzZWxlY3RlZExpbmVDb3VudCI6NjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5M2RiMjJhNTE4YWI5MGFkYjRmNDY3NjY3ZmZhNmQ3NzgwODRhN2UyZWIyMGJkMWYzZDA3MzdlMjkwZjI2MDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwYzE5NGI3OWI5MWY1MzE0MWI4MDljODBkZjZhZjNkZTM5NjZiY2IyYjc2YzZiYzNlZWQ2MmRhOTQ4ZjQyNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4MzE1YzJkZjAzNmE2ZTA3NWU1MjMzZDIwY2E3YjM5NGM2MDMwOGJkNWJjYzNjYTE1ODRlYjZmZTExZTcwMDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5NDg2MjU2ODk5N2NhNTdhZGY4YjYwZWFmOTU2YTk2N2RlZmZjMGFmMjk0MWFlOTYzNjBlYjgzZGZhZDZkNjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_dcab77eca4ae4d9f9a8444d1658fba75",
+      "statement": "The `flask` console script targets `flask.cli:main`; the CLI supports application discovery through `--app` or `FLASK_APP` and conventional `wsgi.py` or `app.py` files, while discovery can select named Flask instances or invoke factory functions.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml#L72-L74",
+          "version": "repo-lines-v1:sha256:91b0c6be21e358a31ed14b9dfadfef8cc8f9c2257c8eec2d487a24f1c803d660:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWFiNzRmOTJmMjcyMDcxOGY5MGYzOGQ0YTIxMDc5MmI2YzEwNzA0ZjBkOWM1YjY2YWVkMDdlZjEyNmVjYTdmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk0MTZlMDlmNzhiYTMxNmMwMzI1NjgyMTNiODU1ZWU3NTZlNDE1NjVkOTE4ZjA5NTE5YzgxZmQ2MjBmNDA2MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmE0YTE1YmVlN2EwZjM0MzcyMGEyMDAyYjg5MmZmZWZjNDE2MTBkNTBjMGJlYmE2MmI3MTliZjk5Mzk2ZTU1OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzNlOTg0OWZiYTljOTRjOTkwYjc2OWM3OWFmMjhhNDBmZTAwOTdmNDNhOGE5NTU1ZmM2ODBiMDMyOGEyY2VkYyJ9"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L1118-L1135",
+          "version": "repo-lines-v1:sha256:02c3c64ec968234ea80773d037679ee32bfde72566b2bf5619c468884447ff7c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiZmMyMGI2OTFlNzc3NDI1OWNhZDhkZjJmMzA3YmRjMWIzMmExN2VlNmFkMzA3ZjBjZWRmYmRjNGM4YTI4MzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4ZTk5MjMyY2QzYTMwOWY1MGNiZDZmNjYyMTI3ZWVhYWZjZTFmNzM2MjkyZGVmYjExM2Q5ODFhMjBjN2Q4NTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3MGEyZTZmYzA4YmQ5YTExYzA0MGRkYjBjMmMzNjg4YmRmNWEwMGQxYmM4NjU1YjlhMmM4YTU1NGNlZTdjNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/flask/cli.py#L26-L82",
+          "version": "repo-lines-v1:sha256:1b47b32290b57043790be511a9af3c4451c81273cbbd187b28aed47fc003efeb:eyJzZWxlY3RlZExpbmVDb3VudCI6NTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyYjZiNGQyNTNiODllYThhYTA5YWMzZThjMTk5NTQ5MDBhN2FjN2EwYzVjMDZiNmExZDg2MmEzODczYWZmZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkZTQxYjQ0MDU5N2E4NmU4MDc0MjZhNjkyYjc1MGRkZjk2NWVmZjQ2NzgxZjkzMGQ5OTc2YTE2NjYzZjAzMzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5MDMwOGMyYmU2ZDQ4ZGFjNzg0MWMzM2YzMzVhYmQ5ZDU0MmY1YjQzNGI0MDgyYmFiNDJjZTFiYWUwZmVmOWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e18b89eb5f204b7bb78d87b56e6726ad",
+      "statement": "Flask CLI dotenv loading gives an explicitly supplied file precedence over `.env`, which takes precedence over `.flaskenv`, and does not overwrite keys already present in `os.environ`; loading is a no-op when `python-dotenv` is unavailable.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/cli.py#L706-L765",
+          "version": "repo-lines-v1:sha256:b1ab0c8fd57cb4b586dbc419b4a09f85efddb1bc96f5ad6f8b0f7ecead3c04ec:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhN2RhOTZlMTllNThlMThhYTJmOGIxZDNkMGExYTBlZjE3ZGNiZWU4N2ZjM2JmNTFiZTBiZjE4MWI5ZDI1NzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2MTAwOTA2N2Q5ZDllMDI1NzFiMDcxZjVhYTI3NWM2YjIyMzY0NzMzZTE0NjQ2NWM2YjYxOTNjMDdmMWE1NTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmZGU5MmVjOTdkMzhjOGVlZmE0OWQ5NzExNmUyNDhhZTUzOWExM2IyM2EyMzAwMjIyZmNhMTBlNDNiY2Q5N2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmNDExOTM1M2NiZjQyMTRlZjZhOWU3MzY5NzI4ZDQ3NzFmNDgzNzMwZWMwZWQ0ZTJiZDhkNDQyOWY3OGUyMjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_29c64c33df3c44358accb039cb16e34d",
+      "statement": "The repository's pytest configuration uses `tests` as the test path and treats warnings as errors; shared fixtures create configured Flask apps, app/request contexts, test clients, temporary import paths, and an automatic request-context leak detector.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml#L93-L97",
+          "version": "repo-lines-v1:sha256:91a3aa20f8c7a9a1d2f585eb3191a72ebd988b77451fbba5ddeba18a81a3d40a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzRlYzY2MmFkMWY1YTU5ZmYwZWNlNWRkMDk5ZGM4MzE1MjljMTMzZjA0OWFkMzY4Yjk1YWMzNDBmNTRkMjM4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2Y0MDIyNDY1MmEwZWRhMjk5MDQ3OGU1ODdjNzAzNWI0OWYxZDgyZjA3ZDUyYmUwYjhmNjZkZTI4NTI0ZGFmOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMThhNmIxOGIwNjIyM2JjNDhjOWI5NmUyNjBkZmFhNzY2MjllZTg0OTUwMTExNGUxZmU5ZTY0MWNlMjNiY2ZhMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmVjOTUyNWM4ZjJiYjMzNzRiMTViM2VhNGZkY2IzNGFhZmJjNmJhODM3ZDU5YTc1NmUxMTcwNmMxMGQyZjU5MCJ9"
+        },
+        {
+          "resource": "repo://tests/conftest.py#L1-L82",
+          "version": "repo-lines-v1:sha256:5b0c43f7f35b1c14f7dfa8acfa26fc1cc559d0759985d21dd983c127169ef8b5:eyJzZWxlY3RlZExpbmVDb3VudCI6ODIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3MjdhZGZmNTI0ZTA2MTYwMjJlYWRkOGY0YWYyMWEwNzc4YjI5ZmM0Yzc3YmRmZWZkMWFmY2UyY2JmNWU0YjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhMzk2NmFjMmM0NjZjMDMxNDI1MDNlNjQ0MTJkYWRjMjU0MzIzMjZkNTZmOTRhYjBmOWZlNjQyZGE2ZWUxMzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d117884c04084764abbbfbc32ec617d9",
+      "statement": "Flask declares Python `>=3.9`, depends on Werkzeug, Jinja2, Click, itsdangerous and related runtime packages, and exposes optional `async` and `dotenv` dependency groups; tox covers supported CPython versions plus tests, style, typing, and docs environments.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml#L131-L140",
+          "version": "repo-lines-v1:sha256:0514afef914bb46011c5b72c20545fc99ea60f164269980a605c9448ebc2caf2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4NjljMDg4NjkzNDlhYThjNDkzMDYxNGY2OWMwMGFmZWQ2NWJmYjQ4YzA5MTRmYTc3MTQxMWIzMmYxOWYzZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3OGVkZTZmYTVhNWM0NmNjMjEyMWFhMjJjYTY2NWViYTE1MTk5Y2NmZmVkZjZmZTI0NTBjNzgzNTk5MGY2MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzODRkZGQyMjExNzkxZjU1ODg2NTlkMmEwNDJmMWExYzExZTgxZjBkYTQ1OTY4Y2Q3ODVmYWNhYzE4N2U1ZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIwYzVhZWVhNDY3ZWIyYzU0ZDZlYzliZTUwNTE3NWE0NmEyNjhjMDM2MGY4NTRkZmMwNzMzMzg4MTA4M2NlZDIifQ"
+        },
+        {
+          "resource": "repo://pyproject.toml#L2-L38",
+          "version": "repo-lines-v1:sha256:74a61a24ea88a0f8db78a7357c2df0e38708e5c09555f6c379e9225b087ff148:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjM2Y5Mzg3NzcxNTRiNDRmYzYwYTJjNjEwZThkMWFmYWI4Mjg5Zjg3MmIyZTUxOTkxMGVhNmU4NmVhZTA3YmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4YTMzZjViNmM5Y2Y4ODc0ZGE5Mjg0NmZlM2JiZDM5Yzc3ZmRmODM5NWViNWI4NDJjYTcwNWRkNWIxNDNkMzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoxLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcwMmE4MWMzODM2ZWRlZjJkMGJhMTFkMjM1M2ZiNmRhYmM3NzcxNTBhN2NhODNlYTBkOWU5YTcwMzEzZmVhYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRkOTljNzFjOTVlYTRjNjA5NWQwNGVkNGY0NmIyM2E5ODUxZjQwNzRjOTZhYzhhMmY4MWE3NzgxNmIxZTZkZmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b7d42f5abcb14958ba7ff51e843734f9",
+      "statement": "Flask configuration is dict-like and supports loading uppercase settings from Python files, objects, or an environment-selected file, making configuration a distinct state boundary from application runtime orchestration.",
+      "evidence": [
+        {
+          "resource": "repo://src/flask/config.py#L42-L80",
+          "version": "repo-lines-v1:sha256:8eff64fa012f442dc9c55a1d3c93771b1755a6e1f83db5dce918e009edbe3058:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMzRmNGQzOGQ2NmJlOTgwMTVjZTViOTJkNTdlOWMzNjM0YWJhZjAxYjc1ZTVhZWQ1NTIyMDEzNmRjZjc0NDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyMjc3ZTdmMTg2OTJjNWJjM2JlZDVjYzBkNjI3YmI2MTg0ODNiZWU2ZDcxYmVmNTg0MzM4N2YwMGViMTQ4NjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQxZDhjYjkxNmY2ZjljNjIzOTM5ZDk0YzFmODM2ZGIzNTJlNmJlNDVkOWE2Mzg1NzFmNTM0ZDIzMjM5ZTU0NjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczYmIyNmFjNTI5OWQ1MDM2ZjE4MDJhYzQxMTc0MTQxNTMzM2I1OTMwNDYwMWMyZWNmZjFiOTZhYmZiZGI2MTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_39a3155533bc40a69af8d2fc2f334b22",
+      "statement": "Focused tests are organized by Flask contract domains, including application basics, contexts, async behavior, blueprints, CLI, configuration, JSON, signals, templates, testing, error handlers, and views.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_appctx.py#L1-L10",
+          "version": "repo-lines-v1:sha256:bd9ac069a391fe3a106d1ccc08f165fb288acc978234bd2bdaa23a816f68928d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3NWE4MzAyYzYyMTkwNzQ2Y2Q4ZmMyMjljNjE4NmYxMWZiNTMxNDIxOGIyMGQxYjc0MjkyMDMwMWE0OTViNzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4MTVmMWNlNTQ1OTc4NWUyNTczYTEwYTM2ZDE1MDJjNzBiYTE0Mzk2OWY1YWI4YmFlYzRmODFlYmU2NTU5M2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkOWNkZGQ3ZTIzNjM0NWJhYWM1MjYzMGJkMDgzMjBmMzIwMWRhYTA4MDk1MjU1ZTRiOTQ3YWI3MWM3ZDZhMjIifQ"
+        },
+        {
+          "resource": "repo://tests/test_blueprints.py#L1-L10",
+          "version": "repo-lines-v1:sha256:42651f117181ffc8d620732af1514d60b940dfd183253d25846b40aa99734af1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3NWE4MzAyYzYyMTkwNzQ2Y2Q4ZmMyMjljNjE4NmYxMWZiNTMxNDIxOGIyMGQxYjc0MjkyMDMwMWE0OTViNzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkY2UyYzQyYjI2ZDQ5NDcwN2ExNGZmN2QwYjhkY2Q1NzAwMTc1OTk3ZWM5ZTEwYTBjNGI5ZWVjZDUzMWY0ZTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYzOWQ4NGI4MWVlM2ZjNDkyNTY4ODZiOTc1M2MzMjdmZGRkMzcwMzU0NWVmYjBmYzAxODlkNDBkMThjODUwMGMifQ"
+        },
+        {
+          "resource": "repo://tests/test_cli.py#L1-L24",
+          "version": "repo-lines-v1:sha256:0e29f4346d351292d157b15872b5582052a08736336090495361203d96465262:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyY2E0NjA0MWVlMmQzMGM2NjVmYTllNThmYzYxZDg4ZGM4MDlhNTI3NDZlMWQ2NGNmMmYyMzI1NDhhYTVkMTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5Yzg3ZDNhNDhmMDg1MWQ4YTJlMzQxNzE2M2RhNzI0NzIxMWIyZWQ4MmJlMTAzMTUxZjNhNDZkNTJhZDMwOTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlYTZhYzU3ZTBkNDBmZTcwMGIyZDI1ODNjYWIwNjZlZTViYjRjNjFiNzkxYzZkMGY5ODcxYWM1ODc3N2Q2OTcifQ"
+        },
+        {
+          "resource": "repo://tests/test_reqctx.py#L1-L10",
+          "version": "repo-lines-v1:sha256:020e4b96e1acc0e042fa9d92cbc6211aa54c3f240417c4423ca3c5fea0516def:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MzExNjQ5ODJkMTM2MzQ4ZGFiYWY0MDRkNmQ3MWRjZTIwNmMxOGZhYjZlMzJkNGU3ZmI3ZmVkYmNjMzRkZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxYzVhZWI1YmMwNjg0MDRhYTVmNGI1NTAxNzQ0YzMxYmUyMmQ4NWY2NTQ4ZGFmMGJiNzVlNjkxMDgzMjJjNjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkNTk4MDg1ZWIwZWFkOWMzMGYwZTZlM2JmNGEyNWFmMTExYmQwN2E2NGU1NTVjM2FmMzc0NjZmZTE4NjQ3OWYifQ"
+        },
+        {
+          "resource": "repo://tests/test_user_error_handler.py#L1-L10",
+          "version": "repo-lines-v1:sha256:38985ad002122fac9b65bab7079de2d9ad5d6d7624593e6e4c296914f7875af2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3NWE4MzAyYzYyMTkwNzQ2Y2Q4ZmMyMjljNjE4NmYxMWZiNTMxNDIxOGIyMGQxYjc0MjkyMDMwMWE0OTViNzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMmE1YjQ1NDVlNTBiMzJlMTk4OTMzZmVjMzc3Y2IyOGE2NzViZTBlMTZkNWQ3Y2Q0MGE5OWI4YWI1ZmJlMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjYTRjZjkwYWQ1NjNiMjZlZTU4MmYxNzcwOGRkZjNkZGJhNGMxZDBjZjQ4YzQzNzExZGQwY2UyZGViYzY2YTMifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-17T13:38:32.140Z"
+  }
+}

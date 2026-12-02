@@ -1,0 +1,68 @@
+{
+  "capture_id": "cap_00f29335f9f4_2026-11-23",
+  "captured_at": "2026-11-23T11:45:35.769162+00:00",
+  "key": "00f29335f9f4fb2f4d910a2f718f63df7aff99d708ab92f300efd5d4612b99ea",
+  "request": {
+    "exclude_domains": [
+      "flask.palletsprojects.com",
+      "github.com",
+      "pypi.org",
+      "werkzeug.palletsprojects.com"
+    ],
+    "include_domains": [],
+    "max_results": 5,
+    "op": "search",
+    "query": "When does Flask 3.1.2 add `Vary: Cookie` to a response, and what does that header oblige an HTTP cache to do?",
+    "search_depth": "basic"
+  },
+  "response": {
+    "answer": null,
+    "follow_up_questions": null,
+    "images": [],
+    "query": "When does Flask 3.1.2 add `Vary: Cookie` to a response, and what does that header oblige an HTTP cache to do?",
+    "request_id": "a2a165d7-e6ae-43b1-a82d-f0f04cec5202",
+    "response_time": 1.89,
+    "results": [
+      {
+        "content": "Flask is a web server gateway interface (WSGI) web application framework. In versions 3.1.2 and below, when the session object is accessed, Flask should set the Vary: Cookie header., resulting in a Use of Cache Containing Sensitive Information vulnerability. The logic instructs caches not to cache the response, as it may contain information specific to a logged in user. This is handled in most cases, but some forms of access such as the Python in operator were overlooked. The severity and risk [...] # CVE-2026-27205\n\n## Descriptions\n\n(6)\n\nWhen the session object is accessed, Flask should set the Vary: Cookie header. This instructs caches not to cache the response, as it may contain information specific to a logged in user. This is handled in most cases, but some forms of access such as the Python in operator were overlooked.\n\nThe severity depends on the application's use of the session, and the cache's behavior regarding cookies. The risk depends on all these conditions being met. [...] severity and risk depend on the application being hosted behind a caching proxy that doesn't ignore responses with cookies, not setting a Cache-Control header to mark pages as private or non-cacheable, and accessing the session in a way that only touches keys without reading values or mutating the session. The issue has been fixed in version 3.1.3.",
+        "id": "fc9d90-00",
+        "raw_content": null,
+        "score": 0.7711549,
+        "title": "CVE-2026-27205 - Flask session does not add `Vary: Cookie` header when accessed in some ways",
+        "url": "https://notcve.org/cve/CVE-2026-27205"
+      },
+      {
+        "content": "Flask is a web server gateway interface (WSGI) web application framework. In versions 3.1.2 and below, when the session object is accessed, Flask should set the Vary: Cookie header., resulting in a Use of Cache Containing Sensitive Information vulnerability. The logic instructs caches not to cache the response, as it may contain information specific to a logged in user. This is handled in most cases, but some forms of access such as the Python in operator were overlooked. The severity and risk [...] Affected\n\npallets flask\n\nExploitation\n\nNo confirmed in-the-wild exploitation; assess based on exposure\n\nRecommended action\n\nCheck the vendor advisory and references for a fixed version. If immediate upgrade is impossible, restrict exposure and increase monitoring.\n\nFlask\u662fPallets\u5f00\u6e90\u7684\u4e00\u4e2a\u7528\u4e8e\u6784\u5efaweb\u5e94\u7528\u7a0b\u5e8f\u7684Python\u5fae\u6846\u67b6\u3002 Flask 3.1.2\u53ca\u4e4b\u524d\u7248\u672c\u5b58\u5728\u5b89\u5168\u6f0f\u6d1e\uff0c\u8be5\u6f0f\u6d1e\u6e90\u4e8e\u8bbf\u95ee\u4f1a\u8bdd\u5bf9\u8c61\u65f6\u672a\u6b63\u786e\u8bbe\u7f6eVary\u6807\u5934\uff0c\u53ef\u80fd\u5bfc\u81f4\u5305\u542b\u654f\u611f\u4fe1\u606f\u7684\u7f13\u5b58\u88ab\u4f7f\u7528\u3002\n\nGet alerts for future matching vulnerabilities Log in to subscribe [...] severity and risk depend on the application being hosted behind a caching proxy that doesn't ignore responses with cookies, not setting a Cache-Control header to mark pages as private or non-cacheable, and accessing the session in a way that only touches keys without reading values or mutating the session. The issue has been fixed in version 3.1.3.",
+        "id": "1bf35e-01",
+        "raw_content": null,
+        "score": 0.76559335,
+        "title": "CVE-2026-27205: Flask session does not add `Vary: Cookie` header when accessed in some ways - Vulnerability Platform",
+        "url": "https://cve.imfht.com/detail/CVE-2026-27205?lang=en"
+      },
+      {
+        "content": "Flask is a web server gateway interface (WSGI) web application framework. In versions 3.1.2 and below, when the session object is accessed, Flask should set the Vary: Cookie header., resulting in a Use of Cache Containing Sensitive Information vulnerability. The logic instructs caches not to cache the response, as it may contain information specific to a logged in user. This is handled in most cases, but some forms of access such as the Python in operator were overlooked. The severity and risk [...] severity and risk depend on the application being hosted behind a caching proxy that doesn't ignore responses with cookies, not setting a Cache-Control header to mark pages as private or non-cacheable, and accessing the session in a way that only touches keys without reading values or mutating the session. The issue has been fixed in version 3.1.3. [...] What the vulnerability does\n\n## 01Description",
+        "id": "659508-02",
+        "raw_content": null,
+        "score": 0.7641884,
+        "title": "CVE-2026-27205: Flask session does not add `Vary: Cookie` header when accessed in some ways - AskarLabs CVE Database",
+        "url": "https://askarlabs.com/cve/CVE-2026-27205"
+      },
+      {
+        "content": "Description :Flask is a web server gateway interface (WSGI) web application framework. In versions 3.1.2 and below, when the session object is accessed, Flask should set the Vary: Cookie header., resulting in a Use of Cache Containing Sensitive Information vulnerability. The logic instructs caches not to cache the response, as it may contain information specific to a logged in user. This is handled in most cases, but some forms of access such as the Python in operator were overlooked. The [...] overlooked. The severity and risk depend on the application being hosted behind a caching proxy that doesn't ignore responses with cookies, not setting a Cache-Control header to mark pages as private or non-cacheable, and accessing the session in a way that only touches keys without reading values or mutating the session. The issue has been fixed in version 3.1.3. [...] # CVE-2026-27205 - Flask session does not add \\`Vary: Cookie\\` header when accessed in some ways\n\nCVE ID :CVE-2026-27205\n\nPublished :Feb. 21, 2026, 5:21 a.m. | 1 hour, 2 minutes ago",
+        "id": "6fb1e4-03",
+        "raw_content": null,
+        "score": 0.7634837,
+        "title": "CVE-2026-27205 - Flask session does not add `Vary: Cookie` header when accessed in some ways | Kenya Education Network",
+        "url": "https://cert.kenet.or.ke/cve-2026-27205-flask-session-does-not-add-vary-cookie-header-when-accessed-some-ways"
+      },
+      {
+        "content": "| <python3-evdev-src-2.0.0-r1.apk> | 20.4 KB | Tue Oct 20 19:33:00 2026 |\n| <python3-eventlet-0.41.2-r1.apk> | 477.9 KB | Sat Oct 24 19:03:00 2026 |\n| <python3-eventlet-src-0.41.2-r1.apk> | 185.4 KB | Sat Oct 24 19:03:03 2026 |\n| <python3-execnet-2.1.2-r1.apk> | 85.1 KB | Sat Oct 24 18:46:01 2026 |\n| <python3-execnet-src-2.1.2-r1.apk> | 31.9 KB | Sat Oct 24 18:46:03 2026 |\n| <python3-flask-3.1.3-r1.apk> | 159.6 KB | Tue Oct 20 20:21:51 2026 | [...] | <python3-flask-src-3.1.3-r1.apk> | 84.2 KB | Tue Oct 20 20:21:53 2026 |\n| <python3-fnv-hash-fast-2.0.2-r1.apk> | 7.2 KB | Sat Oct 31 01:12:53 2026 |\n| <python3-fnv-hash-fast-src-2.0.2-r1.apk> | 1.3 KB | Tue Oct 20 19:53:42 2026 |\n| <python3-fnvhash-0.1.0-r1.apk> | 3.0 KB | Tue Oct 20 19:32:54 2026 |\n| <python3-fnvhash-src-0.1.0-r1.apk> | 1.4 KB | Tue Oct 20 19:32:54 2026 |\n| <python3-gensio-2.8.4-r1.apk> | 151.0 KB | Sat Nov 7 11:39:47 2026 | [...] | <python3-flask-babel-4.0.0-r1.apk> | 17.6 KB | Tue Oct 20 20:26:45 2026 |\n| <python3-flask-babel-src-4.0.0-r1.apk> | 7.5 KB | Tue Oct 20 20:26:46 2026 |\n| <python3-flask-httpauth-4.8.1-r1.apk> | 15.6 KB | Tue Oct 20 20:24:23 2026 |\n| <python3-flask-httpauth-src-4.8.1-r1.apk> | 6.9 KB | Tue Oct 20 20:24:24 2026 |\n| <python3-flask-login-0.6.3-r1.apk> | 24.1 KB | Tue Oct 20 20:27:21 2026 |\n| <python3-flask-login-src-0.6.3-r1.apk> | 11.1 KB | Tue Oct 20 20:27:23 2026 |",
+        "id": "d61330-04",
+        "raw_content": null,
+        "score": 0.0057974015,
+        "title": "Index of /snapshots/packages/aarch64_cortex-a53/packages/",
+        "url": "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a53/packages"
+      }
+    ]
+  }
+}
