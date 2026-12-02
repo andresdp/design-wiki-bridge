@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/icon.svg" alt="design-wiki-bridge icon" width="128">
+  <img src="docs/assets/icon.svg" alt="design-wiki-bridge icon: a PDF, a code file and the Web converge into one cited answer" width="128">
 </p>
 
 # Design Wiki Bridge
