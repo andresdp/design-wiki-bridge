@@ -4,29 +4,41 @@
 
 # Design Wiki Bridge
 
-> **Status:** complete. The three retrieval conditions were run on frozen test sets for Flask and Requests (2026-11-23). Findings: [`docs/results/2026-11-23-test-set-results.md`](docs/results/2026-11-23-test-set-results.md). To check or rerun them: [`docs/reproducing.md`](docs/reproducing.md).
+A hybrid retrieval-augmented generation (RAG) approach for answering questions about software repositories, with answers you can verify against the original sources.
 
-Cross-source question answering over software projects with verifiable citations. The system uses a generated repository wiki ([LangChain OpenWiki](https://github.com/langchain-ai/openwiki)) only as a map for finding the original code and test evidence. Answers then combine that evidence with external specifications (PDFs, Web pages) and cite each claim to an original source span.
+When developers investigate a code repository, the information they need is spread across the source code, technical documentation (books, specifications) and the Web. Large language models offer conversational access to that knowledge, but they can produce plausible yet unsupported statements, and without traceability users cannot check them. This project combines the three kinds of sources in one pipeline and makes every answer **traceable**: an answer is a set of independently verifiable claims, and each claim cites an evidence item with an exact locator (a code span at a pinned commit, file path and line range; a PDF page; or a captured Web passage).
 
-This repository holds the research code, benchmark and results of a study that extends an earlier conference version of this system (a hybrid RAG over a repository, PDFs and the Web) with wiki-guided retrieval and a controlled, paired evaluation. It also packages the pipeline as `dwb`, a command-line tool for asking cited questions about any git repository. The study design is in [`docs/study-design.md`](docs/study-design.md).
+The approach also uses an **LLM-generated repository wiki** ([LangChain OpenWiki](https://github.com/langchain-ai/openwiki)) as an additional way to navigate the code. Such wikis describe the architecture and link conceptual descriptions to the implementation. Instead of only matching the question against code chunks by embedding similarity, the system can search the wiki, read the relevant sections and follow their references to the original code. The wiki is used only for navigation: claims always cite the original code, never wiki text.
 
-## Research questions
-
-1. **Evidence retrieval:** does OpenWiki guidance improve recall of original evidence for repository and cross-source questions?
-2. **Answer quality:** does it improve required-claim correctness and the support and coverage of citations?
-3. **Efficiency:** what does it cost per query (context tokens, latency, model usage), and what does generating the wiki cost up front?
+The pipeline is packaged as **`dwb`**, a command-line tool that developers can use to ask cited questions about their own repositories, and that also runs the reproducible experiments reported here. This repository holds the tool, the benchmark, and the study's data and results. It extends an earlier conference version of the system, a Langflow prototype, whose weakest points were source attribution and embedding-only code retrieval.
 
 ## Approach
 
-A LangGraph `StateGraph` with deterministic routing normalizes the question and fans out to the sources the item allows. It merges and deduplicates candidates, optionally adds Web evidence, reranks, assembles a token-budgeted context with `E1…En` aliases, and generates structured claims that cite those aliases. Validation maps the aliases back to stable evidence IDs and logs any that don't resolve. The three conditions differ only in the repository branch:
+<p align="center">
+  <img src="docs/assets/approach-phases.png" alt="The three phases of the hybrid RAG pipeline: ingestion and normalization, query processing and retrieval, and augmented response generation" width="900">
+</p>
 
-| Condition | Repository retrieval |
+The pipeline is a LangGraph workflow with three phases:
+
+1. **Ingestion and normalization.** PDFs are indexed per page. Code is split along its syntax tree (functions, methods, class headers) with file path and line range, and embedded into a Chroma index. The OpenWiki snapshot is kept for search and reading. Every item keeps its provenance.
+2. **Query processing and retrieval.** The question is normalized and routed to the sources it allows. Repository evidence comes from one of three retrieval modes (below), alongside optional PDF retrieval. Web search (Tavily) runs only when a judge finds the local evidence insufficient. Candidates are merged, reranked by an LLM listwise reranker, and assembled into a token-budgeted context of evidence items `E1…En`.
+3. **Augmented response generation.** The model writes the answer as claims that cite evidence items, or as gap claims ("not established by the evidence") when the evidence is missing. Citation validation maps each cited alias back to its evidence item and logs any that do not resolve.
+
+The three retrieval modes differ only in how repository evidence is found; everything else is shared:
+
+| Mode | Repository retrieval |
 |---|---|
-| **A. Langflow-style baseline** | Top-k AST code chunks from a Chroma index of the pinned repository. |
-| **B. OpenWiki** | `openwiki_search` and `openwiki_read` over MCP, then resolving the selected sections' Claim evidence (`repo://path#Lx-Ly`) and symbol references to original spans at the same commit. |
-| **C. Both** | A and B in parallel; the shared reranker picks from both candidate pools under the same pool and context budget (added after the dev pilot). |
+| **A. Vector-based code search** | Top-k AST code chunks from a Chroma index of the pinned repository. |
+| **B. Wiki-guided retrieval** | OpenWiki search and section reads (over MCP), then resolving the sections' code references (`repo://path#Lx-Ly`) and symbols to original spans at the same commit. |
+| **C. Combined** | A and B in parallel; the shared reranker picks from both candidate pools under the same context budget. |
 
-All conditions share the PDF retrieval, the item-declared Tavily Web policy (record/replay store), the LLM listwise reranker, the context budget, the generator, and the citation format. `dwb experiment check` enforces this for every manifest pair (A/B, A/C, B/C).
+Implementation details and design decisions: [`docs/architecture.md`](docs/architecture.md). The study design: [`docs/study-design.md`](docs/study-design.md).
+
+## Research questions
+
+1. **Evidence retrieval:** how does wiki-guided retrieval, alone or combined with vector code search, affect the retrieval of relevant evidence for repository and cross-source questions?
+2. **Answer quality:** how do the retrieval modes compare in claim correctness and citation support?
+3. **Efficiency:** what are their trade-offs in token consumption, response latency and wiki generation cost?
 
 ## Benchmark
 
@@ -38,9 +50,25 @@ All conditions share the PDF retrieval, the item-declared Tavily Web policy (rec
 
 On the frozen test sets, replacing vector search with the wiki route (B − A) lowered required-claim correctness by 0.20 in both repositories, mainly because the wiki route never reached the needed code for 20–39% of the questions. Combining both routes (C) recovered those losses but added little over vector search alone (+0.02 Flask, +0.06 Requests). The wiki route was 12–14% cheaper in tokens and about 10% faster per question, but the most expensive per correct answer; the combined route cost 10–25% more tokens than vector search, with no extra latency. Citation support stayed between 0.79 and 0.90 in every condition.
 
+**Paired outcomes.** For each pair of conditions, the number of primary questions on which the second condition did worse, tied or better (Δ: mean difference in claim correctness; p: exact sign test):
+
 <p align="center">
   <img src="docs/results/figures/fig_paired_outcomes.png" alt="Questions on which the second condition of each pair did better, tied or worse, per repository" width="640">
 </p>
+
+**Where evidence is lost.** Evidence recall among the retrieved candidates, recall in the final context after reranking, and the resulting claim correctness:
+
+<p align="center">
+  <img src="docs/results/figures/fig_stage_funnel.png" alt="Candidate recall, final-context recall and claim correctness per condition and repository" width="640">
+</p>
+
+**Cost against quality.** Tokens per question against claim correctness; dashed lines mark equal tokens per unit of correctness:
+
+<p align="center">
+  <img src="docs/results/figures/fig_cost_vs_correctness.png" alt="Tokens per question against claim correctness for each condition and repository" width="640">
+</p>
+
+All three figures cover the primary questions (Flask n = 25, Requests n = 18) and are generated by `python scripts/result_figures.py`.
 
 - Full results, interpretation, limitations and practitioner guidance: [`docs/results/2026-11-23-test-set-results.md`](docs/results/2026-11-23-test-set-results.md)
 - Statistical tests (bootstrap intervals, sign, Wilcoxon and permutation tests, rank-biserial effect sizes) and how to read them: [`docs/results/2026-11-23-statistical-tests.md`](docs/results/2026-11-23-statistical-tests.md)
